@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/</loc><lastmod>2026-12-10</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/mg.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/rj.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/sp.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/nao-informado.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/prefeituras.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/educacao.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/tribunais.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/policial.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/concursos.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/outros.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/administrativo.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/tjsp-sp-abre-concursos-com-salarios-de-ate-r-10-276-04-para-oficial-e-escre.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-r-13-881.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
