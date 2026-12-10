@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Radar Concursos Brasil — Novos Editais e Vagas</title>
+    <link>https://fabiomps-tech.github.io/radar-concursos-bot/</link>
+    <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Thu, 10 Dec 2026 14:03:42 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Guaratinguetá | Estado: SP | Vagas: Não informado | Salário: Até R$ 18.540,71. A Prefeitura de Guaratinguetá - SP abriu concurso público oferecendo remunerações de até R$ 18.540,71.</description>
+    </item>
+    <item>
+      <title>PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</guid>
+      <category>Policial</category>
+      <description>Órgão: PM SP | Estado: SP | Vagas: 2.000 vagas | Salário: Não informado. O edital do concurso público da PM de São Paulo para o cargo de Aluno-Soldado foi prorrogado.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</guid>
+      <category>Concursos</category>
+      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</description>
+    </item>
+    <item>
+      <title>SP-Águas - SP abre concurso público com salários de até R$ 12.070,00</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</guid>
+      <category>Outros</category>
+      <description>Órgão: SP-Águas | Estado: SP | Vagas: Não informado | Salário: Até R$ 12.070,00. SP-Águas - SP abre concurso público com salários de até R$ 12.070,00.</description>
+    </item>
+    <item>
+      <title>CETESB - SP abre concursos públicos para diversos cargos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cetesb-sp-abre-concursos-publicos-para-diversos-cargos.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cetesb-sp-abre-concursos-publicos-para-diversos-cargos.html</guid>
+      <category>Administrativo</category>
+      <description>Órgão: CETESB | Estado: SP | Vagas: Não informado | Salário: Não informado. A Companhia Ambiental do Estado de São Paulo (CETESB) abriu concursos públicos para o preenchimento de diversos cargos.</description>
+    </item>
+  </channel>
+</rss>

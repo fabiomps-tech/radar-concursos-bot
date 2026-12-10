@@ -9,6 +9,8 @@ from typing import Any, Dict, Optional
 
 import requests
 
+from urllib.parse import quote
+
 from src.afiliados import obter_oferta_afiliado
 from src.coletor import NoticiaConcurso
 
@@ -82,6 +84,7 @@ def formatar_mensagem_html(
             ]
         )
 
+    linhas.append("\n🔔 Alertas grátis 24h: @radar_concursos_brasil_br")
     return "\n".join(linhas)
 
 
@@ -92,7 +95,7 @@ def enviar_mensagem_telegram(
     chat_id: Optional[str] = None,
     url_artigo_site: Optional[str] = None,
 ) -> bool:
-    """Envia a mensagem HTML formatada com botão inline para o canal/grupo do Telegram."""
+    """Envia a mensagem HTML formatada com botões inline (matéria, site SEO e compartilhar)."""
     token = (bot_token or os.getenv("TELEGRAM_BOT_TOKEN", "")).strip()
     destino = (chat_id or os.getenv("TELEGRAM_CHAT_ID", "")).strip()
 
@@ -100,19 +103,33 @@ def enviar_mensagem_telegram(
         logger.error("TELEGRAM_BOT_TOKEN ou TELEGRAM_CHAT_ID não configurados.")
         return False
 
-    botoes = [
+    linha_primaria = [
         {
             "text": "📄 Abrir matéria completa",
             "url": url_materia,
         }
     ]
     if url_artigo_site:
-        botoes.append(
+        linha_primaria.append(
             {
                 "text": "🌐 Ver no Radar Concursos",
                 "url": url_artigo_site,
             }
         )
+
+    url_compartilhar = url_artigo_site or url_materia
+    texto_share = quote("🚨 Novo edital de concurso! Veja os detalhes e entre no @radar_concursos_brasil_br:")
+    link_share = f"https://t.me/share/url?url={quote(url_compartilhar, safe='')}&text={texto_share}"
+
+    teclado = [
+        linha_primaria,
+        [
+            {
+                "text": "📤 Compartilhar esta vaga",
+                "url": link_share,
+            }
+        ],
+    ]
 
     endpoint = f"https://api.telegram.org/bot{token}/sendMessage"
     payload = {
@@ -121,7 +138,7 @@ def enviar_mensagem_telegram(
         "parse_mode": "HTML",
         "disable_web_page_preview": False,
         "reply_markup": {
-            "inline_keyboard": [botoes]
+            "inline_keyboard": teclado
         },
     }
 

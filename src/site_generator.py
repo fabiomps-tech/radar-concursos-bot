@@ -19,6 +19,8 @@ logger = logging.getLogger(__name__)
 BASE_DIR = Path(__file__).resolve().parent.parent
 DOCS_DIR = BASE_DIR / "docs"
 CONCURSOS_DIR = DOCS_DIR / "concursos"
+ESTADOS_DIR = DOCS_DIR / "estados"
+AREAS_DIR = DOCS_DIR / "areas"
 
 DEFAULT_SITE_URL = "https://fabiomps-tech.github.io/radar-concursos-bot"
 TELEGRAM_CHANNEL_URL = "https://t.me/radar_concursos_brasil_br"
@@ -393,6 +395,52 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
     </section>
 """
 
+    faq_itens = [
+        (
+            f"Qual o salário do concurso {artigo.get('orgao', 'anunciado')}?",
+            f"A remuneração informada para este edital é: {artigo.get('salario', 'Não informado')}. Confira o edital oficial no link da matéria para verificar adicionais e benefícios.",
+        ),
+        (
+            f"Quantas vagas estão previstas no concurso {artigo.get('orgao', '')}?",
+            f"O edital prevê {artigo.get('vagas', 'Não informado')} na área {artigo.get('categoria', 'Concursos')} ({artigo.get('estado', 'Brasil')}).",
+        ),
+        (
+            "Qual a escolaridade exigida para participar?",
+            f"O nível de escolaridade informado é: {artigo.get('escolaridade', 'Não informado')}.",
+        ),
+        (
+            "Como receber alertas de novos concursos parecidos?",
+            f"Entre gratuitamente no canal oficial do Radar Concursos Brasil no Telegram ({TELEGRAM_CHANNEL_HANDLE}) para receber novos editais a cada 2 horas.",
+        ),
+    ]
+
+    faq_schema = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": pergunta,
+                    "acceptedAnswer": {"@type": "Answer", "text": resposta},
+                }
+                for pergunta, resposta in faq_itens
+            ],
+        },
+        ensure_ascii=False,
+    )
+
+    faq_html = "\n".join(
+        f"""        <details style="margin:10px 0;padding:12px 14px;background:var(--bg);border:1px solid var(--border);border-radius:8px;">
+          <summary style="cursor:pointer;font-weight:700;">{html.escape(p)}</summary>
+          <p style="margin-top:8px;color:var(--muted);">{html.escape(r)}</p>
+        </details>"""
+        for p, r in faq_itens
+    )
+
+    uf_slug = gerar_slug(artigo.get("estado") or "nacional", max_len=20)
+    area_slug = gerar_slug(artigo.get("categoria") or "concursos", max_len=30)
+
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -405,8 +453,10 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
   <meta property="og:title" content="{seo_title}">
   <meta property="og:description" content="{meta_desc_esc}">
   <meta property="og:url" content="{url_canonica}">
+  <link rel="alternate" type="application/rss+xml" title="Radar Concursos Brasil RSS" href="{site_url}/feed.xml">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">{json_ld}</script>
+  <script type="application/ld+json">{faq_schema}</script>
 </head>
 <body>
   <header class="topbar">
@@ -419,10 +469,10 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
 
   <main class="container">
     <article class="article-box">
-      <div class="breadcrumb"><a href="../index.html">Início</a> › {categoria} › {estado}</div>
+      <div class="breadcrumb"><a href="../index.html">Início</a> › <a href="../areas/{area_slug}.html">{categoria}</a> › <a href="../estados/{uf_slug}.html">{estado}</a></div>
       <div class="badges">
-        <span class="badge">{categoria}</span>
-        <span class="badge uf">{estado}</span>
+        <span class="badge"><a href="../areas/{area_slug}.html" style="color:inherit;">{categoria}</a></span>
+        <span class="badge uf"><a href="../estados/{uf_slug}.html" style="color:inherit;">{estado}</a></span>
       </div>
       <h1>{titulo}</h1>
 
@@ -442,13 +492,17 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
         <a class="btn btn-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal do Telegram</a>
       </div>
 {bloco_afiliado}
+      <section style="margin-top:26px;">
+        <h2 style="font-size:1.2rem;margin-bottom:10px;">Perguntas Frequentes sobre este concurso</h2>
+{faq_html}
+      </section>
     </article>
 {relacionados_html}
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>Radar Concursos Brasil · Atualizado automaticamente a cada 2 horas · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a></p>
+      <p>Radar Concursos Brasil · Atualizado automaticamente a cada 2 horas · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a> · <a href="../feed.xml">RSS</a></p>
     </div>
   </footer>
 </body>
@@ -584,13 +638,140 @@ def _render_index(artigos: List[Dict[str, Any]]) -> str:
 """
 
 
-def _escrever_sitemap_e_robots(artigos: List[Dict[str, Any]]) -> None:
+def _render_hub(
+    titulo_hub: str,
+    descricao_hub: str,
+    url_canonica: str,
+    artigos_filtrados: List[Dict[str, Any]],
+    categoria_oferta: str = "",
+) -> str:
+    site_url = _site_url()
+    oferta = obter_oferta_afiliado(categoria_oferta or None)
+    bloco_oferta = ""
+    if oferta and oferta.get("url"):
+        bloco_oferta = f"""
+    <div class="promo-box" style="margin-bottom:24px;">
+      <h3>📚 {_esc(oferta["titulo"])}</h3>
+      <p>Prepare-se com materiais focados nos editais mais recentes.</p>
+      <a class="btn btn-affiliate" href="{html.escape(oferta["url"], quote=True)}" target="_blank" rel="noopener sponsored">{_esc(oferta["cta"])} →</a>
+    </div>
+"""
+
+    cards = []
+    for a in artigos_filtrados:
+        slug = html.escape(a["slug"], quote=True)
+        cards.append(
+            f"""      <article class="card">
+        <div class="badges">
+          <span class="badge">{_esc(a.get("categoria"), "Concursos")}</span>
+          <span class="badge uf">{_esc(a.get("estado"))}</span>
+        </div>
+        <h2><a href="../concursos/{slug}.html">{_esc(a.get("titulo"))}</a></h2>
+        <ul class="meta-list">
+          <li>🏛 <strong>Órgão:</strong> {_esc(a.get("orgao"))}</li>
+          <li>🎯 <strong>Vagas:</strong> {_esc(a.get("vagas"))}</li>
+          <li>💰 <strong>Salário:</strong> {_esc(a.get("salario"))}</li>
+        </ul>
+        <div class="card-footer">
+          <span>{_esc(a.get("publicado_em"), "")}</span>
+          <a href="../concursos/{slug}.html">Ver detalhes →</a>
+        </div>
+      </article>"""
+        )
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(titulo_hub)} | Radar Concursos Brasil</title>
+  <meta name="description" content="{html.escape(descricao_hub, quote=True)}">
+  <link rel="canonical" href="{url_canonica}">
+  <link rel="alternate" type="application/rss+xml" title="Radar Concursos Brasil RSS" href="{site_url}/feed.xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1><a href="../index.html">🚨 Radar Concursos Brasil</a></h1>
+      <p class="subtitle">{html.escape(titulo_hub)}</p>
+      <a class="cta-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Receber alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../index.html">Início</a> › {html.escape(titulo_hub)}</div>
+{bloco_oferta}
+    <section class="grid">
+{chr(10).join(cards)}
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · <a href="../index.html">Todos os concursos</a> · <a href="../feed.xml">RSS</a> · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def _escrever_rss(artigos: List[Dict[str, Any]]) -> None:
+    """Gera docs/feed.xml (RSS 2.0) para Pinterest Business, Feedly e agregadores."""
+    site_url = _site_url()
+    agora_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+    itens_xml = []
+    for a in artigos[:50]:
+        link = f"{site_url}/concursos/{a['slug']}.html"
+        titulo = html.escape(a.get("titulo") or "Concurso Público")
+        desc = html.escape(
+            f"Órgão: {a.get('orgao', 'Não informado')} | Estado: {a.get('estado', 'Não informado')} | "
+            f"Vagas: {a.get('vagas', 'Não informado')} | Salário: {a.get('salario', 'Não informado')}. "
+            f"{a.get('resumo_curto', '')}"
+        )
+        cat = html.escape(a.get("categoria") or "Concursos")
+        itens_xml.append(
+            f"""    <item>
+      <title>{titulo}</title>
+      <link>{link}</link>
+      <guid isPermaLink="true">{link}</guid>
+      <category>{cat}</category>
+      <description>{desc}</description>
+    </item>"""
+        )
+
+    rss = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Radar Concursos Brasil — Novos Editais e Vagas</title>
+    <link>{site_url}/</link>
+    <atom:link href="{site_url}/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>{agora_rfc}</lastBuildDate>
+{chr(10).join(itens_xml)}
+  </channel>
+</rss>
+"""
+    (DOCS_DIR / "feed.xml").write_text(rss, encoding="utf-8")
+
+
+def _escrever_sitemap_e_robots(
+    artigos: List[Dict[str, Any]],
+    hub_urls: List[str],
+) -> None:
     site_url = _site_url()
     hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     urls = [
         f"  <url><loc>{site_url}/</loc><lastmod>{hoje}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"
     ]
+    for hub in hub_urls:
+        urls.append(
+            f"  <url><loc>{hub}</loc><lastmod>{hoje}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>"
+        )
     for a in artigos:
         slug = a["slug"]
         lastmod = a.get("publicado_em") or hoje
@@ -611,23 +792,64 @@ def _escrever_sitemap_e_robots(artigos: List[Dict[str, Any]]) -> None:
 
 
 def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
-    """Reconstrói todo o site estático SEO em docs/ a partir de data/artigos.json."""
+    """Reconstrói todo o site estático SEO (home, artigos, hubs por estado/área e RSS) em docs/."""
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     CONCURSOS_DIR.mkdir(parents=True, exist_ok=True)
+    ESTADOS_DIR.mkdir(parents=True, exist_ok=True)
+    AREAS_DIR.mkdir(parents=True, exist_ok=True)
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
-    # Ordena do mais recente para o mais antigo
     ordenados = list(reversed(artigos))
+    site_url = _site_url()
 
     _escrever_css()
     (DOCS_DIR / "index.html").write_text(_render_index(ordenados), encoding="utf-8")
+
+    por_estado: Dict[str, List[Dict[str, Any]]] = {}
+    por_area: Dict[str, List[Dict[str, Any]]] = {}
 
     for artigo in ordenados:
         try:
             html_pagina = _render_pagina_artigo(artigo, ordenados)
             (CONCURSOS_DIR / f"{artigo['slug']}.html").write_text(html_pagina, encoding="utf-8")
+            uf = (artigo.get("estado") or "Nacional").strip()
+            cat = (artigo.get("categoria") or "Concursos").strip()
+            por_estado.setdefault(uf, []).append(artigo)
+            por_area.setdefault(cat, []).append(artigo)
         except Exception as exc:
             logger.warning("Erro ao gerar página SEO para '%s': %s", artigo.get("slug"), exc)
 
-    _escrever_sitemap_e_robots(ordenados)
-    logger.info("Site SEO gerado em %s (%d artigo(s)).", DOCS_DIR, len(ordenados))
+    hub_urls: List[str] = []
+    for uf, lista in por_estado.items():
+        uf_slug = gerar_slug(uf, max_len=20)
+        url_hub = f"{site_url}/estados/{uf_slug}.html"
+        hub_urls.append(url_hub)
+        html_hub = _render_hub(
+            titulo_hub=f"Concursos Abertos em {uf}",
+            descricao_hub=f"Lista atualizada de editais e concursos públicos abertos em {uf}. Vagas, salários e alertas no Telegram.",
+            url_canonica=url_hub,
+            artigos_filtrados=lista,
+        )
+        (ESTADOS_DIR / f"{uf_slug}.html").write_text(html_hub, encoding="utf-8")
+
+    for cat, lista in por_area.items():
+        area_slug = gerar_slug(cat, max_len=30)
+        url_hub = f"{site_url}/areas/{area_slug}.html"
+        hub_urls.append(url_hub)
+        html_hub = _render_hub(
+            titulo_hub=f"Concursos na Área {cat}",
+            descricao_hub=f"Editais e vagas recentes de concursos públicos na área {cat} em todo o Brasil.",
+            url_canonica=url_hub,
+            artigos_filtrados=lista,
+            categoria_oferta=cat,
+        )
+        (AREAS_DIR / f"{area_slug}.html").write_text(html_hub, encoding="utf-8")
+
+    _escrever_rss(ordenados)
+    _escrever_sitemap_e_robots(ordenados, hub_urls)
+    logger.info(
+        "Site SEO gerado em %s (%d artigo(s), %d hub(s) de estado/área + feed.xml).",
+        DOCS_DIR,
+        len(ordenados),
+        len(hub_urls),
+    )
