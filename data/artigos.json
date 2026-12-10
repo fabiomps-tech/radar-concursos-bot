@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "slug": "cetesb-sp-abre-concursos-publicos-para-diversos-cargos",
+    "titulo": "CETESB - SP abre concursos públicos para diversos cargos",
+    "link_fonte": "https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos",
+    "fonte": "PCI Concursos",
+    "publicado_em": "2026-12-10",
+    "orgao": "CETESB",
+    "estado": "SP",
+    "salario": "Não informado",
+    "vagas": "Não informado",
+    "escolaridade": "Não informado",
+    "resumo_curto": "A Companhia Ambiental do Estado de São Paulo (CETESB) abriu concursos públicos para o preenchimento de diversos cargos.",
+    "categoria": "Administrativo"
+  },
+  {
+    "slug": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00",
+    "titulo": "SP-Águas - SP abre concurso público com salários de até R$ 12.070,00",
+    "link_fonte": "https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
+    "fonte": "PCI Concursos",
+    "publicado_em": "2026-12-10",
+    "orgao": "SP-Águas",
+    "estado": "SP",
+    "salario": "Até R$ 12.070,00",
+    "vagas": "Não informado",
+    "escolaridade": "Não informado",
+    "resumo_curto": "SP-Águas - SP abre concurso público com salários de até R$ 12.070,00.",
+    "categoria": "Outros"
+  },
+  {
+    "slug": "prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d",
+    "titulo": "Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil",
+    "link_fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
+    "fonte": "PCI Concursos",
+    "publicado_em": "2026-12-10",
+    "orgao": "Não informado",
+    "estado": "Não informado",
+    "salario": "Não informado",
+    "vagas": "Não informado",
+    "escolaridade": "Não informado",
+    "resumo_curto": "Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil",
+    "categoria": "Concursos"
+  },
+  {
+    "slug": "pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro",
+    "titulo": "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado prorrogado",
+    "link_fonte": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+    "fonte": "PCI Concursos",
+    "publicado_em": "2026-12-10",
+    "orgao": "PM SP",
+    "estado": "SP",
+    "salario": "Não informado",
+    "vagas": "2.000 vagas",
+    "escolaridade": "Não informado",
+    "resumo_curto": "O edital do concurso público da PM de São Paulo para o cargo de Aluno-Soldado foi prorrogado.",
+    "categoria": "Policial"
+  },
+  {
+    "slug": "prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r",
+    "titulo": "Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71",
+    "link_fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540",
+    "fonte": "PCI Concursos",
+    "publicado_em": "2026-12-10",
+    "orgao": "Prefeitura de Guaratinguetá",
+    "estado": "SP",
+    "salario": "Até R$ 18.540,71",
+    "vagas": "Não informado",
+    "escolaridade": "Não informado",
+    "resumo_curto": "A Prefeitura de Guaratinguetá - SP abriu concurso público oferecendo remunerações de até R$ 18.540,71.",
+    "categoria": "Prefeituras"
+  }
+]
