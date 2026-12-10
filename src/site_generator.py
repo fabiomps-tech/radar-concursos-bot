@@ -448,6 +448,7 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{seo_title}</title>
   <meta name="description" content="{meta_desc_esc}">
+  <meta name="google-site-verification" content="TRA2swagJFm_AEaFS_9gH0sJFUzVpuoLsl7biK9So5g" />
   <link rel="canonical" href="{url_canonica}">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{seo_title}">
@@ -569,6 +570,7 @@ def _render_index(artigos: List[Dict[str, Any]]) -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Radar Concursos Brasil — Novos Editais, Vagas e Salários Hoje</title>
   <meta name="description" content="Acompanhe os novos editais de concursos públicos no Brasil atualizados a cada 2 horas. Vagas, salários, escolaridade e alertas grátis no Telegram.">
+  <meta name="google-site-verification" content="TRA2swagJFm_AEaFS_9gH0sJFUzVpuoLsl7biK9So5g" />
   <link rel="canonical" href="{site_url}/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Radar Concursos Brasil — Novos Editais e Vagas">
