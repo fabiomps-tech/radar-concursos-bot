@@ -1,0 +1,47 @@
+{
+  "Policial": {
+    "titulo": "Preparatório Completo para Carreiras Policiais",
+    "cta": "Ver curso e apostila policial",
+    "url": ""
+  },
+  "Tribunais": {
+    "titulo": "Preparatório para Tribunais e Carreiras Jurídicas",
+    "cta": "Acessar material para Tribunais",
+    "url": ""
+  },
+  "Fiscal": {
+    "titulo": "Preparatório para Área Fiscal e Controle",
+    "cta": "Conferir curso para Área Fiscal",
+    "url": ""
+  },
+  "Saúde": {
+    "titulo": "Apostilas e Questões Comentadas para Área da Saúde",
+    "cta": "Ver material preparatório de Saúde",
+    "url": ""
+  },
+  "Educação": {
+    "titulo": "Preparatório para Concursos de Professores e Educação",
+    "cta": "Ver apostila para Educação",
+    "url": ""
+  },
+  "Bancário": {
+    "titulo": "Curso Focado em Concursos Bancários",
+    "cta": "Acessar preparatório bancário",
+    "url": ""
+  },
+  "Prefeituras": {
+    "titulo": "Apostila Completa para Concursos de Prefeituras",
+    "cta": "Conferir apostila atualizada",
+    "url": ""
+  },
+  "Administrativo": {
+    "titulo": "Preparatório para Cargos Administrativos (Médio e Superior)",
+    "cta": "Ver curso administrativo",
+    "url": ""
+  },
+  "default": {
+    "titulo": "Comece a estudar hoje com material focado no edital",
+    "cta": "Confira o material preparatório recomendado",
+    "url": ""
+  }
+}

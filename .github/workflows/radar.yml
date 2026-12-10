@@ -37,14 +37,14 @@ jobs:
           AFFILIATE_LINK: ${{ secrets.AFFILIATE_LINK }}
         run: python src/main.py
 
-      - name: Commit e push do histórico atualizado
+      - name: Commit e push do histórico e site SEO atualizados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet data/enviados.json; then
-            git add data/enviados.json
-            git commit -m "chore: atualiza data/enviados.json [skip ci]"
+          git add data/enviados.json data/artigos.json docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza editais e site SEO [skip ci]"
             git push
           else
-            echo "Nenhuma alteração em data/enviados.json."
+            echo "Nenhuma alteração em data/ ou docs/."
           fi

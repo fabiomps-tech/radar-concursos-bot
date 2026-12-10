@@ -9,6 +9,7 @@ from typing import Any, Dict, Optional
 
 import requests
 
+from src.afiliados import obter_oferta_afiliado
 from src.coletor import NoticiaConcurso
 
 logger = logging.getLogger(__name__)
@@ -30,12 +31,10 @@ def formatar_mensagem_html(
     """
     Monta a mensagem HTML para o Telegram.
     Se `dados` for None (fallback da API do Gemini), gera um alerta simplificado.
+    Usa `config/afiliados.json` por categoria com fallback para `AFFILIATE_LINK`.
     """
-    link_afiliado = (
-        affiliate_link
-        if affiliate_link is not None
-        else os.getenv("AFFILIATE_LINK", "").strip()
-    )
+    categoria_bruta = dados.get("categoria") if dados else None
+    oferta = obter_oferta_afiliado(categoria=categoria_bruta, fallback_url=affiliate_link)
     link_noticia_esc = html.escape(noticia.link, quote=True)
     titulo_esc = _esc(noticia.titulo, padrao="Nova atualização de concurso")
 
@@ -71,13 +70,15 @@ def formatar_mensagem_html(
             f"🔗 <a href=\"{link_noticia_esc}\">Acessar matéria completa ({_esc(noticia.fonte)})</a>",
         ]
 
-    if link_afiliado:
-        link_afiliado_esc = html.escape(link_afiliado, quote=True)
+    if oferta and oferta.get("url"):
+        link_afiliado_esc = html.escape(oferta["url"], quote=True)
+        titulo_oferta = _esc(oferta.get("titulo"), "Comece a estudar hoje")
+        cta_oferta = _esc(oferta.get("cta"), "Confira o material preparatório recomendado")
         linhas.extend(
             [
                 "",
                 "━━━━━━━━━━━━━━━━━━━━",
-                f"📚 <b>Comece a estudar hoje:</b> <a href=\"{link_afiliado_esc}\">Confira o material preparatório recomendado</a>",
+                f"📚 <b>{titulo_oferta}:</b> <a href=\"{link_afiliado_esc}\">{cta_oferta}</a>",
             ]
         )
 
@@ -89,6 +90,7 @@ def enviar_mensagem_telegram(
     url_materia: str,
     bot_token: Optional[str] = None,
     chat_id: Optional[str] = None,
+    url_artigo_site: Optional[str] = None,
 ) -> bool:
     """Envia a mensagem HTML formatada com botão inline para o canal/grupo do Telegram."""
     token = (bot_token or os.getenv("TELEGRAM_BOT_TOKEN", "")).strip()
@@ -98,6 +100,20 @@ def enviar_mensagem_telegram(
         logger.error("TELEGRAM_BOT_TOKEN ou TELEGRAM_CHAT_ID não configurados.")
         return False
 
+    botoes = [
+        {
+            "text": "📄 Abrir matéria completa",
+            "url": url_materia,
+        }
+    ]
+    if url_artigo_site:
+        botoes.append(
+            {
+                "text": "🌐 Ver no Radar Concursos",
+                "url": url_artigo_site,
+            }
+        )
+
     endpoint = f"https://api.telegram.org/bot{token}/sendMessage"
     payload = {
         "chat_id": destino,
@@ -105,14 +121,7 @@ def enviar_mensagem_telegram(
         "parse_mode": "HTML",
         "disable_web_page_preview": False,
         "reply_markup": {
-            "inline_keyboard": [
-                [
-                    {
-                        "text": "📄 Abrir matéria completa",
-                        "url": url_materia,
-                    }
-                ]
-            ]
+            "inline_keyboard": [botoes]
         },
     }
 

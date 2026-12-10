@@ -1,0 +1,633 @@
+"""Gerador automático de site estático SEO (GitHub Pages) em docs/."""
+
+from __future__ import annotations
+
+import html
+import json
+import logging
+import os
+import re
+import unicodedata
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List
+
+from src.afiliados import obter_oferta_afiliado
+
+logger = logging.getLogger(__name__)
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DOCS_DIR = BASE_DIR / "docs"
+CONCURSOS_DIR = DOCS_DIR / "concursos"
+
+DEFAULT_SITE_URL = "https://fabiomps-tech.github.io/radar-concursos-bot"
+TELEGRAM_CHANNEL_URL = "https://t.me/radar_concursos_brasil_br"
+TELEGRAM_CHANNEL_HANDLE = "@radar_concursos_brasil_br"
+
+
+def gerar_slug(texto: str, max_len: int = 75) -> str:
+    """Converte título em slug amigável para URL SEO."""
+    normalizado = unicodedata.normalize("NFKD", texto or "")
+    ascii_str = normalizado.encode("ascii", "ignore").decode("ascii").lower()
+    slug = re.sub(r"[^a-z0-9]+", "-", ascii_str).strip("-")
+    slug = slug[:max_len].strip("-")
+    return slug or "concurso-publico"
+
+
+def _esc(valor: Any, padrao: str = "Não informado") -> str:
+    txt = str(valor).strip() if valor is not None else ""
+    return html.escape(txt or padrao)
+
+
+def _site_url() -> str:
+    return (os.getenv("SITE_BASE_URL", DEFAULT_SITE_URL).strip() or DEFAULT_SITE_URL).rstrip("/")
+
+
+def _escrever_css() -> None:
+    css = """/* Radar Concursos Brasil - Tema Editorial Responsivo */
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-dark: #1e40af;
+  --accent: #0ea5e9;
+  --telegram: #0088cc;
+  --green: #059669;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header.topbar {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #fff;
+  padding: 28px 0 32px;
+  margin-bottom: 28px;
+}
+
+header.topbar h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+header.topbar h1 a { color: #fff; text-decoration: none; }
+
+header.topbar p.subtitle {
+  color: #cbd5e1;
+  margin-top: 6px;
+  font-size: 1rem;
+}
+
+.cta-telegram {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--telegram);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 11px 18px;
+  border-radius: 999px;
+  margin-top: 16px;
+  text-decoration: none !important;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.cta-telegram:hover { transform: translateY(-1px); opacity: .94; }
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.filters input, .filters select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.15);
+  transform: translateY(-2px);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: var(--primary-dark);
+  text-transform: uppercase;
+}
+
+.badge.uf { background: #ecfdf5; color: #065f46; }
+
+.card h2 {
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.card h2 a { color: var(--text); }
+.card h2 a:hover { color: var(--primary); }
+
+.meta-list {
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.article-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.breadcrumb {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.article-box h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin: 10px 0 18px;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.spec-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.spec-item span.label {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.spec-item strong {
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.resumo-texto {
+  font-size: 1.06rem;
+  margin: 18px 0 24px;
+  color: #1e293b;
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+
+.btn-primary { background: var(--primary); color: #fff !important; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-telegram { background: var(--telegram); color: #fff !important; }
+.btn-affiliate { background: var(--green); color: #fff !important; }
+
+.promo-box {
+  background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.promo-box h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.promo-box p { color: var(--muted); font-size: 0.94rem; margin-bottom: 12px; }
+
+.related {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin-bottom: 36px;
+}
+
+.related h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.related ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+
+footer.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0 36px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.empty-state {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 36px;
+}
+
+@media (max-width: 720px) {
+  .filters { grid-template-columns: 1fr; }
+  header.topbar h1 { font-size: 1.5rem; }
+  .article-box { padding: 20px; }
+}
+"""
+    (DOCS_DIR / "style.css").write_text(css, encoding="utf-8")
+
+
+def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]) -> str:
+    site_url = _site_url()
+    slug = artigo["slug"]
+    url_canonica = f"{site_url}/concursos/{slug}.html"
+
+    titulo = _esc(artigo.get("titulo"), "Concurso Público")
+    orgao = _esc(artigo.get("orgao"))
+    estado = _esc(artigo.get("estado"))
+    vagas = _esc(artigo.get("vagas"))
+    salario = _esc(artigo.get("salario"))
+    escolaridade = _esc(artigo.get("escolaridade"))
+    categoria = _esc(artigo.get("categoria"), "Concursos")
+    resumo = _esc(artigo.get("resumo_curto"), artigo.get("titulo", ""))
+    fonte = _esc(artigo.get("fonte"), "Fonte Oficial")
+    link_fonte = html.escape(artigo.get("link_fonte") or "#", quote=True)
+    publicado_iso = _esc(artigo.get("publicado_em"), datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+
+    seo_title = f"{orgao} ({estado}): {vagas}, Salário {salario} | Radar Concursos"
+    meta_desc = f"Edital e atualização: {artigo.get('titulo', '')}. Órgão: {artigo.get('orgao', '')}, Vagas: {artigo.get('vagas', '')}, Salário: {artigo.get('salario', '')}."
+    meta_desc_esc = html.escape(meta_desc[:158], quote=True)
+
+    json_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "NewsArticle",
+            "headline": artigo.get("titulo", ""),
+            "datePublished": artigo.get("publicado_em") or datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "description": meta_desc[:160],
+            "author": {"@type": "Organization", "name": "Radar Concursos Brasil"},
+            "publisher": {"@type": "Organization", "name": "Radar Concursos Brasil"},
+            "mainEntityOfPage": url_canonica,
+        },
+        ensure_ascii=False,
+    )
+
+    oferta = obter_oferta_afiliado(artigo.get("categoria"))
+    if oferta:
+        bloco_afiliado = f"""
+      <div class="promo-box">
+        <h3>📚 {_esc(oferta["titulo"])}</h3>
+        <p>Prepare-se com foco na área <strong>{categoria}</strong> e aumente suas chances de aprovação.</p>
+        <a class="btn btn-affiliate" href="{html.escape(oferta["url"], quote=True)}" target="_blank" rel="noopener sponsored">{_esc(oferta["cta"])} →</a>
+      </div>
+"""
+    else:
+        bloco_afiliado = f"""
+      <div class="promo-box">
+        <h3>🔔 Receba novos editais em tempo real no Telegram</h3>
+        <p>Nosso robô monitora concursos públicos no Brasil a cada 2 horas e envia alertas resumidos gratuitamente no canal <strong>{TELEGRAM_CHANNEL_HANDLE}</strong>.</p>
+        <a class="btn btn-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">Entrar no canal grátis →</a>
+      </div>
+"""
+
+    relacionados_html = ""
+    outros = [r for r in recentes if r.get("slug") != slug][:6]
+    if outros:
+        itens_li = "\n".join(
+            f'          <li><a href="{html.escape(r["slug"], quote=True)}.html">{_esc(r.get("titulo"))}</a> <small>({_esc(r.get("estado"))} · {_esc(r.get("categoria"), "Concursos")})</small></li>'
+            for r in outros
+        )
+        relacionados_html = f"""
+    <section class="related">
+      <h2>Outros concursos recentes</h2>
+      <ul>
+{itens_li}
+      </ul>
+    </section>
+"""
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{seo_title}</title>
+  <meta name="description" content="{meta_desc_esc}">
+  <link rel="canonical" href="{url_canonica}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{seo_title}">
+  <meta property="og:description" content="{meta_desc_esc}">
+  <meta property="og:url" content="{url_canonica}">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{json_ld}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1><a href="../index.html">🚨 Radar Concursos Brasil</a></h1>
+      <p class="subtitle">Monitoramento automático de novos editais e concursos públicos em todo o Brasil.</p>
+      <a class="cta-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Receber alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-box">
+      <div class="breadcrumb"><a href="../index.html">Início</a> › {categoria} › {estado}</div>
+      <div class="badges">
+        <span class="badge">{categoria}</span>
+        <span class="badge uf">{estado}</span>
+      </div>
+      <h1>{titulo}</h1>
+
+      <div class="specs-grid">
+        <div class="spec-item"><span class="label">Órgão</span><strong>{orgao}</strong></div>
+        <div class="spec-item"><span class="label">Estado</span><strong>{estado}</strong></div>
+        <div class="spec-item"><span class="label">Vagas</span><strong>{vagas}</strong></div>
+        <div class="spec-item"><span class="label">Salário</span><strong>{salario}</strong></div>
+        <div class="spec-item"><span class="label">Escolaridade</span><strong>{escolaridade}</strong></div>
+        <div class="spec-item"><span class="label">Atualizado em</span><strong>{publicado_iso}</strong></div>
+      </div>
+
+      <p class="resumo-texto">{resumo}</p>
+
+      <div class="actions-row">
+        <a class="btn btn-primary" href="{link_fonte}" target="_blank" rel="noopener">📄 Ler matéria completa ({fonte})</a>
+        <a class="btn btn-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal do Telegram</a>
+      </div>
+{bloco_afiliado}
+    </article>
+{relacionados_html}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · Atualizado automaticamente a cada 2 horas · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def _render_index(artigos: List[Dict[str, Any]]) -> str:
+    site_url = _site_url()
+    estados = sorted({(a.get("estado") or "Não informado").strip() for a in artigos if a.get("estado")})
+    categorias = sorted({(a.get("categoria") or "Outros").strip() for a in artigos if a.get("categoria")})
+
+    opcoes_estados = "\n".join(
+        f'        <option value="{html.escape(e, quote=True)}">{html.escape(e)}</option>'
+        for e in estados
+    )
+    opcoes_categorias = "\n".join(
+        f'        <option value="{html.escape(c, quote=True)}">{html.escape(c)}</option>'
+        for c in categorias
+    )
+
+    if artigos:
+        cards = []
+        for a in artigos:
+            slug = html.escape(a["slug"], quote=True)
+            titulo = _esc(a.get("titulo"))
+            orgao = _esc(a.get("orgao"))
+            estado = _esc(a.get("estado"))
+            vagas = _esc(a.get("vagas"))
+            salario = _esc(a.get("salario"))
+            categoria = _esc(a.get("categoria"), "Concursos")
+            data_pub = _esc(a.get("publicado_em"), "")
+            cards.append(
+                f"""      <article class="card" data-estado="{html.escape(a.get('estado') or '', quote=True)}" data-categoria="{html.escape(a.get('categoria') or '', quote=True)}" data-busca="{html.escape((a.get('titulo','') + ' ' + a.get('orgao','') + ' ' + a.get('estado','')).lower(), quote=True)}">
+        <div class="badges">
+          <span class="badge">{categoria}</span>
+          <span class="badge uf">{estado}</span>
+        </div>
+        <h2><a href="concursos/{slug}.html">{titulo}</a></h2>
+        <ul class="meta-list">
+          <li>🏛 <strong>Órgão:</strong> {orgao}</li>
+          <li>🎯 <strong>Vagas:</strong> {vagas}</li>
+          <li>💰 <strong>Salário:</strong> {salario}</li>
+        </ul>
+        <div class="card-footer">
+          <span>{data_pub}</span>
+          <a href="concursos/{slug}.html">Ver detalhes →</a>
+        </div>
+      </article>"""
+            )
+        grid_html = f'<section class="grid" id="lista-concursos">\n' + "\n".join(cards) + "\n    </section>"
+    else:
+        grid_html = """    <div class="empty-state">
+      <h2>Monitoramento ativo!</h2>
+      <p>Os próximos editais coletados pelo robô aparecerão automaticamente aqui e no nosso canal do Telegram.</p>
+    </div>"""
+
+    atualizado_em = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar Concursos Brasil — Novos Editais, Vagas e Salários Hoje</title>
+  <meta name="description" content="Acompanhe os novos editais de concursos públicos no Brasil atualizados a cada 2 horas. Vagas, salários, escolaridade e alertas grátis no Telegram.">
+  <link rel="canonical" href="{site_url}/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Radar Concursos Brasil — Novos Editais e Vagas">
+  <meta property="og:description" content="Monitoramento automático de concursos públicos no Brasil com alertas em tempo real no Telegram.">
+  <meta property="og:url" content="{site_url}/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>🚨 Radar Concursos Brasil</h1>
+      <p class="subtitle">Novos editais, vagas e salários de concursos públicos no Brasil — atualizado automaticamente a cada 2 horas.</p>
+      <a class="cta-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal de alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Filtros de concursos">
+      <input type="search" id="filtro-busca" placeholder="Buscar por órgão, cargo, cidade ou estado...">
+      <select id="filtro-estado">
+        <option value="">Todos os estados</option>
+{opcoes_estados}
+      </select>
+      <select id="filtro-categoria">
+        <option value="">Todas as áreas</option>
+{opcoes_categorias}
+      </select>
+    </section>
+
+    {grid_html}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · Última atualização: {atualizado_em} · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {{
+      const busca = document.getElementById('filtro-busca');
+      const estado = document.getElementById('filtro-estado');
+      const categoria = document.getElementById('filtro-categoria');
+      const cards = Array.from(document.querySelectorAll('#lista-concursos .card'));
+
+      function filtrar() {{
+        const q = (busca.value || '').trim().toLowerCase();
+        const uf = estado.value;
+        const cat = categoria.value;
+        cards.forEach(card => {{
+          const matchQ = !q || (card.dataset.busca || '').includes(q);
+          const matchUf = !uf || card.dataset.estado === uf;
+          const matchCat = !cat || card.dataset.categoria === cat;
+          card.style.display = (matchQ && matchUf && matchCat) ? '' : 'none';
+        }});
+      }}
+
+      if (busca && estado && categoria) {{
+        busca.addEventListener('input', filtrar);
+        estado.addEventListener('change', filtrar);
+        categoria.addEventListener('change', filtrar);
+      }}
+    }})();
+  </script>
+</body>
+</html>
+"""
+
+
+def _escrever_sitemap_e_robots(artigos: List[Dict[str, Any]]) -> None:
+    site_url = _site_url()
+    hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    urls = [
+        f"  <url><loc>{site_url}/</loc><lastmod>{hoje}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"
+    ]
+    for a in artigos:
+        slug = a["slug"]
+        lastmod = a.get("publicado_em") or hoje
+        urls.append(
+            f"  <url><loc>{site_url}/concursos/{slug}.html</loc><lastmod>{lastmod}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>"
+        )
+
+    sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(urls)
+        + "\n</urlset>\n"
+    )
+    (DOCS_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+
+    robots = f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n"
+    (DOCS_DIR / "robots.txt").write_text(robots, encoding="utf-8")
+
+
+def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
+    """Reconstrói todo o site estático SEO em docs/ a partir de data/artigos.json."""
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    CONCURSOS_DIR.mkdir(parents=True, exist_ok=True)
+    (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
+
+    # Ordena do mais recente para o mais antigo
+    ordenados = list(reversed(artigos))
+
+    _escrever_css()
+    (DOCS_DIR / "index.html").write_text(_render_index(ordenados), encoding="utf-8")
+
+    for artigo in ordenados:
+        try:
+            html_pagina = _render_pagina_artigo(artigo, ordenados)
+            (CONCURSOS_DIR / f"{artigo['slug']}.html").write_text(html_pagina, encoding="utf-8")
+        except Exception as exc:
+            logger.warning("Erro ao gerar página SEO para '%s': %s", artigo.get("slug"), exc)
+
+    _escrever_sitemap_e_robots(ordenados)
+    logger.info("Site SEO gerado em %s (%d artigo(s)).", DOCS_DIR, len(ordenados))

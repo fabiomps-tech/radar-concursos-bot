@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar Concursos Brasil — Novos Editais, Vagas e Salários Hoje</title>
+  <meta name="description" content="Acompanhe os novos editais de concursos públicos no Brasil atualizados a cada 2 horas. Vagas, salários, escolaridade e alertas grátis no Telegram.">
+  <link rel="canonical" href="https://fabiomps-tech.github.io/radar-concursos-bot/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Radar Concursos Brasil — Novos Editais e Vagas">
+  <meta property="og:description" content="Monitoramento automático de concursos públicos no Brasil com alertas em tempo real no Telegram.">
+  <meta property="og:url" content="https://fabiomps-tech.github.io/radar-concursos-bot/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>🚨 Radar Concursos Brasil</h1>
+      <p class="subtitle">Novos editais, vagas e salários de concursos públicos no Brasil — atualizado automaticamente a cada 2 horas.</p>
+      <a class="cta-telegram" href="https://t.me/radar_concursos_brasil_br" target="_blank" rel="noopener">📲 Entrar no canal de alertas no Telegram (@radar_concursos_brasil_br)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Filtros de concursos">
+      <input type="search" id="filtro-busca" placeholder="Buscar por órgão, cargo, cidade ou estado...">
+      <select id="filtro-estado">
+        <option value="">Todos os estados</option>
+
+      </select>
+      <select id="filtro-categoria">
+        <option value="">Todas as áreas</option>
+
+      </select>
+    </section>
+
+        <div class="empty-state">
+      <h2>Monitoramento ativo!</h2>
+      <p>Os próximos editais coletados pelo robô aparecerão automaticamente aqui e no nosso canal do Telegram.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · Última atualização: 10/12/2026 13:44 UTC · <a href="https://t.me/radar_concursos_brasil_br" target="_blank" rel="noopener">@radar_concursos_brasil_br</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const busca = document.getElementById('filtro-busca');
+      const estado = document.getElementById('filtro-estado');
+      const categoria = document.getElementById('filtro-categoria');
+      const cards = Array.from(document.querySelectorAll('#lista-concursos .card'));
+
+      function filtrar() {
+        const q = (busca.value || '').trim().toLowerCase();
+        const uf = estado.value;
+        const cat = categoria.value;
+        cards.forEach(card => {
+          const matchQ = !q || (card.dataset.busca || '').includes(q);
+          const matchUf = !uf || card.dataset.estado === uf;
+          const matchCat = !cat || card.dataset.categoria === cat;
+          card.style.display = (matchQ && matchUf && matchCat) ? '' : 'none';
+        });
+      }
+
+      if (busca && estado && categoria) {
+        busca.addEventListener('input', filtrar);
+        estado.addEventListener('change', filtrar);
+        categoria.addEventListener('change', filtrar);
+      }
+    })();
+  </script>
+</body>
+</html>

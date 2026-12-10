@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fabiomps-tech.github.io/radar-concursos-bot/sitemap.xml
