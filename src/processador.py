@@ -1,0 +1,104 @@
+"""Módulo responsável por estruturar notícias de concursos via Google Gemini API."""
+
+from __future__ import annotations
+
+import logging
+import os
+from typing import Any, Dict, Optional
+
+from google import genai
+from pydantic import BaseModel, Field
+
+from src.coletor import NoticiaConcurso
+
+logger = logging.getLogger(__name__)
+
+# Modelo padrão atual (substitui o legado/descontinuado gemini-2.5-flash).
+DEFAULT_GEMINI_MODEL = "gemini-4-hydrogen"
+
+SYSTEM_INSTRUCTION = (
+    "Você é um assistente especializado em concursos públicos no Brasil. "
+    "Analise o título e o resumo fornecidos e extraia os dados estruturados em português. "
+    "Quando alguma informação não estiver explícita no texto, preencha com 'Não informado'. "
+    "Seja objetivo, preciso e não invente valores."
+)
+
+
+class EditalEstruturado(BaseModel):
+    """Schema JSON estruturado retornado pelo Gemini para cada notícia."""
+
+    orgao: str = Field(
+        description="Nome do órgão, prefeitura, tribunal, banco ou instituição do concurso."
+    )
+    estado: str = Field(
+        description="Sigla da UF (ex: SP, RJ, DF) ou 'Nacional' se abrangência nacional."
+    )
+    salario: str = Field(
+        description="Faixa salarial ou remuneração informada (ex: 'Até R$ 8.500,00' ou 'Não informado')."
+    )
+    vagas: str = Field(
+        description="Quantidade de vagas ou cadastro reserva (ex: '150 vagas + CR' ou 'Não informado')."
+    )
+    escolaridade: str = Field(
+        description="Nível de escolaridade exigido (ex: 'Nível Médio', 'Nível Superior', 'Fundamental/Médio/Superior')."
+    )
+    resumo_curto: str = Field(
+        description="Resumo direto de 1 a 2 frases destacando o ponto mais importante da notícia."
+    )
+    categoria: str = Field(
+        description="Categoria do concurso (ex: 'Policial', 'Tribunais', 'Fiscal', 'Saúde', 'Educação', 'Administrativo', 'Bancário', 'Prefeituras', 'Outros')."
+    )
+
+
+def _criar_cliente() -> Optional[genai.Client]:
+    """Cria o cliente oficial google-genai se a chave estiver disponível."""
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        logger.warning("GEMINI_API_KEY não configurada; usando modo fallback.")
+        return None
+    return genai.Client(api_key=api_key)
+
+
+def processar_noticia(
+    noticia: NoticiaConcurso,
+    client: Optional[genai.Client] = None,
+) -> Optional[Dict[str, Any]]:
+    """
+    Envia título e resumo para a API do Gemini e retorna um dicionário estruturado.
+    Em caso de falha na API ou ausência de chave, retorna None para acionar o fallback.
+    """
+    try:
+        genai_client = client or _criar_cliente()
+        if genai_client is None:
+            return None
+
+        modelo = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
+        prompt = (
+            f"Fonte: {noticia.fonte}\n"
+            f"Título: {noticia.titulo}\n"
+            f"Resumo: {noticia.resumo_bruto or 'Sem resumo adicional.'}\n"
+            f"Link: {noticia.link}"
+        )
+
+        interaction = genai_client.interactions.create(
+            model=modelo,
+            system_instruction=SYSTEM_INSTRUCTION,
+            input=prompt,
+            response_format={
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": EditalEstruturado.model_json_schema(),
+            },
+            store=False,
+        )
+
+        texto_json = interaction.output_text
+        if not texto_json:
+            logger.warning("Gemini retornou resposta vazia para: %s", noticia.titulo)
+            return None
+
+        dados = EditalEstruturado.model_validate_json(texto_json)
+        return dados.model_dump()
+    except Exception as exc:
+        logger.error("Erro ao processar notícia no Gemini ('%s'): %s", noticia.titulo, exc)
+        return None
