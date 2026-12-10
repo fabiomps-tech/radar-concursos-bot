@@ -24,10 +24,6 @@ FONTES_RSS = [
         "nome": "G1 Concursos e Emprego",
         "url": "https://g1.globo.com/rss/g1/concursos-e-emprego/",
     },
-    {
-        "nome": "PCI Concursos RSS",
-        "url": "https://www.pciconcursos.com.br/feed/",
-    },
 ]
 
 PCI_NOTICIAS_URL = "https://www.pciconcursos.com.br/noticias/"
@@ -184,18 +180,19 @@ def coletar_todas_fontes() -> List[NoticiaConcurso]:
     consolidados: List[NoticiaConcurso] = []
     links_vistos: set[str] = set()
 
+    # Prioriza PCI Concursos (notícias recentes e específicas de concursos)
+    itens_pci = coletar_pci_noticias()
+    for item in itens_pci:
+        if item.link not in links_vistos:
+            links_vistos.add(item.link)
+            consolidados.append(item)
+
     for fonte in FONTES_RSS:
         itens_rss = coletar_rss(fonte["nome"], fonte["url"])
         for item in itens_rss:
             if item.link not in links_vistos:
                 links_vistos.add(item.link)
                 consolidados.append(item)
-
-    itens_pci = coletar_pci_noticias()
-    for item in itens_pci:
-        if item.link not in links_vistos:
-            links_vistos.add(item.link)
-            consolidados.append(item)
 
     logger.info("Total de itens únicos coletados: %d", len(consolidados))
     return consolidados

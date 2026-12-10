@@ -15,6 +15,8 @@ logger = logging.getLogger(__name__)
 
 # Modelo padrão atual (substitui o legado/descontinuado gemini-2.5-flash).
 DEFAULT_GEMINI_MODEL = "gemini-4-hydrogen"
+FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_TIMEOUT_MS = 20_000
 
 SYSTEM_INSTRUCTION = (
     "Você é um assistente especializado em concursos públicos no Brasil. "
@@ -51,12 +53,18 @@ class EditalEstruturado(BaseModel):
 
 
 def _criar_cliente() -> Optional[genai.Client]:
-    """Cria o cliente oficial google-genai se a chave estiver disponível."""
+    """Cria o cliente oficial google-genai com timeout curto e sem longos retries."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         logger.warning("GEMINI_API_KEY não configurada; usando modo fallback.")
         return None
-    return genai.Client(api_key=api_key)
+    return genai.Client(
+        api_key=api_key,
+        http_options={
+            "timeout": GEMINI_TIMEOUT_MS,
+            "retry_options": {"attempts": 1},
+        },
+    )
 
 
 def processar_noticia(
@@ -65,40 +73,53 @@ def processar_noticia(
 ) -> Optional[Dict[str, Any]]:
     """
     Envia título e resumo para a API do Gemini e retorna um dicionário estruturado.
-    Em caso de falha na API ou ausência de chave, retorna None para acionar o fallback.
+    Tenta o modelo padrão e, se houver indisponibilidade/rate limit, tenta o modelo
+    secundário rápido antes de acionar o fallback simplificado do Telegram.
     """
-    try:
-        genai_client = client or _criar_cliente()
-        if genai_client is None:
-            return None
-
-        modelo = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
-        prompt = (
-            f"Fonte: {noticia.fonte}\n"
-            f"Título: {noticia.titulo}\n"
-            f"Resumo: {noticia.resumo_bruto or 'Sem resumo adicional.'}\n"
-            f"Link: {noticia.link}"
-        )
-
-        interaction = genai_client.interactions.create(
-            model=modelo,
-            system_instruction=SYSTEM_INSTRUCTION,
-            input=prompt,
-            response_format={
-                "type": "text",
-                "mime_type": "application/json",
-                "schema": EditalEstruturado.model_json_schema(),
-            },
-            store=False,
-        )
-
-        texto_json = interaction.output_text
-        if not texto_json:
-            logger.warning("Gemini retornou resposta vazia para: %s", noticia.titulo)
-            return None
-
-        dados = EditalEstruturado.model_validate_json(texto_json)
-        return dados.model_dump()
-    except Exception as exc:
-        logger.error("Erro ao processar notícia no Gemini ('%s'): %s", noticia.titulo, exc)
+    genai_client = client or _criar_cliente()
+    if genai_client is None:
         return None
+
+    modelo_primario = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
+    modelos = [modelo_primario]
+    if FALLBACK_GEMINI_MODEL not in modelos:
+        modelos.append(FALLBACK_GEMINI_MODEL)
+
+    prompt = (
+        f"Fonte: {noticia.fonte}\n"
+        f"Título: {noticia.titulo}\n"
+        f"Resumo: {noticia.resumo_bruto or 'Sem resumo adicional.'}\n"
+        f"Link: {noticia.link}"
+    )
+
+    for modelo in modelos:
+        try:
+            interaction = genai_client.interactions.create(
+                model=modelo,
+                system_instruction=SYSTEM_INSTRUCTION,
+                input=prompt,
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": EditalEstruturado.model_json_schema(),
+                },
+                store=False,
+            )
+
+            texto_json = interaction.output_text
+            if not texto_json:
+                logger.warning("Gemini (%s) retornou resposta vazia para: %s", modelo, noticia.titulo)
+                continue
+
+            dados = EditalEstruturado.model_validate_json(texto_json)
+            return dados.model_dump()
+        except Exception as exc:
+            logger.warning(
+                "Falha no Gemini modelo '%s' para '%s': %s",
+                modelo,
+                noticia.titulo,
+                exc,
+            )
+
+    logger.error("Todos os modelos Gemini falharam para '%s'; acionando fallback.", noticia.titulo)
+    return None
