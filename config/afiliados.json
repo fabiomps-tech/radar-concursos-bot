@@ -1,47 +1,47 @@
 {
   "Policial": {
-    "titulo": "Preparatório Completo para Carreiras Policiais",
-    "cta": "Ver curso e apostila policial",
-    "url": ""
+    "titulo": "Apostilas e Livros para Carreiras Policiais (PM, PC, PF, PRF)",
+    "cta": "Ver materiais preparatórios policiais na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+carreiras+policiais&tag=achadinhos731-20"
   },
   "Tribunais": {
-    "titulo": "Preparatório para Tribunais e Carreiras Jurídicas",
-    "cta": "Acessar material para Tribunais",
-    "url": ""
+    "titulo": "Vade Mecum e Materiais para Tribunais e Carreiras Jurídicas",
+    "cta": "Ver Vade Mecum e livros para Tribunais na Amazon",
+    "url": "https://www.amazon.com.br/s?k=vade+mecum+concurso+tribunais&tag=achadinhos731-20"
   },
   "Fiscal": {
-    "titulo": "Preparatório para Área Fiscal e Controle",
-    "cta": "Conferir curso para Área Fiscal",
-    "url": ""
+    "titulo": "Livros e Questões Comentadas para Área Fiscal e Controle",
+    "cta": "Ver livros para Área Fiscal na Amazon",
+    "url": "https://www.amazon.com.br/s?k=livros+concurso+area+fiscal+contabilidade&tag=achadinhos731-20"
   },
   "Saúde": {
-    "titulo": "Apostilas e Questões Comentadas para Área da Saúde",
-    "cta": "Ver material preparatório de Saúde",
-    "url": ""
+    "titulo": "Apostilas e Questões Comentadas para Concursos da Saúde",
+    "cta": "Ver apostilas de Saúde na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+saude+enfermagem+sus&tag=achadinhos731-20"
   },
   "Educação": {
-    "titulo": "Preparatório para Concursos de Professores e Educação",
-    "cta": "Ver apostila para Educação",
-    "url": ""
+    "titulo": "Apostilas e Legislação Educacional para Professores",
+    "cta": "Ver materiais para Concursos de Educação na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+professor+pedagogia+ldb&tag=achadinhos731-20"
   },
   "Bancário": {
-    "titulo": "Curso Focado em Concursos Bancários",
-    "cta": "Acessar preparatório bancário",
-    "url": ""
+    "titulo": "Apostilas Focadas em Concursos Bancários (BB, Caixa, BNB)",
+    "cta": "Ver apostilas bancárias na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+bancario+conhecimentos+bancarios&tag=achadinhos731-20"
   },
   "Prefeituras": {
-    "titulo": "Apostila Completa para Concursos de Prefeituras",
-    "cta": "Conferir apostila atualizada",
-    "url": ""
+    "titulo": "Apostilas Atualizadas para Concursos de Prefeituras",
+    "cta": "Ver apostilas para Prefeituras na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+prefeitura+portugues+matematica&tag=achadinhos731-20"
   },
   "Administrativo": {
-    "titulo": "Preparatório para Cargos Administrativos (Médio e Superior)",
-    "cta": "Ver curso administrativo",
-    "url": ""
+    "titulo": "Livros e Apostilas para Cargos Administrativos (Médio e Superior)",
+    "cta": "Ver materiais administrativos na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+agente+administrativo&tag=achadinhos731-20"
   },
   "default": {
-    "titulo": "Comece a estudar hoje com material focado no edital",
-    "cta": "Confira o material preparatório recomendado",
-    "url": ""
+    "titulo": "Comece a estudar hoje com livros e apostilas para concursos",
+    "cta": "Ver materiais preparatórios mais vendidos na Amazon",
+    "url": "https://www.amazon.com.br/s?k=apostila+concurso+publico+atualizada&tag=achadinhos731-20"
   }
 }
