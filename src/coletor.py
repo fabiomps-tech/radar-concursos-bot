@@ -19,14 +19,14 @@ USER_AGENT = (
     "+https://github.com/radar-concursos-bot)"
 )
 
-FONTES_RSS = [
-    {
-        "nome": "G1 Concursos e Emprego",
-        "url": "https://g1.globo.com/rss/g1/concursos-e-emprego/",
-    },
+FONTES_RSS: List[dict] = []
+
+PCI_PAGINAS = [
+    ("PCI Concursos", "https://www.pciconcursos.com.br/noticias/"),
+    ("PCI Concursos Últimas", "https://www.pciconcursos.com.br/ultimas/"),
 ]
 
-PCI_NOTICIAS_URL = "https://www.pciconcursos.com.br/noticias/"
+ANOS_ANTIGOS_BLOQUEADOS = ("/2017/", "/2018/", "/2019/", "/2020/", "/2021/", "/2022/", "/2023/", "/2024/")
 
 PALAVRAS_CHAVE_CONCURSO = (
     "concurso",
@@ -123,54 +123,57 @@ def coletar_rss(nome_fonte: str, url_feed: str) -> List[NoticiaConcurso]:
 
 
 def coletar_pci_noticias() -> List[NoticiaConcurso]:
-    """Coleta notícias recentes diretamente da página do PCI Concursos via BeautifulSoup."""
+    """Coleta notícias recentes diretamente das páginas do PCI Concursos via BeautifulSoup."""
     itens: List[NoticiaConcurso] = []
-    try:
-        resposta = requests.get(
-            PCI_NOTICIAS_URL,
-            headers={"User-Agent": USER_AGENT},
-            timeout=REQUEST_TIMEOUT,
-        )
-        resposta.raise_for_status()
+    links_vistos: set[str] = set()
 
-        soup = BeautifulSoup(resposta.text, "html.parser")
-        links_vistos: set[str] = set()
+    for nome_fonte, url_pagina in PCI_PAGINAS:
+        try:
+            resposta = requests.get(
+                url_pagina,
+                headers={"User-Agent": USER_AGENT},
+                timeout=REQUEST_TIMEOUT,
+            )
+            resposta.raise_for_status()
 
-        for ancora in soup.select("a[href*='/noticias/']"):
-            try:
-                href = (ancora.get("href") or "").strip()
-                titulo = " ".join(ancora.get_text(" ", strip=True).split())
-                if not href or not titulo or len(titulo) < 20:
-                    continue
+            soup = BeautifulSoup(resposta.text, "html.parser")
 
-                link_completo = urljoin(PCI_NOTICIAS_URL, href)
-                if link_completo.rstrip("/") == PCI_NOTICIAS_URL.rstrip("/"):
-                    continue
-                if link_completo in links_vistos:
-                    continue
-                links_vistos.add(link_completo)
+            for ancora in soup.select("a[href*='/noticias/']"):
+                try:
+                    href = (ancora.get("href") or "").strip()
+                    titulo = " ".join(ancora.get_text(" ", strip=True).split())
+                    if not href or not titulo or len(titulo) < 20:
+                        continue
 
-                # Tenta capturar um pequeno trecho de contexto do elemento pai
-                resumo = ""
-                if ancora.parent:
-                    texto_pai = " ".join(ancora.parent.get_text(" ", strip=True).split())
-                    if len(texto_pai) > len(titulo):
-                        resumo = texto_pai
+                    link_completo = urljoin(url_pagina, href)
+                    if link_completo.rstrip("/") == url_pagina.rstrip("/"):
+                        continue
+                    if any(ano in link_completo for ano in ANOS_ANTIGOS_BLOQUEADOS):
+                        continue
+                    if link_completo in links_vistos:
+                        continue
+                    links_vistos.add(link_completo)
 
-                itens.append(
-                    NoticiaConcurso(
-                        titulo=titulo,
-                        link=link_completo,
-                        resumo_bruto=(resumo or titulo)[:1200],
-                        fonte="PCI Concursos",
+                    resumo = ""
+                    if ancora.parent:
+                        texto_pai = " ".join(ancora.parent.get_text(" ", strip=True).split())
+                        if len(texto_pai) > len(titulo):
+                            resumo = texto_pai
+
+                    itens.append(
+                        NoticiaConcurso(
+                            titulo=titulo,
+                            link=link_completo,
+                            resumo_bruto=(resumo or titulo)[:1200],
+                            fonte=nome_fonte,
+                        )
                     )
-                )
-                if len(itens) >= 20:
-                    break
-            except Exception as exc:
-                logger.warning("Erro ao extrair item do PCI Concursos: %s", exc)
-    except Exception as exc:
-        logger.warning("Falha ao coletar página do PCI Concursos: %s", exc)
+                    if len(itens) >= 40:
+                        return itens
+                except Exception as exc:
+                    logger.warning("Erro ao extrair item de %s: %s", nome_fonte, exc)
+        except Exception as exc:
+            logger.warning("Falha ao coletar %s (%s): %s", nome_fonte, url_pagina, exc)
 
     return itens
 
