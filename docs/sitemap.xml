@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/sp.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/nao-informado.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/es.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/ce.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/sp.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/al.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/pa.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/ac.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
@@ -10,14 +12,19 @@
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/go.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/mg.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/estados/rj.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/administrativo.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/concursos.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/educacao.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/administrativo.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/prefeituras.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/policial.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/educacao.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/saude.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/tribunais.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/areas/outros.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/supermercado-abre-120-vagas-de-emprego-em-vinhedo-veja-como-se-candidatar.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/instituto-coca-cola-oferece-100-vagas-para-cursos-de-capacitacao-profission.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/shopping-de-indaiatuba-abre-90-vagas-de-emprego-durante-processo-de-ampliac.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufes-abre-concursos-para-professor-com-salario-de-ate-r-9-5-mil.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/concurso-para-professor-no-ceara-tem-2-5-mil-vagas-e-salarios-de-ate-r-3-5.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/regiao-de-ribeirao-preto-contrata-auxiliar-de-cobranca-engenheiro-de-projet.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sead-ma-abre-concurso-publico-com-salarios-de-ate-r-14-950-78.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-sala.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
