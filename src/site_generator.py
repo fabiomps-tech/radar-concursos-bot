@@ -22,6 +22,7 @@ DOCS_DIR = BASE_DIR / "docs"
 CONCURSOS_DIR = DOCS_DIR / "concursos"
 ESTADOS_DIR = DOCS_DIR / "estados"
 AREAS_DIR = DOCS_DIR / "areas"
+REVIEWS_DIR = DOCS_DIR / "reviews"
 
 DEFAULT_SITE_URL = "https://fabiomps-tech.github.io/radar-concursos-bot"
 TELEGRAM_CHANNEL_URL = "https://t.me/radar_concursos_brasil_br"
@@ -554,6 +555,158 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
 """
 
 
+REVIEWS_CURSOS = [
+    {
+        "slug": "reset-concursos-vale-a-pena",
+        "nome": "RESET Concursos",
+        "titulo_seo": "RESET Concursos Vale a Pena em 2026? Análise Completa para Carreiras Policiais",
+        "meta_desc": "Veja se a mentoria RESET Concursos vale a pena para PM, PC, PF, PRF e Guarda Municipal. Para quem é indicada, como funciona na Hotmart e link oficial.",
+        "categoria": "Carreiras Policiais",
+        "hotlink": "https://go.hotmart.com/V108889209F",
+        "cta": "Acessar página oficial do RESET Concursos →",
+        "paragrafos": [
+            "Quem estuda para concursos policiais — como Polícia Militar (PM), Polícia Civil (PC), Polícia Federal (PF), PRF e Guardas Municipais — costuma enfrentar o mesmo obstáculo: excesso de PDFs longos sem um cronograma claro do que priorizar até a data da prova.",
+            "A mentoria RESET Concursos foi estruturada justamente para organizar a rotina de estudos com foco em carreiras policiais, trazendo direcionamento prático para quem está começando do zero ou já estuda há meses sem evoluir nos simulados.",
+            "A inscrição é processada diretamente pela plataforma Hotmart, que oferece ambiente seguro de pagamento, acesso imediato após a confirmação e garantia legal prevista na página oficial do produtor. Antes de comprar, vale conferir o conteúdo programático atualizado e o prazo de acesso diretamente no site oficial."
+        ],
+        "para_quem": [
+            "Candidatos focados em PM, PC, PF, PRF, Polícia Penal ou Guarda Municipal;",
+            "Quem precisa de organização de ciclos de estudo e revisão dirigida;",
+            "Quem quer parar de perder tempo montando cronograma do zero."
+        ],
+        "faq": [
+            ("O RESET Concursos é vendido pela Hotmart?", "Sim. O acesso e o pagamento são gerenciados pela Hotmart, com liberação imediata após aprovação."),
+            ("Serve para quem está começando do zero?", "Sim, a proposta da mentoria é justamente estruturar a base e o ritmo de estudos para carreiras policiais."),
+            ("Onde vejo o valor atualizado e a garantia?", "Os valores, bônus e condições de garantia ficam sempre atualizados na página oficial do produtor na Hotmart.")
+        ]
+    },
+    {
+        "slug": "academia-de-portugues-vale-a-pena",
+        "nome": "Academia de Português",
+        "titulo_seo": "Academia de Português para Concursos Vale a Pena em 2026? Análise Completa",
+        "meta_desc": "Descubra se a Academia de Português para Concursos vale a pena. Avaliação 4.9★ na Hotmart, para quais editais serve (Prefeituras, Tribunais, Bancos) e acesso oficial.",
+        "categoria": "Língua Portuguesa",
+        "hotlink": "https://go.hotmart.com/J108889360Q",
+        "cta": "Acessar página oficial da Academia de Português →",
+        "paragrafos": [
+            "Em praticamente 100% dos concursos públicos no Brasil — de Prefeituras e cargos administrativos até Tribunais (como TJ-SP) e bancos — Língua Portuguesa é a disciplina com maior peso ou o principal critério de eliminação.",
+            "A Academia de Português é um dos treinamentos mais bem avaliados na Hotmart (nota média 4.9★), voltado para descomplicar interpretação de texto, gramática aplicada e resolução de questões das principais bancas (FCC, FGV, Vunesp, Cebraspe e bancas municipais).",
+            "Por ser uma matéria transversal, dominar Português aumenta sua pontuação em qualquer edital que você decidir prestar ao longo do ano. Todo o acesso é feito pela Hotmart com pagamento seguro e garantia conforme as regras exibidas na página oficial."
+        ],
+        "para_quem": [
+            "Candidatos de Prefeituras, Tribunais, Bancos e áreas Administrativas;",
+            "Quem trava em interpretação de texto, crase, concordância e sintaxe;",
+            "Quem busca uma base sólida em Português que serve para múltiplos concursos."
+        ],
+        "faq": [
+            ("A Academia de Português serve para bancas como Vunesp, FGV e Cebraspe?", "Sim, o domínio da gramática e interpretação aplicada ajuda a elevar o índice de acertos em qualquer banca organizadora."),
+            ("Como funciona o acesso ao curso?", "A matrícula é feita pela Hotmart com acesso online imediato para assistir do computador ou celular."),
+            ("Onde conferir o conteúdo completo e o preço atual?", "Basta clicar no botão oficial acima para ver a grade completa, depoimentos de alunos e condições atuais.")
+        ]
+    }
+]
+
+
+def _render_review_curso(review: Dict[str, Any]) -> str:
+    site_url = _site_url()
+    og_image_url = f"{site_url}/og-banner.svg"
+    url_canonica = f"{site_url}/reviews/{review['slug']}.html"
+
+    paragrafos_html = "\n".join(
+        f'      <p class="resumo-texto">{html.escape(p)}</p>' for p in review["paragrafos"]
+    )
+    lista_para_quem = "\n".join(
+        f"        <li>{html.escape(item)}</li>" for item in review["para_quem"]
+    )
+    faq_html = "\n".join(
+        f"""        <details style="margin:10px 0;padding:12px 14px;background:var(--bg);border:1px solid var(--border);border-radius:8px;">
+          <summary style="cursor:pointer;font-weight:700;">{html.escape(p)}</summary>
+          <p style="margin-top:8px;color:var(--muted);">{html.escape(r)}</p>
+        </details>"""
+        for p, r in review["faq"]
+    )
+    faq_schema = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": p,
+                    "acceptedAnswer": {"@type": "Answer", "text": r},
+                }
+                for p, r in review["faq"]
+            ],
+        },
+        ensure_ascii=False,
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(review["titulo_seo"])} | Radar Concursos Brasil</title>
+  <meta name="description" content="{html.escape(review["meta_desc"], quote=True)}">
+  <meta name="google-site-verification" content="TRA2swagJFm_AEaFS_9gH0sJFUzVpuoLsl7biK9So5g" />
+  <link rel="canonical" href="{url_canonica}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{html.escape(review["titulo_seo"])}">
+  <meta property="og:description" content="{html.escape(review["meta_desc"], quote=True)}">
+  <meta property="og:url" content="{url_canonica}">
+  <meta property="og:image" content="{og_image_url}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{faq_schema}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1><a href="../index.html">🚨 Radar Concursos Brasil</a></h1>
+      <p class="subtitle">Análises e guias de preparação para concursos públicos no Brasil.</p>
+      <a class="cta-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Receber alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-box">
+      <div class="breadcrumb"><a href="../index.html">Início</a> › <a href="../cursos.html">Cursos Recomendados</a> › {html.escape(review["nome"])}</div>
+      <div class="badges">
+        <span class="badge">{html.escape(review["categoria"])}</span>
+        <span class="badge uf">Guia 2026</span>
+      </div>
+      <h1>{html.escape(review["titulo_seo"])}</h1>
+
+{paragrafos_html}
+
+      <h2 style="font-size:1.2rem;margin:20px 0 10px;">Para quem é indicado</h2>
+      <ul style="padding-left:20px;margin-bottom:22px;color:#1e293b;display:flex;flex-direction:column;gap:6px;">
+{lista_para_quem}
+      </ul>
+
+      <div class="promo-box">
+        <h3>🎯 Quer conferir o conteúdo completo e o valor atualizado?</h3>
+        <p>Acesse a página oficial na Hotmart para verificar grade de aulas, bônus e garantia. <em>(Link de parceiro afiliado — você não paga nada a mais por isso.)</em></p>
+        <a class="btn btn-affiliate" href="{html.escape(review["hotlink"], quote=True)}" target="_blank" rel="noopener sponsored">{html.escape(review["cta"])}</a>
+      </div>
+
+      <section style="margin-top:26px;">
+        <h2 style="font-size:1.2rem;margin-bottom:10px;">Perguntas Frequentes</h2>
+{faq_html}
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · <a href="../cursos.html">Ver todos os cursos</a> · <a href="../index.html">Editais abertos</a> · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
 def _render_pagina_cursos() -> str:
     """Gera página dedicada docs/cursos.html com vitrine dos cursos afiliados (Hotmart + Amazon)."""
     site_url = _site_url()
@@ -599,7 +752,7 @@ def _render_pagina_cursos() -> str:
           <span class="badge uf">Mentoria</span>
         </div>
         <h2>RESET Concursos — Preparação para Carreiras Policiais</h2>
-        <p style="color:var(--muted);font-size:0.95rem;">Mentoria estruturada focada em concursos policiais (PM, PC, PF, PRF e Guarda Municipal), com método direto para sair do zero até a aprovação.</p>
+        <p style="color:var(--muted);font-size:0.95rem;">Mentoria estruturada focada em concursos policiais (PM, PC, PF, PRF e Guarda Municipal), com método direto para sair do zero até a aprovação. <a href="reviews/reset-concursos-vale-a-pena.html"><strong>Ler análise completa →</strong></a></p>
         <div class="card-footer">
           <span>Acesso imediato · Hotmart</span>
           <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/V108889209F" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
@@ -612,7 +765,7 @@ def _render_pagina_cursos() -> str:
           <span class="badge uf">Nota 4.9★</span>
         </div>
         <h2>Academia de Português para Concursos</h2>
-        <p style="color:var(--muted);font-size:0.95rem;">Língua Portuguesa cai em praticamente 100% dos editais (Prefeituras, Tribunais, Bancários e Administrativos). Curso completo focado em gabaritar a matéria que mais elimina candidatos.</p>
+        <p style="color:var(--muted);font-size:0.95rem;">Língua Portuguesa cai em praticamente 100% dos editais (Prefeituras, Tribunais, Bancários e Administrativos). Curso completo focado em gabaritar a matéria que mais elimina candidatos. <a href="reviews/academia-de-portugues-vale-a-pena.html"><strong>Ler análise completa →</strong></a></p>
         <div class="card-footer">
           <span>Acesso imediato · Hotmart</span>
           <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/J108889360Q" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
@@ -907,6 +1060,10 @@ def _escrever_sitemap_e_robots(
         f"  <url><loc>{site_url}/</loc><lastmod>{hoje}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
         f"  <url><loc>{site_url}/cursos.html</loc><lastmod>{hoje}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
     ]
+    for rev in REVIEWS_CURSOS:
+        urls.append(
+            f"  <url><loc>{site_url}/reviews/{rev['slug']}.html</loc><lastmod>{hoje}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>"
+        )
     for hub in hub_urls:
         urls.append(
             f"  <url><loc>{hub}</loc><lastmod>{hoje}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>"
@@ -936,6 +1093,7 @@ def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
     CONCURSOS_DIR.mkdir(parents=True, exist_ok=True)
     ESTADOS_DIR.mkdir(parents=True, exist_ok=True)
     AREAS_DIR.mkdir(parents=True, exist_ok=True)
+    REVIEWS_DIR.mkdir(parents=True, exist_ok=True)
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     ordenados = list(reversed(artigos))
@@ -945,6 +1103,8 @@ def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
     _escrever_og_banner_e_indexnow()
     (DOCS_DIR / "index.html").write_text(_render_index(ordenados), encoding="utf-8")
     (DOCS_DIR / "cursos.html").write_text(_render_pagina_cursos(), encoding="utf-8")
+    for rev in REVIEWS_CURSOS:
+        (REVIEWS_DIR / f"{rev['slug']}.html").write_text(_render_review_curso(rev), encoding="utf-8")
 
     por_estado: Dict[str, List[Dict[str, Any]]] = {}
     por_area: Dict[str, List[Dict[str, Any]]] = {}
