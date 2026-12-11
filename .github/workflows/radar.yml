@@ -2,8 +2,8 @@ name: Radar Concursos Bot
 
 on:
   schedule:
-    # Executa automaticamente a cada 2 horas
-    - cron: "0 */2 * * *"
+    # Executa automaticamente a cada 2 horas (minuto 17 evita pico de fila do GitHub em hora cheia)
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
