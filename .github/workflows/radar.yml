@@ -48,3 +48,7 @@ jobs:
           else
             echo "Nenhuma alteração em data/ ou docs/."
           fi
+
+      - name: Notificar buscadores via IndexNow (Bing, DuckDuckGo, Yahoo)
+        run: |
+          python -c "import json; from src.indexnow import notificar_indexnow; from src.site_generator import _site_url; base=_site_url(); arts=json.load(open('data/artigos.json', encoding='utf-8'))[-10:]; urls=[f'{base}/']+[f'{base}/concursos/{a[\"slug\"]}.html' for a in arts]; notificar_indexnow(base, urls)"

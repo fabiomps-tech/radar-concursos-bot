@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from src.afiliados import obter_oferta_afiliado
+from src.indexnow import INDEXNOW_KEY
 
 logger = logging.getLogger(__name__)
 
@@ -43,6 +44,29 @@ def _esc(valor: Any, padrao: str = "Não informado") -> str:
 
 def _site_url() -> str:
     return (os.getenv("SITE_BASE_URL", DEFAULT_SITE_URL).strip() or DEFAULT_SITE_URL).rstrip("/")
+
+
+def _escrever_og_banner_e_indexnow() -> None:
+    """Cria o banner social OG/Pinterest (SVG leve) e o arquivo de chave do IndexNow."""
+    svg = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="70" y="70" width="290" height="46" rx="23" fill="#0ea5e9"/>
+  <text x="215" y="100" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">ATUALIZADO A CADA 2H</text>
+  <text x="70" y="230" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="bold">Radar Concursos</text>
+  <text x="70" y="310" fill="#38bdf8" font-family="Arial, sans-serif" font-size="68" font-weight="bold">Brasil</text>
+  <text x="70" y="395" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="30">Novos editais, vagas, salários e escolaridade em todo o país.</text>
+  <rect x="70" y="470" width="520" height="72" rx="36" fill="#0088cc"/>
+  <text x="330" y="516" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">Telegram: @radar_concursos_brasil_br</text>
+</svg>
+"""
+    (DOCS_DIR / "og-banner.svg").write_text(svg, encoding="utf-8")
+    (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
 
 
 def _escrever_css() -> None:
@@ -440,6 +464,19 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
 
     uf_slug = gerar_slug(artigo.get("estado") or "nacional", max_len=20)
     area_slug = gerar_slug(artigo.get("categoria") or "concursos", max_len=30)
+    og_image_url = f"{site_url}/og-banner.svg"
+
+    artigo_seo_raw = (artigo.get("artigo_seo") or "").strip()
+    if artigo_seo_raw:
+        paragrafos = [p.strip() for p in artigo_seo_raw.split("\n") if p.strip()]
+    else:
+        paragrafos = [
+            f"O concurso ou processo seletivo promovido por {artigo.get('orgao', 'este órgão')} ({artigo.get('estado', 'Brasil')}) representa uma excelente oportunidade para quem busca estabilidade na área {artigo.get('categoria', 'pública')}. As informações preliminares destacam {artigo.get('vagas', 'vagas previstas')} com remuneração de {artigo.get('salario', 'acordo com o edital')} e exigência de {artigo.get('escolaridade', 'escolaridade conforme o cargo')}.",
+            f"Para aumentar suas chances de aprovação em editais da área {artigo.get('categoria', 'de concursos públicos')}, recomenda-se iniciar os estudos pelas disciplinas de maior peso — como Língua Portuguesa, Raciocínio Lógico, Informática e conhecimentos específicos do cargo — resolvendo questões recentes da banca organizadora e acompanhando o cronograma oficial no link da matéria.",
+        ]
+    corpo_artigo_html = "\n".join(
+        f'      <p class="resumo-texto">{html.escape(p)}</p>' for p in paragrafos
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -454,6 +491,11 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
   <meta property="og:title" content="{seo_title}">
   <meta property="og:description" content="{meta_desc_esc}">
   <meta property="og:url" content="{url_canonica}">
+  <meta property="og:image" content="{og_image_url}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{seo_title}">
+  <meta name="twitter:description" content="{meta_desc_esc}">
+  <meta name="twitter:image" content="{og_image_url}">
   <link rel="alternate" type="application/rss+xml" title="Radar Concursos Brasil RSS" href="{site_url}/feed.xml">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">{json_ld}</script>
@@ -486,7 +528,8 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
         <div class="spec-item"><span class="label">Atualizado em</span><strong>{publicado_iso}</strong></div>
       </div>
 
-      <p class="resumo-texto">{resumo}</p>
+      <p class="resumo-texto"><strong>Resumo rápido:</strong> {resumo}</p>
+{corpo_artigo_html}
 
       <div class="actions-row">
         <a class="btn btn-primary" href="{link_fonte}" target="_blank" rel="noopener">📄 Ler matéria completa ({fonte})</a>
@@ -805,6 +848,7 @@ def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
     site_url = _site_url()
 
     _escrever_css()
+    _escrever_og_banner_e_indexnow()
     (DOCS_DIR / "index.html").write_text(_render_index(ordenados), encoding="utf-8")
 
     por_estado: Dict[str, List[Dict[str, Any]]] = {}

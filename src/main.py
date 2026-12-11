@@ -181,6 +181,7 @@ def executar_pipeline(dry_run: bool = False) -> int:
                         "vagas": (dados_estruturados or {}).get("vagas", "Não informado"),
                         "escolaridade": (dados_estruturados or {}).get("escolaridade", "Não informado"),
                         "resumo_curto": (dados_estruturados or {}).get("resumo_curto", noticia.resumo_bruto or noticia.titulo),
+                        "artigo_seo": (dados_estruturados or {}).get("artigo_seo", ""),
                         "categoria": (dados_estruturados or {}).get("categoria", "Concursos"),
                     }
                 )

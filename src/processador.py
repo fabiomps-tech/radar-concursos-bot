@@ -45,7 +45,16 @@ class EditalEstruturado(BaseModel):
         description="Nível de escolaridade exigido (ex: 'Nível Médio', 'Nível Superior', 'Fundamental/Médio/Superior')."
     )
     resumo_curto: str = Field(
-        description="Resumo direto de 1 a 2 frases destacando o ponto mais importante da notícia."
+        description="Resumo direto de 1 a 2 frases destacando o ponto mais importante da notícia (para Telegram)."
+    )
+    artigo_seo: str = Field(
+        description=(
+            "Artigo informativo original em português com 3 parágrafos separados por linha em branco "
+            "(220 a 360 palavras) otimizado para SEO no Google: "
+            "Parágrafo 1: contexto do concurso e relevância do órgão; "
+            "Parágrafo 2: panorama de vagas, remuneração, escolaridade e etapas comuns; "
+            "Parágrafo 3: dicas práticas de preparação e disciplinas mais cobradas nessa área."
+        )
     )
     categoria: str = Field(
         description="Categoria do concurso (ex: 'Policial', 'Tribunais', 'Fiscal', 'Saúde', 'Educação', 'Administrativo', 'Bancário', 'Prefeituras', 'Outros')."
