@@ -554,6 +554,96 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
 """
 
 
+def _render_pagina_cursos() -> str:
+    """Gera página dedicada docs/cursos.html com vitrine dos cursos afiliados (Hotmart + Amazon)."""
+    site_url = _site_url()
+    og_image_url = f"{site_url}/og-banner.svg"
+    url_canonica = f"{site_url}/cursos.html"
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melhores Cursos e Materiais para Concursos Públicos (2026) | Radar Concursos Brasil</title>
+  <meta name="description" content="Seleção dos melhores cursos preparatórios, mentorias e apostilas atualizadas para concursos públicos no Brasil em 2026.">
+  <meta name="google-site-verification" content="TRA2swagJFm_AEaFS_9gH0sJFUzVpuoLsl7biK9So5g" />
+  <link rel="canonical" href="{url_canonica}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Melhores Cursos e Materiais para Concursos Públicos (2026)">
+  <meta property="og:description" content="Preparatórios recomendados para Carreiras Policiais, Língua Portuguesa, Prefeituras, Tribunais e Saúde.">
+  <meta property="og:url" content="{url_canonica}">
+  <meta property="og:image" content="{og_image_url}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1><a href="index.html">🚨 Radar Concursos Brasil</a></h1>
+      <p class="subtitle">Cursos preparatórios, mentorias e apostilas recomendadas para acelerar sua aprovação.</p>
+      <div class="actions-row" style="margin-top:16px;">
+        <a class="cta-telegram" style="margin-top:0;" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal do Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+        <a class="btn btn-primary" href="index.html">📋 Ver editais abertos</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">Início</a> › Cursos e Materiais Recomendados</div>
+
+    <section class="grid">
+      <article class="card">
+        <div class="badges">
+          <span class="badge">Carreiras Policiais</span>
+          <span class="badge uf">Mentoria</span>
+        </div>
+        <h2>RESET Concursos — Preparação para Carreiras Policiais</h2>
+        <p style="color:var(--muted);font-size:0.95rem;">Mentoria estruturada focada em concursos policiais (PM, PC, PF, PRF e Guarda Municipal), com método direto para sair do zero até a aprovação.</p>
+        <div class="card-footer">
+          <span>Acesso imediato · Hotmart</span>
+          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/V108889209F" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badges">
+          <span class="badge">Todos os Concursos</span>
+          <span class="badge uf">Nota 4.9★</span>
+        </div>
+        <h2>Academia de Português para Concursos</h2>
+        <p style="color:var(--muted);font-size:0.95rem;">Língua Portuguesa cai em praticamente 100% dos editais (Prefeituras, Tribunais, Bancários e Administrativos). Curso completo focado em gabaritar a matéria que mais elimina candidatos.</p>
+        <div class="card-footer">
+          <span>Acesso imediato · Hotmart</span>
+          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/J108889360Q" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badges">
+          <span class="badge">Apostilas &amp; Livros</span>
+          <span class="badge uf">Amazon Brasil</span>
+        </div>
+        <h2>Vade Mecum e Apostilas Atualizadas (2026)</h2>
+        <p style="color:var(--muted);font-size:0.95rem;">Seleção das apostilas impressas e livros de questões comentadas mais bem avaliados na Amazon para Prefeituras, Saúde, Educação e Área Fiscal.</p>
+        <div class="card-footer">
+          <span>Entrega rápida · Amazon</span>
+          <a class="btn btn-primary" style="padding:8px 14px;font-size:0.88rem;" href="https://www.amazon.com.br/s?k=apostila+concurso+publico+atualizada&tag=achadinhos731-20" target="_blank" rel="noopener sponsored">Ver na Amazon →</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Radar Concursos Brasil · Links de parceiros afiliados · <a href="index.html">Editais abertos</a> · <a href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">{TELEGRAM_CHANNEL_HANDLE}</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
 def _render_index(artigos: List[Dict[str, Any]]) -> str:
     site_url = _site_url()
     estados = sorted({(a.get("estado") or "Não informado").strip() for a in artigos if a.get("estado")})
@@ -626,7 +716,10 @@ def _render_index(artigos: List[Dict[str, Any]]) -> str:
     <div class="container">
       <h1>🚨 Radar Concursos Brasil</h1>
       <p class="subtitle">Novos editais, vagas e salários de concursos públicos no Brasil — atualizado automaticamente a cada 2 horas.</p>
-      <a class="cta-telegram" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal de alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+      <div class="actions-row" style="margin-top:16px;">
+        <a class="cta-telegram" style="margin-top:0;" href="{TELEGRAM_CHANNEL_URL}" target="_blank" rel="noopener">📲 Entrar no canal de alertas no Telegram ({TELEGRAM_CHANNEL_HANDLE})</a>
+        <a class="btn btn-affiliate" href="cursos.html">📚 Cursos Recomendados (2026)</a>
+      </div>
     </div>
   </header>
 
@@ -811,7 +904,8 @@ def _escrever_sitemap_e_robots(
     hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     urls = [
-        f"  <url><loc>{site_url}/</loc><lastmod>{hoje}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"
+        f"  <url><loc>{site_url}/</loc><lastmod>{hoje}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{site_url}/cursos.html</loc><lastmod>{hoje}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
     ]
     for hub in hub_urls:
         urls.append(
@@ -850,6 +944,7 @@ def gerar_site_completo(artigos: List[Dict[str, Any]]) -> None:
     _escrever_css()
     _escrever_og_banner_e_indexnow()
     (DOCS_DIR / "index.html").write_text(_render_index(ordenados), encoding="utf-8")
+    (DOCS_DIR / "cursos.html").write_text(_render_pagina_cursos(), encoding="utf-8")
 
     por_estado: Dict[str, List[Dict[str, Any]]] = {}
     por_area: Dict[str, List[Dict[str, Any]]] = {}
