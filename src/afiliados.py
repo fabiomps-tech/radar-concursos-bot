@@ -8,6 +8,7 @@ import os
 import unicodedata
 from pathlib import Path
 from typing import Dict, Optional
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 logger = logging.getLogger(__name__)
 
@@ -36,9 +37,27 @@ def carregar_mapa_afiliados(caminho: Path = AFILIADOS_FILE) -> Dict[str, Dict[st
     return {}
 
 
+def adicionar_rastreamento_url(url: str, src_tag: Optional[str] = None) -> str:
+    """Adiciona parâmetro `?src=<src_tag>` em hotlinks da Hotmart para rastrear origem dos cliques."""
+    url_limpa = (url or "").strip()
+    if not url_limpa or not src_tag:
+        return url_limpa
+
+    parsed = urlparse(url_limpa)
+    if "hotmart.com" not in (parsed.netloc or "").lower():
+        return url_limpa
+
+    params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+    if "src" not in params:
+        params["src"] = src_tag.strip()
+    nova_query = urlencode(params)
+    return urlunparse(parsed._replace(query=nova_query))
+
+
 def obter_oferta_afiliado(
     categoria: Optional[str] = None,
     fallback_url: Optional[str] = None,
+    src_tag: Optional[str] = None,
 ) -> Optional[Dict[str, str]]:
     """
     Retorna {'titulo', 'cta', 'url'} para a categoria informada.
@@ -46,6 +65,7 @@ def obter_oferta_afiliado(
       1. URL específica da categoria em config/afiliados.json
       2. URL 'default' em config/afiliados.json
       3. fallback_url ou variável de ambiente AFFILIATE_LINK
+    Se `src_tag` for informado, anexa `?src=<src_tag>` em links da Hotmart.
     Retorna None se nenhuma URL estiver configurada.
     """
     mapa = carregar_mapa_afiliados()
@@ -70,7 +90,7 @@ def obter_oferta_afiliado(
         return {
             "titulo": entrada_cat.get("titulo") or "Material preparatório recomendado",
             "cta": entrada_cat.get("cta") or "Conferir material",
-            "url": entrada_cat["url"].strip(),
+            "url": adicionar_rastreamento_url(entrada_cat["url"].strip(), src_tag),
         }
 
     # 2. URL default do JSON ou AFFILIATE_LINK do ambiente
@@ -80,7 +100,7 @@ def obter_oferta_afiliado(
         return {
             "titulo": base.get("titulo") or "Comece a estudar hoje",
             "cta": base.get("cta") or "Confira o material preparatório recomendado",
-            "url": url_geral,
+            "url": adicionar_rastreamento_url(url_geral, src_tag),
         }
 
     return None

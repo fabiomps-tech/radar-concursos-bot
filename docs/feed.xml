@@ -6,7 +6,7 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:20:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:08:41 +0000</lastBuildDate>
     <item>
       <title>São Gonçalo recebe inscrições para Guarda Nível II até 23/12 prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12-prorrogado.html</link>
@@ -18,15 +18,15 @@
       <title>São Gonçalo suspende cronograma da Guarda Nível II; Psicólogo recebe inscrições até 15/12 prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sao-goncalo-suspende-cronograma-da-guarda-nivel-ii-psicologo-recebe-inscric.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sao-goncalo-suspende-cronograma-da-guarda-nivel-ii-psicologo-recebe-inscric.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. São Gonçalo suspende cronograma da Guarda Nível II; Psicólogo recebe inscrições até 15/12 prorrogado</description>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de São Gonçalo | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Gonçalo suspendeu o cronograma do concurso para Guarda Nível II e prorrogou as inscrições para o cargo de Psicólogo até o dia 15/12.</description>
     </item>
     <item>
       <title>Ministério da Saúde prorroga inscrições para processo seletivo com 300 vagas prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vaga.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vaga.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Ministério da Saúde prorroga inscrições para processo seletivo com 300 vagas prorrogado</description>
+      <category>Saúde</category>
+      <description>Órgão: Ministério da Saúde | Estado: Nacional | Vagas: 300 vagas | Salário: Não informado. O Ministério da Saúde prorrogou as inscrições para o seu processo seletivo que oferta 300 vagas.</description>
     </item>
     <item>
       <title>Concurso da SEAD - MA com 446 vagas é suspenso pelo TCE-MA suspenso</title>
@@ -39,15 +39,15 @@
       <title>SEAD - MA abre concurso público com 446 vagas e salários de até R$ 11.662,98 suspenso</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sead-ma-abre-concurso-publico-com-446-vagas-e-salarios-de-ate-r-11-662-98-s.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sead-ma-abre-concurso-publico-com-446-vagas-e-salarios-de-ate-r-11-662-98-s.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. SEAD - MA abre concurso público com 446 vagas e salários de até R$ 11.662,98 suspenso</description>
+      <category>Administrativo</category>
+      <description>Órgão: SEAD - MA | Estado: MA | Vagas: 446 vagas | Salário: Até R$ 11.662,98. O concurso público da SEAD - MA com 446 vagas e remunerações de até R$ 11.662,98 foi suspenso.</description>
     </item>
     <item>
       <title>Secretaria de Defesa Social e de Administração - PE retificam concurso para a Polícia Civil</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Secretaria de Defesa Social e de Administração - PE retificam concurso para a Polícia Civil</description>
+      <category>Policial</category>
+      <description>Órgão: Polícia Civil de Pernambuco (Secretaria de Defesa Social e de Administração) | Estado: PE | Vagas: Não informado | Salário: Não informado. A Secretaria de Defesa Social e de Administração de Pernambuco divulgou retificações importantes no edital do concurso público para a Polícia Civil do estado.</description>
     </item>
     <item>
       <title>SEAD - MA abre concurso público com salários de até R$ 14.950,78</title>
@@ -61,119 +61,119 @@
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-sala.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-sala.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Miguel dos Milagres | Estado: AL | Vagas: 232 vagas | Salário: Até R$ 10.000,00. A Prefeitura de São Miguel dos Milagres - AL lançou concurso público oferecendo 232 vagas com remunerações que chegam a até R$ 10 mil.</description>
+      <description>Órgão: Prefeitura de São Miguel dos Milagres | Estado: AL | Vagas: 232 vagas | Salário: Até R$ 10.000,00. A Prefeitura de São Miguel dos Milagres (AL) abriu concurso público com 232 vagas e remunerações de até R$ 10.000,00.</description>
     </item>
     <item>
       <title>Prefeitura de Marabá - PA abre concurso público para Guarda Municipal</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal.html</guid>
       <category>Policial</category>
-      <description>Órgão: Prefeitura de Marabá | Estado: PA | Vagas: Não informado | Salário: Não informado. A Prefeitura de Marabá - PA anunciou a abertura de concurso público para o cargo de Guarda Municipal.</description>
+      <description>Órgão: Prefeitura de Marabá - PA | Estado: PA | Vagas: Não informado | Salário: Não informado. A Prefeitura de Marabá - PA publicou edital de concurso público com vagas para o cargo de Guarda Municipal.</description>
     </item>
     <item>
       <title>Polícia Civil do Estado do Acre (PCAC) e SEAD - AC abrem concurso público com salários de até R$ 19.505,66</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-s.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-s.html</guid>
       <category>Policial</category>
-      <description>Órgão: Polícia Civil do Estado do Acre (PCAC) e SEAD - AC | Estado: AC | Vagas: Não informado | Salário: Até R$ 19.505,66. A Polícia Civil do Acre e a SEAD-AC abrem concurso público com remunerações de até R$ 19.505,66.</description>
+      <description>Órgão: Polícia Civil do Estado do Acre (PCAC) e SEAD-AC | Estado: AC | Vagas: Não informado | Salário: Até R$ 19.505,66. A Polícia Civil do Acre e a SEAD-AC lançaram concurso público oferecendo remunerações de até R$ 19.505,66.</description>
     </item>
     <item>
       <title>Prefeitura de Barra do Garças - MT abre concurso público com vagas na educação</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educaca.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educaca.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Barra do Garças | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de Barra do Garças (MT) abriu concurso público com oportunidades na área da educação.</description>
+      <description>Órgão: Prefeitura de Barra do Garças | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de Barra do Garças (MT) lançou edital de concurso público oferecendo vagas para profissionais da área da educação.</description>
     </item>
     <item>
       <title>Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-ar.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-ar.html</guid>
       <category>Educação</category>
-      <description>Órgão: Prefeitura de Aparecida de Goiânia | Estado: GO | Vagas: Não informado | Salário: Não informado. O concurso público da Prefeitura de Aparecida de Goiânia (GO) com vagas na área da educação foi prorrogado.</description>
+      <description>Órgão: Prefeitura de Aparecida de Goiânia | Estado: GO | Vagas: Não informado | Salário: Não informado. O concurso público da Prefeitura de Aparecida de Goiânia (GO) com foco na área da educação teve o seu prazo prorrogado.</description>
     </item>
     <item>
       <title>PMMG abre concurso com 90 vagas para o Curso de Formação de Oficiais</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais.html</guid>
       <category>Policial</category>
-      <description>Órgão: PMMG | Estado: MG | Vagas: 90 vagas | Salário: Não informado. A Polícia Militar de Minas Gerais abriu concurso público com 90 vagas para o Curso de Formação de Oficiais.</description>
+      <description>Órgão: Polícia Militar de Minas Gerais | Estado: MG | Vagas: 90 vagas | Salário: Não informado. A Polícia Militar de Minas Gerais lançou concurso público com 90 vagas para o Curso de Formação de Oficiais.</description>
     </item>
     <item>
       <title>Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-r-7-95.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-r-7-95.html</guid>
       <category>Saúde</category>
-      <description>Órgão: Hospital Municipal Dr. Gil Alves | Estado: MG | Vagas: Não informado | Salário: Até R$ 7.950,00. O Hospital Municipal Dr. Gil Alves, em Minas Gerais, abriu concurso público com remunerações de até R$ 7.950,00.</description>
+      <description>Órgão: Hospital Municipal Dr. Gil Alves | Estado: MG | Vagas: Não informado | Salário: Até R$ 7.950,00. O Hospital Municipal Dr. Gil Alves, em Minas Gerais, lançou concurso público com salários que chegam a R$ 7.950,00.</description>
     </item>
     <item>
       <title>Prefeitura de Santa Luzia - MG abre concurso público com salários de até R$ 8.628,87</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-r-8.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-r-8.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Santa Luzia | Estado: MG | Vagas: Não informado | Salário: Até R$ 8.628,87. A Prefeitura de Santa Luzia - MG abriu concurso público oferecendo remunerações de até R$ 8.628,87.</description>
+      <description>Órgão: Prefeitura de Santa Luzia | Estado: MG | Vagas: Não informado | Salário: Até R$ 8.628,87. A Prefeitura de Santa Luzia - MG lançou um novo concurso público com remunerações que chegam a R$ 8.628,87.</description>
     </item>
     <item>
       <title>Prefeitura de Paraguaçu - MG abre concurso público com salários de até R$ 20.128,27</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Paraguaçu | Estado: MG | Vagas: Não informado | Salário: Até R$ 20.128,27. A Prefeitura de Paraguaçu - MG lançou concurso público oferecendo remunerações que chegam a R$ 20.128,27.</description>
+      <description>Órgão: Prefeitura de Paraguaçu | Estado: MG | Vagas: Não informado | Salário: Até R$ 20.128,27. A Prefeitura de Paraguaçu, em Minas Gerais, lançou um novo concurso público oferecendo salários que podem chegar a R$ 20.128,27.</description>
     </item>
     <item>
       <title>Prefeitura de São Gonçalo - RJ suspende cronograma e vai prorrogar inscrições de concursos para Guarda Municipal prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Gonçalo | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Gonçalo suspendeu o cronograma atual e informou que vai prorrogar as inscrições do concurso público para a Guarda Municipal.</description>
+      <description>Órgão: Prefeitura de São Gonçalo | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Gonçalo suspendeu o cronograma atual e anunciou a prorrogação das inscrições para o concurso da Guarda Municipal.</description>
     </item>
     <item>
       <title>Prefeitura de São João de Meriti - RJ abre concurso público para professores</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores.html</guid>
       <category>Educação</category>
-      <description>Órgão: Prefeitura de São João de Meriti | Estado: RJ | Vagas: Não informado | Salário: Não informado. Prefeitura de São João de Meriti, no estado do Rio de Janeiro, abre concurso público com vagas destinadas a professores.</description>
+      <description>Órgão: Prefeitura de São João de Meriti | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São João de Meriti, no Rio de Janeiro, lançou concurso público com oportunidades voltadas para a carreira de professores.</description>
     </item>
     <item>
       <title>TJSP - SP abre concursos com salários de até R$ 10.276,04 para Oficial e Escrevente</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/tjsp-sp-abre-concursos-com-salarios-de-ate-r-10-276-04-para-oficial-e-escre.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/tjsp-sp-abre-concursos-com-salarios-de-ate-r-10-276-04-para-oficial-e-escre.html</guid>
       <category>Tribunais</category>
-      <description>Órgão: TJSP | Estado: SP | Vagas: Não informado | Salário: Até R$ 10.276,04. O Tribunal de Justiça de São Paulo (TJSP) abriu concursos públicos com remunerações de até R$ 10.276,04 para os cargos de Oficial e Escrevente.</description>
+      <description>Órgão: TJSP | Estado: SP | Vagas: Não informado | Salário: Até R$ 10.276,04. O Tribunal de Justiça de São Paulo (TJSP) lançou concursos públicos com vagas e salários de até R$ 10.276,04 para os cargos de Oficial e Escrevente.</description>
     </item>
     <item>
       <title>Prefeitura de Birigui - SP abre concurso público com salários de até R$ 13.881,85</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-r-13-881.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-r-13-881.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Birigui | Estado: SP | Vagas: Não informado | Salário: Até R$ 13.881,85. A Prefeitura de Birigui - SP lançou concurso público com remunerações que chegam a R$ 13.881,85.</description>
+      <description>Órgão: Prefeitura de Birigui | Estado: SP | Vagas: Não informado | Salário: Até R$ 13.881,85. A Prefeitura de Birigui, no estado de São Paulo, lançou um novo concurso público oferecendo remunerações de até R$ 13.881,85.</description>
     </item>
     <item>
       <title>Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</guid>
       <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Guaratinguetá | Estado: SP | Vagas: Não informado | Salário: Até R$ 18.540,71. A Prefeitura de Guaratinguetá - SP abriu concurso público oferecendo remunerações de até R$ 18.540,71.</description>
+      <description>Órgão: Prefeitura de Guaratinguetá | Estado: SP | Vagas: Não informado | Salário: Até R$ 18.540,71. A Prefeitura de Guaratinguetá - SP lançou edital de concurso público com oportunidades e salários de até R$ 18.540,71.</description>
     </item>
     <item>
       <title>PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado prorrogado</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</guid>
       <category>Policial</category>
-      <description>Órgão: PM SP | Estado: SP | Vagas: 2.000 vagas | Salário: Não informado. O edital do concurso público da PM de São Paulo para o cargo de Aluno-Soldado foi prorrogado.</description>
+      <description>Órgão: Polícia Militar do Estado de São Paulo | Estado: SP | Vagas: 2.000 vagas | Salário: Não informado. O concurso público da Polícia Militar de São Paulo para o cargo de Aluno-Soldado teve seu prazo de inscrições prorrogado, oferecendo 2.000 vagas.</description>
     </item>
     <item>
       <title>Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</description>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Jandira | Estado: SP | Vagas: 1.380 vagas | Salário: Até R$ 12.000,00. A Prefeitura de Jandira, em São Paulo, lançou quatro editais de concursos públicos oferecendo um total de 1.380 vagas para diversos cargos. As remunerações chegam a R$ 12 mil.</description>
     </item>
     <item>
       <title>SP-Águas - SP abre concurso público com salários de até R$ 12.070,00</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</link>
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</guid>
       <category>Outros</category>
-      <description>Órgão: SP-Águas | Estado: SP | Vagas: Não informado | Salário: Até R$ 12.070,00. SP-Águas - SP abre concurso público com salários de até R$ 12.070,00.</description>
+      <description>Órgão: SP-Águas | Estado: SP | Vagas: Não informado | Salário: Até R$ 12.070,00. A SP-Águas, no estado de São Paulo, lançou concurso público oferecendo remunerações de até R$ 12.070,00 para os futuros servidores.</description>
     </item>
     <item>
       <title>CETESB - SP abre concursos públicos para diversos cargos</title>

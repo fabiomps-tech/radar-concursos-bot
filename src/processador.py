@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from typing import Any, Dict, Optional
 
 from google import genai
@@ -13,10 +14,12 @@ from src.coletor import NoticiaConcurso
 
 logger = logging.getLogger(__name__)
 
-# Modelo padrão atual (substitui o legado/descontinuado gemini-2.5-flash).
-DEFAULT_GEMINI_MODEL = "gemini-4-hydrogen"
-FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite"
-GEMINI_TIMEOUT_MS = 20_000
+# Modelo padrão rápido e estável (com fallback para gemini-4-hydrogen).
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_GEMINI_MODEL = "gemini-4-hydrogen"
+GEMINI_TIMEOUT_MS = 45_000
+GEMINI_TIMEOUT_SEC = 45.0
+MAX_TENTATIVAS_POR_MODELO = 2
 
 SYSTEM_INSTRUCTION = (
     "Você é um assistente especializado em concursos públicos no Brasil. "
@@ -102,33 +105,39 @@ def processar_noticia(
     )
 
     for modelo in modelos:
-        try:
-            interaction = genai_client.interactions.create(
-                model=modelo,
-                system_instruction=SYSTEM_INSTRUCTION,
-                input=prompt,
-                response_format={
-                    "type": "text",
-                    "mime_type": "application/json",
-                    "schema": EditalEstruturado.model_json_schema(),
-                },
-                store=False,
-            )
+        for tentativa in range(1, MAX_TENTATIVAS_POR_MODELO + 1):
+            try:
+                interaction = genai_client.interactions.create(
+                    model=modelo,
+                    system_instruction=SYSTEM_INSTRUCTION,
+                    input=prompt,
+                    response_format={
+                        "type": "text",
+                        "mime_type": "application/json",
+                        "schema": EditalEstruturado.model_json_schema(),
+                    },
+                    store=False,
+                    timeout=GEMINI_TIMEOUT_SEC,
+                )
 
-            texto_json = interaction.output_text
-            if not texto_json:
-                logger.warning("Gemini (%s) retornou resposta vazia para: %s", modelo, noticia.titulo)
-                continue
+                texto_json = interaction.output_text
+                if not texto_json:
+                    logger.warning("Gemini (%s) retornou resposta vazia para: %s", modelo, noticia.titulo)
+                    continue
 
-            dados = EditalEstruturado.model_validate_json(texto_json)
-            return dados.model_dump()
-        except Exception as exc:
-            logger.warning(
-                "Falha no Gemini modelo '%s' para '%s': %s",
-                modelo,
-                noticia.titulo,
-                exc,
-            )
+                dados = EditalEstruturado.model_validate_json(texto_json)
+                return dados.model_dump()
+            except Exception as exc:
+                logger.warning(
+                    "Falha no Gemini modelo '%s' (tentativa %d/%d) para '%s': %s",
+                    modelo,
+                    tentativa,
+                    MAX_TENTATIVAS_POR_MODELO,
+                    noticia.titulo,
+                    exc,
+                )
+                if tentativa < MAX_TENTATIVAS_POR_MODELO:
+                    time.sleep(3)
 
     logger.error("Todos os modelos Gemini falharam para '%s'; acionando fallback.", noticia.titulo)
     return None

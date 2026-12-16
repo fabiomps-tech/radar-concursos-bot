@@ -36,7 +36,11 @@ def formatar_mensagem_html(
     Usa `config/afiliados.json` por categoria com fallback para `AFFILIATE_LINK`.
     """
     categoria_bruta = dados.get("categoria") if dados else None
-    oferta = obter_oferta_afiliado(categoria=categoria_bruta, fallback_url=affiliate_link)
+    oferta = obter_oferta_afiliado(
+        categoria=categoria_bruta,
+        fallback_url=affiliate_link,
+        src_tag="telegram",
+    )
     link_noticia_esc = html.escape(noticia.link, quote=True)
     titulo_esc = _esc(noticia.titulo, padrao="Nova atualização de concurso")
 

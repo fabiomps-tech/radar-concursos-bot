@@ -12,7 +12,7 @@ permissions:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
       - name: Checkout do repositório
@@ -35,6 +35,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AFFILIATE_LINK: ${{ secrets.AFFILIATE_LINK }}
+          GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID }}
+          CF_BEACON_TOKEN: ${{ secrets.CF_BEACON_TOKEN }}
         run: python src/main.py
 
       - name: Commit e push do histórico e site SEO atualizados

@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
 
-from src.afiliados import obter_oferta_afiliado
+from src.afiliados import adicionar_rastreamento_url, obter_oferta_afiliado
 from src.indexnow import INDEXNOW_KEY
 
 logger = logging.getLogger(__name__)
@@ -45,6 +45,42 @@ def _esc(valor: Any, padrao: str = "Não informado") -> str:
 
 def _site_url() -> str:
     return (os.getenv("SITE_BASE_URL", DEFAULT_SITE_URL).strip() or DEFAULT_SITE_URL).rstrip("/")
+
+
+def _render_analytics_snippet() -> str:
+    """Injeta Google Analytics 4 e/ou Cloudflare Web Analytics quando configurados via env/secrets."""
+    blocos: List[str] = []
+
+    ga_id = os.getenv("GA_MEASUREMENT_ID", "").strip()
+    if ga_id:
+        ga_esc = html.escape(ga_id, quote=True)
+        blocos.append(
+            f"""  <script async src="https://www.googletagmanager.com/gtag/js?id={ga_esc}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{ga_esc}');
+    document.addEventListener('click', function(e) {{
+      var a = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (!a) return;
+      if (a.classList.contains('btn-affiliate')) {{
+        gtag('event', 'affiliate_click', {{ event_category: 'monetizacao', event_label: a.href }});
+      }} else if (a.classList.contains('cta-telegram') || a.classList.contains('btn-telegram')) {{
+        gtag('event', 'telegram_click', {{ event_category: 'audiencia', event_label: a.href }});
+      }}
+    }});
+  </script>"""
+        )
+
+    cf_token = os.getenv("CF_BEACON_TOKEN", "").strip()
+    if cf_token:
+        cf_esc = html.escape(cf_token, quote=True)
+        blocos.append(
+            f'  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{cf_esc}"}}\'></script>'
+        )
+
+    return ("\n" + "\n".join(blocos)) if blocos else ""
 
 
 def _escrever_og_banner_e_indexnow() -> None:
@@ -386,7 +422,7 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
         ensure_ascii=False,
     )
 
-    oferta = obter_oferta_afiliado(artigo.get("categoria"))
+    oferta = obter_oferta_afiliado(artigo.get("categoria"), src_tag="site_artigo")
     if oferta:
         bloco_afiliado = f"""
       <div class="promo-box">
@@ -500,7 +536,7 @@ def _render_pagina_artigo(artigo: Dict[str, Any], recentes: List[Dict[str, Any]]
   <link rel="alternate" type="application/rss+xml" title="Radar Concursos Brasil RSS" href="{site_url}/feed.xml">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">{json_ld}</script>
-  <script type="application/ld+json">{faq_schema}</script>
+  <script type="application/ld+json">{faq_schema}</script>{_render_analytics_snippet()}
 </head>
 <body>
   <header class="topbar">
@@ -657,7 +693,7 @@ def _render_review_curso(review: Dict[str, Any]) -> str:
   <meta property="og:image" content="{og_image_url}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../style.css">
-  <script type="application/ld+json">{faq_schema}</script>
+  <script type="application/ld+json">{faq_schema}</script>{_render_analytics_snippet()}
 </head>
 <body>
   <header class="topbar">
@@ -687,7 +723,7 @@ def _render_review_curso(review: Dict[str, Any]) -> str:
       <div class="promo-box">
         <h3>🎯 Quer conferir o conteúdo completo e o valor atualizado?</h3>
         <p>Acesse a página oficial na Hotmart para verificar grade de aulas, bônus e garantia. <em>(Link de parceiro afiliado — você não paga nada a mais por isso.)</em></p>
-        <a class="btn btn-affiliate" href="{html.escape(review["hotlink"], quote=True)}" target="_blank" rel="noopener sponsored">{html.escape(review["cta"])}</a>
+        <a class="btn btn-affiliate" href="{html.escape(adicionar_rastreamento_url(review["hotlink"], f"review_{review['slug'][:20]}"), quote=True)}" target="_blank" rel="noopener sponsored">{html.escape(review["cta"])}</a>
       </div>
 
       <section style="margin-top:26px;">
@@ -728,7 +764,7 @@ def _render_pagina_cursos() -> str:
   <meta property="og:url" content="{url_canonica}">
   <meta property="og:image" content="{og_image_url}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">{_render_analytics_snippet()}
 </head>
 <body>
   <header class="topbar">
@@ -755,7 +791,7 @@ def _render_pagina_cursos() -> str:
         <p style="color:var(--muted);font-size:0.95rem;">Mentoria estruturada focada em concursos policiais (PM, PC, PF, PRF e Guarda Municipal), com método direto para sair do zero até a aprovação. <a href="reviews/reset-concursos-vale-a-pena.html"><strong>Ler análise completa →</strong></a></p>
         <div class="card-footer">
           <span>Acesso imediato · Hotmart</span>
-          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/V108889209F" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
+          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/V108889209F?src=site_cursos" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
         </div>
       </article>
 
@@ -768,7 +804,7 @@ def _render_pagina_cursos() -> str:
         <p style="color:var(--muted);font-size:0.95rem;">Língua Portuguesa cai em praticamente 100% dos editais (Prefeituras, Tribunais, Bancários e Administrativos). Curso completo focado em gabaritar a matéria que mais elimina candidatos. <a href="reviews/academia-de-portugues-vale-a-pena.html"><strong>Ler análise completa →</strong></a></p>
         <div class="card-footer">
           <span>Acesso imediato · Hotmart</span>
-          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/J108889360Q" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
+          <a class="btn btn-affiliate" style="padding:8px 14px;font-size:0.88rem;" href="https://go.hotmart.com/J108889360Q?src=site_cursos" target="_blank" rel="noopener sponsored">Conhecer curso →</a>
         </div>
       </article>
 
@@ -862,7 +898,7 @@ def _render_index(artigos: List[Dict[str, Any]]) -> str:
   <meta property="og:title" content="Radar Concursos Brasil — Novos Editais e Vagas">
   <meta property="og:description" content="Monitoramento automático de concursos públicos no Brasil com alertas em tempo real no Telegram.">
   <meta property="og:url" content="{site_url}/">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">{_render_analytics_snippet()}
 </head>
 <body>
   <header class="topbar">
@@ -937,7 +973,7 @@ def _render_hub(
     categoria_oferta: str = "",
 ) -> str:
     site_url = _site_url()
-    oferta = obter_oferta_afiliado(categoria_oferta or None)
+    oferta = obter_oferta_afiliado(categoria_oferta or None, src_tag="site_hub")
     bloco_oferta = ""
     if oferta and oferta.get("url"):
         bloco_oferta = f"""
@@ -977,9 +1013,10 @@ def _render_hub(
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{html.escape(titulo_hub)} | Radar Concursos Brasil</title>
   <meta name="description" content="{html.escape(descricao_hub, quote=True)}">
+  <meta name="google-site-verification" content="TRA2swagJFm_AEaFS_9gH0sJFUzVpuoLsl7biK9So5g" />
   <link rel="canonical" href="{url_canonica}">
   <link rel="alternate" type="application/rss+xml" title="Radar Concursos Brasil RSS" href="{site_url}/feed.xml">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css">{_render_analytics_snippet()}
 </head>
 <body>
   <header class="topbar">
