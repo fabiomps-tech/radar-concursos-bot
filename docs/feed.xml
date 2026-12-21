@@ -6,7 +6,35 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:19:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:02:38 +0000</lastBuildDate>
+    <item>
+      <title>UFF - RJ publica edital de processo seletivo para professor com remuneração de R$ 6.157,29</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-d.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFF | Estado: RJ | Vagas: Não informado | Salário: R$ 6.157,29. A Universidade Federal Fluminense (UFF) no Rio de Janeiro publicou edital de processo seletivo para o cargo de professor, oferecendo remuneração de até R$ 6.157,29.</description>
+    </item>
+    <item>
+      <title>Unicamp - SP abre concursos para professor doutor com salários de até R$ 16,9 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unicamp-sp-abre-concursos-para-professor-doutor-com-salarios-de-ate-r-16-9.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unicamp-sp-abre-concursos-para-professor-doutor-com-salarios-de-ate-r-16-9.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unicamp | Estado: SP | Vagas: Não informado | Salário: Até R$ 16.900,00. A Universidade Estadual de Campinas (Unicamp) abriu novos concursos públicos para o cargo de professor doutor, com remunerações que chegam a até R$ 16,9 mil.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Sambaíba - MA abre concurso com 97 vagas imediatas e cadastro de reserva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-d.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Sambaíba | Estado: MA | Vagas: 97 vagas + CR | Salário: Não informado. A Prefeitura de Sambaíba, no Maranhão, lançou edital de concurso público oferecendo 97 vagas imediatas mais cadastro de reserva para diversos cargos.</description>
+    </item>
+    <item>
+      <title>Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-c.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-c.html</guid>
+      <category>Fiscal</category>
+      <description>Órgão: Receita Federal do Brasil | Estado: Nacional | Vagas: 146 vagas | Salário: Até R$ 22.921,71. A Receita Federal do Brasil lançou concurso público oferecendo 146 vagas para os cargos de Auditor e Analista, com remunerações de até R$ 22.921,71.</description>
+    </item>
     <item>
       <title>Agência Peixe Vivo - MG e RN abre processo seletivo para diversos cargos e cadastro de reserva</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/agencia-peixe-vivo-mg-e-rn-abre-processo-seletivo-para-diversos-cargos-e-ca.html</link>
