@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:53:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:28:57 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Cuité de Mamanguape - PB convoca candidatos para reaplicação de prova de concurso público</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cuite-de-mamanguape-pb-convoca-candidatos-para-reaplicacao-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cuite-de-mamanguape-pb-convoca-candidatos-para-reaplicacao-de.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Cuité de Mamanguape | Estado: PB | Vagas: Não informado | Salário: Não informado. A Prefeitura de Cuité de Mamanguape, na Paraíba, convoca candidatos para a reaplicação de prova de seu concurso público.</description>
+    </item>
+    <item>
+      <title>Marinha do Brasil abre seleção com 678 vagas de praças temporários para diversos níveis de escolaridade</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-div.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-div.html</guid>
+      <category>Outros</category>
+      <description>Órgão: Marinha do Brasil | Estado: Nacional | Vagas: 678 vagas | Salário: Não informado. A Marinha do Brasil lançou um processo seletivo com 678 vagas para praças temporários, contemplando diversos níveis de escolaridade.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Rodeio - SC abre processo seletivo para médicos com salários de até R$ 17.119,62</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Rodeio | Estado: SC | Vagas: Não informado | Salário: Até R$ 17.119,62. Prefeitura de Rodeio - SC lança processo seletivo voltado para profissionais da área médica com remuneração de até R$ 17.119,62.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Maravilha - SC abre processo seletivo para agente comunitário de saúde</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-d.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Prefeitura de Maravilha - SC | Estado: SC | Vagas: Não informado | Salário: Não informado. A Prefeitura de Maravilha, em Santa Catarina, lançou edital de processo seletivo para o cargo de Agente Comunitário de Saúde.</description>
+    </item>
+    <item>
+      <title>SMSA e Hospital Odilon Behrens - MG abrem concurso com 45 vagas para médicos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: SMSA e Hospital Odilon Behrens | Estado: MG | Vagas: 45 vagas | Salário: Não informado. A SMSA e o Hospital Odilon Behrens em Minas Gerais lançaram concurso público oferecendo 45 vagas para profissionais da área médica.</description>
+    </item>
     <item>
       <title>Prefeitura de Theobroma - RO abre processo seletivo com 68 vagas e salários de até R$ 5.130,63</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-d.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Paraguaçu | Estado: MG | Vagas: Não informado | Salário: Até R$ 20.128,27. A Prefeitura de Paraguaçu, em Minas Gerais, lançou um novo concurso público oferecendo salários que podem chegar a R$ 20.128,27.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Gonçalo - RJ suspende cronograma e vai prorrogar inscrições de concursos para Guarda Municipal prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Gonçalo | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Gonçalo suspendeu o cronograma atual e anunciou a prorrogação das inscrições para o concurso da Guarda Municipal.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São João de Meriti - RJ abre concurso público para professores</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São João de Meriti | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Prefeitura de São João de Meriti, no Rio de Janeiro, lançou concurso público com oportunidades voltadas para a carreira de professores.</description>
-    </item>
-    <item>
-      <title>TJSP - SP abre concursos com salários de até R$ 10.276,04 para Oficial e Escrevente</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/tjsp-sp-abre-concursos-com-salarios-de-ate-r-10-276-04-para-oficial-e-escre.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/tjsp-sp-abre-concursos-com-salarios-de-ate-r-10-276-04-para-oficial-e-escre.html</guid>
-      <category>Tribunais</category>
-      <description>Órgão: TJSP | Estado: SP | Vagas: Não informado | Salário: Até R$ 10.276,04. O Tribunal de Justiça de São Paulo (TJSP) lançou concursos públicos com vagas e salários de até R$ 10.276,04 para os cargos de Oficial e Escrevente.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Birigui - SP abre concurso público com salários de até R$ 13.881,85</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-r-13-881.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-r-13-881.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Birigui | Estado: SP | Vagas: Não informado | Salário: Até R$ 13.881,85. A Prefeitura de Birigui, no estado de São Paulo, lançou um novo concurso público oferecendo remunerações de até R$ 13.881,85.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Guaratinguetá | Estado: SP | Vagas: Não informado | Salário: Até R$ 18.540,71. A Prefeitura de Guaratinguetá - SP lançou edital de concurso público com oportunidades e salários de até R$ 18.540,71.</description>
     </item>
   </channel>
 </rss>
