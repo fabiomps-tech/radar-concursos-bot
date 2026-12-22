@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:44:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:53:47 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Theobroma - RO abre processo seletivo com 68 vagas e salários de até R$ 5.130,63</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-d.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Theobroma | Estado: RO | Vagas: 68 vagas | Salário: Até R$ 5.130,63. A Prefeitura de Theobroma (RO) lançou edital de processo seletivo com 68 vagas e remunerações de até R$ 5.130,63.</description>
+    </item>
+    <item>
+      <title>UERJ - RJ abre processos seletivos para professores substitutos no Instituto de Aplicação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-processos-seletivos-para-professores-substitutos-no-instituto.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-processos-seletivos-para-professores-substitutos-no-instituto.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ abriu processos seletivos para a contratação de professores substitutos no Instituto de Aplicação.</description>
+    </item>
+    <item>
+      <title>UEPB - PB abre seleções para 20 vagas com salários de até R$ 4.757,47</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-r-4-757-47.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-r-4-757-47.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UEPB | Estado: PB | Vagas: 20 vagas | Salário: Até R$ 4.757,47. A Universidade Estadual da Paraíba (UEPB) lançou nova seleção pública oferecendo um total de 20 vagas com remuneração de até R$ 4.757,47.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Virgem da Lapa - MG retifica processo seletivo com 85 vagas na educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-virgem-da-lapa-mg-retifica-processo-seletivo-com-85-vagas-na.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-virgem-da-lapa-mg-retifica-processo-seletivo-com-85-vagas-na.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Virgem da Lapa | Estado: MG | Vagas: 85 vagas | Salário: Não informado. A Prefeitura de Virgem da Lapa - MG divulgou retificação em seu processo seletivo que oferece 85 vagas para a área da educação.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Osório - RS abre seleção para cadastro reserva de estagiários de níveis técnico e superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-d.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Osório | Estado: RS | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Osório, no Rio Grande do Sul, lançou processo seletivo para formação de cadastro reserva de estagiários de níveis técnico e superior.</description>
+    </item>
     <item>
       <title>FURB - SC abre seleções para professores universitários com salários de até R$ 58,65 por hora/aula</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-abre-selecoes-para-professores-universitarios-com-salarios-de-ate-r.html</link>
@@ -321,34 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-r.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Guaratinguetá | Estado: SP | Vagas: Não informado | Salário: Até R$ 18.540,71. A Prefeitura de Guaratinguetá - SP lançou edital de concurso público com oportunidades e salários de até R$ 18.540,71.</description>
-    </item>
-    <item>
-      <title>PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado-pro.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Polícia Militar do Estado de São Paulo | Estado: SP | Vagas: 2.000 vagas | Salário: Não informado. O concurso público da Polícia Militar de São Paulo para o cargo de Aluno-Soldado teve seu prazo de inscrições prorrogado, oferecendo 2.000 vagas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1-380-vagas-e-salarios-d.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Jandira | Estado: SP | Vagas: 1.380 vagas | Salário: Até R$ 12.000,00. A Prefeitura de Jandira, em São Paulo, lançou quatro editais de concursos públicos oferecendo um total de 1.380 vagas para diversos cargos. As remunerações chegam a R$ 12 mil.</description>
-    </item>
-    <item>
-      <title>SP-Águas - SP abre concurso público com salários de até R$ 12.070,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-r-12-070-00.html</guid>
-      <category>Outros</category>
-      <description>Órgão: SP-Águas | Estado: SP | Vagas: Não informado | Salário: Até R$ 12.070,00. A SP-Águas, no estado de São Paulo, lançou concurso público oferecendo remunerações de até R$ 12.070,00 para os futuros servidores.</description>
-    </item>
-    <item>
-      <title>CETESB - SP abre concursos públicos para diversos cargos</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cetesb-sp-abre-concursos-publicos-para-diversos-cargos.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cetesb-sp-abre-concursos-publicos-para-diversos-cargos.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: CETESB | Estado: SP | Vagas: Não informado | Salário: Não informado. A Companhia Ambiental do Estado de São Paulo (CETESB) abriu concursos públicos para o preenchimento de diversos cargos.</description>
     </item>
   </channel>
 </rss>
