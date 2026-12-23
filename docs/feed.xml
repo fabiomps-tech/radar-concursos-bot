@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:28:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:20:37 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Bandeira do Sul - MG abre processo seletivo para agente de serviço I</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bandeira-do-sul-mg-abre-processo-seletivo-para-agente-de-serv.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bandeira-do-sul-mg-abre-processo-seletivo-para-agente-de-serv.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Bandeira do Sul | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Bandeira do Sul - MG lançou um novo processo seletivo visando a contratação para o cargo de agente de serviço I.</description>
+    </item>
+    <item>
+      <title>SAELP de Bandeira do Sul - MG abre processo seletivo para níveis alfabetizado e superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/saelp-de-bandeira-do-sul-mg-abre-processo-seletivo-para-niveis-alfabetizado.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/saelp-de-bandeira-do-sul-mg-abre-processo-seletivo-para-niveis-alfabetizado.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: SAELP de Bandeira do Sul | Estado: MG | Vagas: Não informado | Salário: Não informado. O SAELP de Bandeira do Sul - MG publicou edital de processo seletivo com oportunidades para níveis alfabetizado e superior.</description>
+    </item>
+    <item>
+      <title>UEPB - PB abre processo seletivo para professor substituto de Letras</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UEPB | Estado: PB | Vagas: Não informado | Salário: Não informado. A Universidade Estadual da Paraíba (UEPB) abriu processo seletivo para a contratação de professor substituto na área de Letras.</description>
+    </item>
+    <item>
+      <title>IFMA - MA abre processo seletivo para professores visitantes com salários de até R$ 26,3 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFMA | Estado: MA | Vagas: Não informado | Salário: Até R$ 26.300,00. O Instituto Federal do Maranhão (IFMA) lançou processo seletivo para professores visitantes com remuneração de até R$ 26,3 mil.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Serrinha - BA abre concurso público com 180 vagas imediatas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Serrinha | Estado: BA | Vagas: 180 vagas | Salário: Não informado. A Prefeitura de Serrinha - BA lançou edital de concurso público oferecendo 180 vagas imediatas em diversas áreas.</description>
+    </item>
     <item>
       <title>Prefeitura de Cuité de Mamanguape - PB convoca candidatos para reaplicação de prova de concurso público</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cuite-de-mamanguape-pb-convoca-candidatos-para-reaplicacao-de.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educaca.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Barra do Garças | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de Barra do Garças (MT) lançou edital de concurso público oferecendo vagas para profissionais da área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-ar.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-ar.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Aparecida de Goiânia | Estado: GO | Vagas: Não informado | Salário: Não informado. O concurso público da Prefeitura de Aparecida de Goiânia (GO) com foco na área da educação teve o seu prazo prorrogado.</description>
-    </item>
-    <item>
-      <title>PMMG abre concurso com 90 vagas para o Curso de Formação de Oficiais</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Polícia Militar de Minas Gerais | Estado: MG | Vagas: 90 vagas | Salário: Não informado. A Polícia Militar de Minas Gerais lançou concurso público com 90 vagas para o Curso de Formação de Oficiais.</description>
-    </item>
-    <item>
-      <title>Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-r-7-95.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-r-7-95.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Hospital Municipal Dr. Gil Alves | Estado: MG | Vagas: Não informado | Salário: Até R$ 7.950,00. O Hospital Municipal Dr. Gil Alves, em Minas Gerais, lançou concurso público com salários que chegam a R$ 7.950,00.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Santa Luzia - MG abre concurso público com salários de até R$ 8.628,87</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-r-8.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-r-8.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Santa Luzia | Estado: MG | Vagas: Não informado | Salário: Até R$ 8.628,87. A Prefeitura de Santa Luzia - MG lançou um novo concurso público com remunerações que chegam a R$ 8.628,87.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Paraguaçu - MG abre concurso público com salários de até R$ 20.128,27</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-r-20-1.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Paraguaçu | Estado: MG | Vagas: Não informado | Salário: Até R$ 20.128,27. A Prefeitura de Paraguaçu, em Minas Gerais, lançou um novo concurso público oferecendo salários que podem chegar a R$ 20.128,27.</description>
     </item>
   </channel>
 </rss>
