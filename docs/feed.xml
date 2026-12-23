@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:20:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:29:19 +0000</lastBuildDate>
+    <item>
+      <title>USP - SP abre concurso público para professor titular em língua e literatura grega</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-em-lingua-e-literatura.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-em-lingua-e-literatura.html</guid>
+      <category>Educação</category>
+      <description>Órgão: USP | Estado: SP | Vagas: Não informado | Salário: Não informado. A Universidade de São Paulo (USP) lançou concurso público para preenchimento de vaga de professor titular na área de língua e literatura grega.</description>
+    </item>
+    <item>
+      <title>USP - SP abre concurso público para professor titular no Departamento de Letras Modernas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-no-departamento-de-letr.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-no-departamento-de-letr.html</guid>
+      <category>Educação</category>
+      <description>Órgão: USP | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Universidade de São Paulo (USP) abriu concurso público para o cargo de professor titular no Departamento de Letras Modernas.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Capão Bonito do Sul - RS abre concurso público e processo seletivo público</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-publico-e-processo-selet.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-publico-e-processo-selet.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Capão Bonito do Sul | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Capão Bonito do Sul, no Rio Grande do Sul, lançou edital de concurso público e processo seletivo para preenchimento de vagas em seu quadro de pessoal.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Paranaíba - MS abre vagas para níveis elementares na área de meio ambiente</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-me.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-me.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Paranaíba | Estado: MS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Paranaíba (MS) anunciou a abertura de vagas direcionadas a níveis elementares na área de meio ambiente.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Peabiru - PR reabre inscrições do processo seletivo para professor reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-profes.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-profes.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Peabiru | Estado: PR | Vagas: Não informado | Salário: Não informado. A Prefeitura de Peabiru, no Paraná, reabriu as inscrições para o processo seletivo voltado à contratação de professores.</description>
+    </item>
     <item>
       <title>Prefeitura de Bandeira do Sul - MG abre processo seletivo para agente de serviço I</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bandeira-do-sul-mg-abre-processo-seletivo-para-agente-de-serv.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a.html</guid>
       <category>Policial</category>
       <description>Órgão: Polícia Civil de Pernambuco (Secretaria de Defesa Social e de Administração) | Estado: PE | Vagas: Não informado | Salário: Não informado. A Secretaria de Defesa Social e de Administração de Pernambuco divulgou retificações importantes no edital do concurso público para a Polícia Civil do estado.</description>
-    </item>
-    <item>
-      <title>SEAD - MA abre concurso público com salários de até R$ 14.950,78</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sead-ma-abre-concurso-publico-com-salarios-de-ate-r-14-950-78.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sead-ma-abre-concurso-publico-com-salarios-de-ate-r-14-950-78.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. SEAD - MA abre concurso público com salários de até R$ 14.950,78</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Miguel dos Milagres - AL abre concurso com 232 vagas e salários de até R$ 10 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-sala.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-sala.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Miguel dos Milagres | Estado: AL | Vagas: 232 vagas | Salário: Até R$ 10.000,00. A Prefeitura de São Miguel dos Milagres (AL) abriu concurso público com 232 vagas e remunerações de até R$ 10.000,00.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Marabá - PA abre concurso público para Guarda Municipal</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Prefeitura de Marabá - PA | Estado: PA | Vagas: Não informado | Salário: Não informado. A Prefeitura de Marabá - PA publicou edital de concurso público com vagas para o cargo de Guarda Municipal.</description>
-    </item>
-    <item>
-      <title>Polícia Civil do Estado do Acre (PCAC) e SEAD - AC abrem concurso público com salários de até R$ 19.505,66</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-s.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-s.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Polícia Civil do Estado do Acre (PCAC) e SEAD-AC | Estado: AC | Vagas: Não informado | Salário: Até R$ 19.505,66. A Polícia Civil do Acre e a SEAD-AC lançaram concurso público oferecendo remunerações de até R$ 19.505,66.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Barra do Garças - MT abre concurso público com vagas na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educaca.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educaca.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Barra do Garças | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de Barra do Garças (MT) lançou edital de concurso público oferecendo vagas para profissionais da área da educação.</description>
     </item>
   </channel>
 </rss>
