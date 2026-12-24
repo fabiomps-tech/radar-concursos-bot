@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:16:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:54:14 +0000</lastBuildDate>
+    <item>
+      <title>UFMG - MG abre duas vagas para professor substituto de Ensino de Geografia</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFMG | Estado: MG | Vagas: 2 vagas | Salário: Não informado. A Universidade Federal de Minas Gerais (UFMG) lançou edital com duas vagas para professor substituto na área de Ensino de Geografia.</description>
+    </item>
+    <item>
+      <title>UFMT - MT reabre inscrições de concurso público com 112 vagas para professores em 5 campi reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professore.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professore.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFMT | Estado: MT | Vagas: 112 vagas | Salário: Não informado. A Universidade Federal de Mato Grosso (UFMT) reabriu as inscrições de seu concurso público oferecendo 112 vagas para professores em cinco campi.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Afonso Cláudio - ES abre seleção para cargo de motorista na educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-edu.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-edu.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Afonso Cláudio | Estado: ES | Vagas: Não informado | Salário: Não informado. A Prefeitura de Afonso Cláudio, no Espírito Santo, abriu processo seletivo simplificado para o cargo de motorista na área da educação.</description>
+    </item>
+    <item>
+      <title>Unifesp - SP abre vaga para professor substituto na área de Direito e Metodologia Científica</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodol.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodol.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unifesp | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal de São Paulo (Unifesp) publicou edital para contratação de professor substituto na área de Direito e Metodologia Científica.</description>
+    </item>
+    <item>
+      <title>Unesp Araçatuba - SP abre concurso para professor de Ciências Humanas e Sociais na Faculdade de Odontologia</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-socia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-socia.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unesp Araçatuba | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Unesp Araçatuba (SP) lançou edital de concurso público para professor na área de Ciências Humanas e Sociais na Faculdade de Odontologia.</description>
+    </item>
     <item>
       <title>Prefeitura de Pompéia - SP abre processo seletivo para profissionais da educação</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educa.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unitins-to-abre-processo-seletivo-para-professores-regentes-com-bolsas-de-r.html</guid>
       <category>Educação</category>
       <description>Órgão: Unitins - TO | Estado: TO | Vagas: Não informado | Salário: R$ 1.850,00. A Fundação Universidade do Tocantins (Unitins) lançou processo seletivo para contratação de professores regentes, oferecendo bolsas no valor de R$ 1.850,00.</description>
-    </item>
-    <item>
-      <title>UFF - RJ publica edital de processo seletivo para professor com remuneração de R$ 6.157,29</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-d.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFF | Estado: RJ | Vagas: Não informado | Salário: R$ 6.157,29. A Universidade Federal Fluminense (UFF) no Rio de Janeiro publicou edital de processo seletivo para o cargo de professor, oferecendo remuneração de até R$ 6.157,29.</description>
-    </item>
-    <item>
-      <title>Unicamp - SP abre concursos para professor doutor com salários de até R$ 16,9 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unicamp-sp-abre-concursos-para-professor-doutor-com-salarios-de-ate-r-16-9.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unicamp-sp-abre-concursos-para-professor-doutor-com-salarios-de-ate-r-16-9.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unicamp | Estado: SP | Vagas: Não informado | Salário: Até R$ 16.900,00. A Universidade Estadual de Campinas (Unicamp) abriu novos concursos públicos para o cargo de professor doutor, com remunerações que chegam a até R$ 16,9 mil.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Sambaíba - MA abre concurso com 97 vagas imediatas e cadastro de reserva</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-d.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Sambaíba | Estado: MA | Vagas: 97 vagas + CR | Salário: Não informado. A Prefeitura de Sambaíba, no Maranhão, lançou edital de concurso público oferecendo 97 vagas imediatas mais cadastro de reserva para diversos cargos.</description>
-    </item>
-    <item>
-      <title>Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-c.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-c.html</guid>
-      <category>Fiscal</category>
-      <description>Órgão: Receita Federal do Brasil | Estado: Nacional | Vagas: 146 vagas | Salário: Até R$ 22.921,71. A Receita Federal do Brasil lançou concurso público oferecendo 146 vagas para os cargos de Auditor e Analista, com remunerações de até R$ 22.921,71.</description>
-    </item>
-    <item>
-      <title>Agência Peixe Vivo - MG e RN abre processo seletivo para diversos cargos e cadastro de reserva</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/agencia-peixe-vivo-mg-e-rn-abre-processo-seletivo-para-diversos-cargos-e-ca.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/agencia-peixe-vivo-mg-e-rn-abre-processo-seletivo-para-diversos-cargos-e-ca.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Agência Peixe Vivo - MG e RN abre processo seletivo para diversos cargos e cadastro de reserva</description>
     </item>
   </channel>
 </rss>
