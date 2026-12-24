@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:21:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:52:04 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de São Sebastião da Grama - SP abre processo seletivo na área da educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-e.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-e.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de São Sebastião da Grama | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Sebastião da Grama, em São Paulo, lançou um novo processo seletivo voltado para a contratação de profissionais na área da educação.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Almenara - MG abre processo seletivo para cadastro reserva na rede de ensino</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-almenara-mg-abre-processo-seletivo-para-cadastro-reserva-na-r.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-almenara-mg-abre-processo-seletivo-para-cadastro-reserva-na-r.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Almenara | Estado: MG | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Almenara, em Minas Gerais, lançou novo processo seletivo voltado para a formação de cadastro reserva em sua rede de ensino municipal.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Solonópole - CE abre concurso para Guarda Municipal</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Solonópole - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Prefeitura de Solonópole, no Ceará, lançou edital de concurso público com oportunidades para o cargo de Guarda Municipal.</description>
+    </item>
+    <item>
+      <title>SEAP - MA abre 12 processos seletivos para cadastro reserva em unidades prisionais</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisi.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisi.html</guid>
+      <category>Policial</category>
+      <description>Órgão: SEAP - MA | Estado: MA | Vagas: Cadastro Reserva | Salário: Não informado. A Secretaria de Estado de Administração Penitenciária do Maranhão (SEAP - MA) abriu 12 novos processos seletivos destinados à formação de cadastro reserva para atuação em unidades prisionais do estado.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Manfrinópolis - PR abre processo seletivo para professores com salários de R$ 2.565,32</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-manfrinopolis-pr-abre-processo-seletivo-para-professores-com.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-manfrinopolis-pr-abre-processo-seletivo-para-professores-com.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Manfrinópolis | Estado: PR | Vagas: Não informado | Salário: R$ 2.565,32. A Prefeitura de Manfrinópolis - PR lançou processo seletivo voltado para a contratação de professores, oferecendo remuneração de R$ 2.565,32.</description>
+    </item>
     <item>
       <title>Prefeitura de Farroupilha - RS abre seleção para até 30 monitores de estudantes com deficiência</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-farroupilha-rs-abre-selecao-para-ate-30-monitores-de-estudant.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divino-de-sao-lourenco-es-abre-processo-seletivo-para-diverso.html</guid>
       <category>Educação</category>
       <description>Órgão: Prefeitura de Divino de São Lourenço | Estado: ES | Vagas: Não informado | Salário: Não informado. A Prefeitura de Divino de São Lourenço, no Espírito Santo, lançou um novo processo seletivo voltado para a contratação de profissionais para a área da educação.</description>
-    </item>
-    <item>
-      <title>CMDCA de São Sebastião do Oeste - MG abre seleção para Conselheiros Tutelares Suplentes</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cmdca-de-sao-sebastiao-do-oeste-mg-abre-selecao-para-conselheiros-tutelares.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cmdca-de-sao-sebastiao-do-oeste-mg-abre-selecao-para-conselheiros-tutelares.html</guid>
-      <category>Outros</category>
-      <description>Órgão: CMDCA de São Sebastião do Oeste | Estado: MG | Vagas: Cadastro Reserva | Salário: Não informado. O CMDCA de São Sebastião do Oeste - MG abriu processo seletivo para o cargo de Conselheiro Tutelar Suplente.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São José dos Quatro Marcos - MT abre seleção para monitores de oficinas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-para-monitores-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-para-monitores-de.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São José dos Quatro Marcos | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de São José dos Quatro Marcos, em Mato Grosso, lançou edital de processo seletivo para a contratação de monitores de oficinas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Miguel do Iguaçu - PR abre seleções para cadastro reserva na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-do-iguacu-pr-abre-selecoes-para-cadastro-reserva-n.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-do-iguacu-pr-abre-selecoes-para-cadastro-reserva-n.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São Miguel do Iguaçu - PR | Estado: PR | Vagas: Cadastro reserva | Salário: Não informado. Prefeitura de São Miguel do Iguaçu - PR abre seleções para cadastro reserva na área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Campo Formoso - BA abre processo seletivo com 1.257 vagas em diversas áreas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1-257-vagas-em-di.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1-257-vagas-em-di.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Campo Formoso | Estado: BA | Vagas: 1.257 vagas | Salário: Não informado. A Prefeitura de Campo Formoso - BA lançou processo seletivo oferecendo 1.257 vagas em várias áreas de atuação.</description>
-    </item>
-    <item>
-      <title>CRC-PE abre concurso público com vagas para níveis médio e superior em Recife</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-reci.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-reci.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: CRC-PE | Estado: PE | Vagas: Não informado | Salário: Não informado. O Conselho Regional de Contabilidade de Pernambuco (CRC-PE) lançou edital de concurso público com oportunidades para os níveis médio e superior em Recife.</description>
     </item>
   </channel>
 </rss>
