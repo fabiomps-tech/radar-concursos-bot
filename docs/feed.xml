@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:52:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:16:35 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Pompéia - SP abre processo seletivo para profissionais da educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educa.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educa.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Pompéia | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de Pompéia, em São Paulo, lançou um novo processo seletivo voltado para a contratação de profissionais da área da educação.</description>
+    </item>
+    <item>
+      <title>UFT - TO abre processo seletivo para contratação de 13 professores substitutos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substituto.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substituto.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFT | Estado: TO | Vagas: 13 vagas | Salário: Não informado. A Universidade Federal do Tocantins (UFT) abriu processo seletivo para a contratação de 13 professores substitutos.</description>
+    </item>
+    <item>
+      <title>IFSul - RS abre processo seletivo para professor substituto em Sapiranga</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifsul-rs-abre-processo-seletivo-para-professor-substituto-em-sapiranga.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifsul-rs-abre-processo-seletivo-para-professor-substituto-em-sapiranga.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFSul - RS | Estado: RS | Vagas: Não informado | Salário: Não informado. O IFSul do Rio Grande do Sul abriu processo seletivo para contratação de professor substituto no campus de Sapiranga.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Alegre - ES abre processo seletivo para cadastro reserva em diversos cargos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-div.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-div.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Alegre | Estado: ES | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Alegre, no Espírito Santo, lançou um novo processo seletivo voltado para a formação de cadastro reserva em oportunidades de múltiplos níveis de escolaridade.</description>
+    </item>
+    <item>
+      <title>CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da.html</guid>
+      <category>Educação</category>
+      <description>Órgão: CEETEPS - ETEC Parque Belém | Estado: SP | Vagas: 1 vaga | Salário: Não informado. O Centro Paula Souza (CEETEPS) lançou edital para a contratação de auxiliar de docente na área da saúde na ETEC Parque Belém, no estado de São Paulo.</description>
+    </item>
     <item>
       <title>Prefeitura de São Sebastião da Grama - SP abre processo seletivo na área da educação</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-e.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/agencia-peixe-vivo-mg-e-rn-abre-processo-seletivo-para-diversos-cargos-e-ca.html</guid>
       <category>Concursos</category>
       <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Agência Peixe Vivo - MG e RN abre processo seletivo para diversos cargos e cadastro de reserva</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cotiporã - RS abre seleções com 16 vagas na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cotipora-rs-abre-selecoes-com-16-vagas-na-educacao.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cotipora-rs-abre-selecoes-com-16-vagas-na-educacao.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Cotiporã | Estado: RS | Vagas: 16 vagas | Salário: Não informado. A Prefeitura de Cotiporã, no Rio Grande do Sul, lançou um novo processo seletivo oferecendo 16 vagas para a área da educação.</description>
-    </item>
-    <item>
-      <title>SEEC - DF abre concurso com 217 vagas em Planejamento Urbano e Infraestrutura</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: SEEC - DF | Estado: DF | Vagas: 217 vagas | Salário: Não informado. A Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) publicou edital de concurso com 217 vagas para as áreas de Planejamento Urbano e Infraestrutura.</description>
-    </item>
-    <item>
-      <title>Sebrae - SP abre seleção para Advogado Sênior com salário de R$ 17.263,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sebrae-sp-abre-selecao-para-advogado-senior-com-salario-de-r-17-263-00.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sebrae-sp-abre-selecao-para-advogado-senior-com-salario-de-r-17-263-00.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: Sebrae - SP | Estado: SP | Vagas: Não informado | Salário: R$ 17.263,00. O Sebrae de São Paulo lançou processo seletivo para o cargo de Advogado Sênior com remuneração de R$ 17.263,00.</description>
-    </item>
-    <item>
-      <title>UFR - MT abre concurso público com 19 vagas para Professor do Magistério Superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufr-mt-abre-concurso-publico-com-19-vagas-para-professor-do-magisterio-supe.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufr-mt-abre-concurso-publico-com-19-vagas-para-professor-do-magisterio-supe.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFR - MT | Estado: MT | Vagas: 19 vagas | Salário: Não informado. A Universidade Federal de Rondonópolis (UFR - MT) lançou concurso público com 19 vagas para o cargo de Professor do Magistério Superior.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Divino de São Lourenço - ES abre processo seletivo para diversos cargos na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divino-de-sao-lourenco-es-abre-processo-seletivo-para-diverso.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divino-de-sao-lourenco-es-abre-processo-seletivo-para-diverso.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Divino de São Lourenço | Estado: ES | Vagas: Não informado | Salário: Não informado. A Prefeitura de Divino de São Lourenço, no Espírito Santo, lançou um novo processo seletivo voltado para a contratação de profissionais para a área da educação.</description>
     </item>
   </channel>
 </rss>
