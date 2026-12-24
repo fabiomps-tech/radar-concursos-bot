@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:59:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:21:39 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Farroupilha - RS abre seleção para até 30 monitores de estudantes com deficiência</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-farroupilha-rs-abre-selecao-para-ate-30-monitores-de-estudant.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-farroupilha-rs-abre-selecao-para-ate-30-monitores-de-estudant.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Farroupilha | Estado: RS | Vagas: 30 vagas | Salário: Não informado. A Prefeitura de Farroupilha, no Rio Grande do Sul, abriu processo seletivo para preencher até 30 vagas na função de monitor de estudantes com deficiência.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Farroupilha - RS abre seleção para até 20 vagas com salários de até R$ 10.157,28</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-farroupilha-rs-abre-selecao-para-ate-20-vagas-com-salarios-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-farroupilha-rs-abre-selecao-para-ate-20-vagas-com-salarios-de.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Farroupilha | Estado: RS | Vagas: 20 vagas | Salário: Até R$ 10.157,28. A Prefeitura de Farroupilha, no Rio Grande do Sul, lançou novo processo seletivo oferecendo até 20 vagas com remunerações que chegam a R$ 10.157,28.</description>
+    </item>
+    <item>
+      <title>FFLCH USP - SP abre concurso para Professor Titular em Literatura Brasileira</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fflch-usp-sp-abre-concurso-para-professor-titular-em-literatura-brasileira.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fflch-usp-sp-abre-concurso-para-professor-titular-em-literatura-brasileira.html</guid>
+      <category>Educação</category>
+      <description>Órgão: FFLCH USP | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A FFLCH da Universidade de São Paulo (USP) lançou edital de concurso público para provimento de vaga de Professor Titular na área de Literatura Brasileira.</description>
+    </item>
+    <item>
+      <title>CISALP - MG abre processo seletivo com 3 vagas em Pirajuba</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cisalp-mg-abre-processo-seletivo-com-3-vagas-em-pirajuba.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cisalp-mg-abre-processo-seletivo-com-3-vagas-em-pirajuba.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: CISALP - MG | Estado: MG | Vagas: 3 vagas | Salário: Não informado. O Consórcio Intermunicipal de Saúde do Baixo Sapucaí (CISALP) em Minas Gerais abriu processo seletivo com 3 vagas para o município de Pirajuba.</description>
+    </item>
+    <item>
+      <title>FMUSP - SP abre concursos para Professor Titular em Topografia Humana e Patologia</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fmusp-sp-abre-concursos-para-professor-titular-em-topografia-humana-e-patol.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fmusp-sp-abre-concursos-para-professor-titular-em-topografia-humana-e-patol.html</guid>
+      <category>Outros</category>
+      <description>Órgão: FMUSP - Faculdade de Medicina da Universidade de São Paulo | Estado: SP | Vagas: Não informado | Salário: Não informado. A Faculdade de Medicina da USP (FMUSP) lançou concursos públicos para o cargo de Professor Titular nas áreas de Topografia Humana e Patologia.</description>
+    </item>
     <item>
       <title>Prefeitura de Arroio do Padre - RS oferta vaga com salário de R$ 2.042,90 para Condutor de Máquinas e Veículos</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-arroio-do-padre-rs-oferta-vaga-com-salario-de-r-2-042-90-para.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-reci.html</guid>
       <category>Administrativo</category>
       <description>Órgão: CRC-PE | Estado: PE | Vagas: Não informado | Salário: Não informado. O Conselho Regional de Contabilidade de Pernambuco (CRC-PE) lançou edital de concurso público com oportunidades para os níveis médio e superior em Recife.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Corumbaíba - GO abre concurso público com 838 vagas no total</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Corumbaíba | Estado: GO | Vagas: 838 vagas | Salário: Não informado. A Prefeitura de Corumbaíba, em Goiás, lançou um concurso público oferecendo um total de 838 vagas para diversos cargos.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Angra dos Reis - RJ abre concurso para Guarda Civil Municipal com 450 vagas totalizadas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-c.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-c.html</guid>
-      <category>Segurança</category>
-      <description>Órgão: Prefeitura de Angra dos Reis | Estado: RJ | Vagas: 450 vagas | Salário: Não informado. A Prefeitura de Angra dos Reis, no Rio de Janeiro, publicou edital de concurso público para o cargo de Guarda Civil Municipal, ofertando um total de 450 vagas.</description>
-    </item>
-    <item>
-      <title>Seduc-SP - Concurso Público oferece 5.000 vagas para professores de Ensino Fundamental e Médio</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seduc-sp-concurso-publico-oferece-5-000-vagas-para-professores-de-ensino-fu.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seduc-sp-concurso-publico-oferece-5-000-vagas-para-professores-de-ensino-fu.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Seduc-SP | Estado: SP | Vagas: 5.000 vagas | Salário: Não informado. A Secretaria da Educação do Estado de São Paulo (Seduc-SP) lançou concurso público com 5.000 vagas para professores de Ensino Fundamental e Médio.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Osasco - SP abre concurso com 107 vagas e salários de até R$ 8.856,70</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-r-8-8.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-r-8-8.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Osasco | Estado: SP | Vagas: 107 vagas | Salário: Até R$ 8.856,70. A Prefeitura de Osasco, em São Paulo, lançou novo concurso público com 107 vagas e remunerações que chegam a R$ 8.856,70.</description>
-    </item>
-    <item>
-      <title>São Gonçalo recebe inscrições para Guarda Nível II até 23/12 prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12-prorrogado.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12-prorrogado.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Guarda Municipal de São Gonçalo | Estado: RJ | Vagas: Não informado | Salário: Não informado. As inscrições para o concurso da Guarda Nível II em São Gonçalo foram prorrogadas até o dia 23 de dezembro.</description>
     </item>
   </channel>
 </rss>
