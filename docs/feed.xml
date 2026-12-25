@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:50:51 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de São Francisco de Goiás - GO abre concurso público com salários de até R$ 10.500,00</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de São Francisco de Goiás | Estado: GO | Vagas: Não informado | Salário: Até R$ 10.500,00. A Prefeitura de São Francisco de Goiás (GO) lançou novo concurso público oferecendo remunerações que chegam a R$ 10.500,00.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Maquiné - RS prorroga seleção para Psicopedagogo prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo-prorrogado.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo-prorrogado.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Maquiné - RS | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Maquiné, no Rio Grande do Sul, prorrogou as inscrições para o processo seletivo voltado ao cargo de Psicopedagogo.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Tucunduva - RS prorroga seleção para Médico de Saúde da Família prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Tucunduva | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Tucunduva, no Rio Grande do Sul, prorrogou o prazo para inscrições no processo seletivo voltado ao cargo de Médico de Saúde da Família.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 450 vagas totalizadas prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municip.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municip.html</guid>
+      <category>Policial</category>
+      <description>Órgão: Prefeitura de Angra dos Reis | Estado: RJ | Vagas: 450 vagas | Salário: Não informado. A Prefeitura de Angra dos Reis, no Rio de Janeiro, prorrogou o concurso público para a Guarda Civil Municipal, que oferece 450 vagas.</description>
+    </item>
+    <item>
+      <title>ISGH - CE prorroga inscrições de processo seletivo para fonoaudiólogo na Casa de Cuidado do Ceará prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: ISGH - CE (Instituto de Saúde e Gestão Hospitalar) | Estado: CE | Vagas: Não informado | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará prorrogou as inscrições do processo seletivo para o cargo de fonoaudiólogo na Casa de Cuidado do Ceará.</description>
+    </item>
     <item>
       <title>UFMA - MA abre vaga para professor visitante em Saúde Coletiva</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Serrinha | Estado: BA | Vagas: 180 vagas | Salário: Não informado. A Prefeitura de Serrinha - BA lançou edital de concurso público oferecendo 180 vagas imediatas em diversas áreas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cuité de Mamanguape - PB convoca candidatos para reaplicação de prova de concurso público</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cuite-de-mamanguape-pb-convoca-candidatos-para-reaplicacao-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cuite-de-mamanguape-pb-convoca-candidatos-para-reaplicacao-de.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Cuité de Mamanguape | Estado: PB | Vagas: Não informado | Salário: Não informado. A Prefeitura de Cuité de Mamanguape, na Paraíba, convoca candidatos para a reaplicação de prova de seu concurso público.</description>
-    </item>
-    <item>
-      <title>Marinha do Brasil abre seleção com 678 vagas de praças temporários para diversos níveis de escolaridade</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-div.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-div.html</guid>
-      <category>Outros</category>
-      <description>Órgão: Marinha do Brasil | Estado: Nacional | Vagas: 678 vagas | Salário: Não informado. A Marinha do Brasil lançou um processo seletivo com 678 vagas para praças temporários, contemplando diversos níveis de escolaridade.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Rodeio - SC abre processo seletivo para médicos com salários de até R$ 17.119,62</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Rodeio | Estado: SC | Vagas: Não informado | Salário: Até R$ 17.119,62. Prefeitura de Rodeio - SC lança processo seletivo voltado para profissionais da área médica com remuneração de até R$ 17.119,62.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Maravilha - SC abre processo seletivo para agente comunitário de saúde</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-d.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Prefeitura de Maravilha - SC | Estado: SC | Vagas: Não informado | Salário: Não informado. A Prefeitura de Maravilha, em Santa Catarina, lançou edital de processo seletivo para o cargo de Agente Comunitário de Saúde.</description>
-    </item>
-    <item>
-      <title>SMSA e Hospital Odilon Behrens - MG abrem concurso com 45 vagas para médicos</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: SMSA e Hospital Odilon Behrens | Estado: MG | Vagas: 45 vagas | Salário: Não informado. A SMSA e o Hospital Odilon Behrens em Minas Gerais lançaram concurso público oferecendo 45 vagas para profissionais da área médica.</description>
     </item>
   </channel>
 </rss>
