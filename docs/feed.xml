@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:50:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:59:23 +0000</lastBuildDate>
+    <item>
+      <title>Câmara de Santa Helena de Goiás - GO suspende concurso público com 25 vagas suspenso</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-santa-helena-de-goias-go-suspende-concurso-publico-com-25-vagas-s.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-santa-helena-de-goias-go-suspende-concurso-publico-com-25-vagas-s.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Câmara de Santa Helena de Goiás | Estado: GO | Vagas: 25 vagas | Salário: Não informado. A Câmara Municipal de Santa Helena de Goiás - GO anunciou a suspensão temporária de seu concurso público que previa o preenchimento de 25 vagas.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Silvânia - GO abre concurso público com 261 vagas imediatas e 783 em cadastro de reserva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-7.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-7.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Silvânia | Estado: GO | Vagas: 261 vagas + 783 CR | Salário: Não informado. A Prefeitura de Silvânia - GO lançou edital de concurso público oferecendo 261 vagas imediatas e 783 em cadastro de reserva para diversos cargos.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Cariús - CE abre seleção para Banco de Gestores Escolares</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Cariús - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Prefeitura de Cariús, no Ceará, lançou edital de seleção para a formação de Banco de Gestores Escolares.</description>
+    </item>
+    <item>
+      <title>CBMRR - RR abre processo seletivo com 59 vagas para instrutores e professores</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores.html</guid>
+      <category>Outros</category>
+      <description>Órgão: CBMRR | Estado: RR | Vagas: 59 vagas | Salário: Não informado. O Corpo de Bombeiros Militar de Roraima (CBMRR) lançou processo seletivo oferecendo 59 vagas para cargos de instrutores e professores.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Campo do Meio - MG abre seleção para agentes comunitários de saúde com 7 vagas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-sa.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-sa.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Campo do Meio | Estado: MG | Vagas: 7 vagas | Salário: Não informado. A Prefeitura de Campo do Meio, em Minas Gerais, lançou edital de seleção pública para preencher 7 vagas na função de agente comunitário de saúde.</description>
+    </item>
     <item>
       <title>Prefeitura de São Francisco de Goiás - GO abre concurso público com salários de até R$ 10.500,00</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-profes.html</guid>
       <category>Educação</category>
       <description>Órgão: Prefeitura de Peabiru | Estado: PR | Vagas: Não informado | Salário: Não informado. A Prefeitura de Peabiru, no Paraná, reabriu as inscrições para o processo seletivo voltado à contratação de professores.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Bandeira do Sul - MG abre processo seletivo para agente de serviço I</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bandeira-do-sul-mg-abre-processo-seletivo-para-agente-de-serv.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bandeira-do-sul-mg-abre-processo-seletivo-para-agente-de-serv.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Bandeira do Sul | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Bandeira do Sul - MG lançou um novo processo seletivo visando a contratação para o cargo de agente de serviço I.</description>
-    </item>
-    <item>
-      <title>SAELP de Bandeira do Sul - MG abre processo seletivo para níveis alfabetizado e superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/saelp-de-bandeira-do-sul-mg-abre-processo-seletivo-para-niveis-alfabetizado.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/saelp-de-bandeira-do-sul-mg-abre-processo-seletivo-para-niveis-alfabetizado.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: SAELP de Bandeira do Sul | Estado: MG | Vagas: Não informado | Salário: Não informado. O SAELP de Bandeira do Sul - MG publicou edital de processo seletivo com oportunidades para níveis alfabetizado e superior.</description>
-    </item>
-    <item>
-      <title>UEPB - PB abre processo seletivo para professor substituto de Letras</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UEPB | Estado: PB | Vagas: Não informado | Salário: Não informado. A Universidade Estadual da Paraíba (UEPB) abriu processo seletivo para a contratação de professor substituto na área de Letras.</description>
-    </item>
-    <item>
-      <title>IFMA - MA abre processo seletivo para professores visitantes com salários de até R$ 26,3 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de.html</guid>
-      <category>Educação</category>
-      <description>Órgão: IFMA | Estado: MA | Vagas: Não informado | Salário: Até R$ 26.300,00. O Instituto Federal do Maranhão (IFMA) lançou processo seletivo para professores visitantes com remuneração de até R$ 26,3 mil.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Serrinha - BA abre concurso público com 180 vagas imediatas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Serrinha | Estado: BA | Vagas: 180 vagas | Salário: Não informado. A Prefeitura de Serrinha - BA lançou edital de concurso público oferecendo 180 vagas imediatas em diversas áreas.</description>
     </item>
   </channel>
 </rss>
