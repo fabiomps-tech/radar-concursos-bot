@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:54:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:00:06 +0000</lastBuildDate>
+    <item>
+      <title>Unimontes - MG abre concurso com 25 vagas para professores de Administração</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-25-vagas-para-professores-de-administracao.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-25-vagas-para-professores-de-administracao.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unimontes - MG | Estado: MG | Vagas: 25 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes), em Minas Gerais, lançou edital de concurso público oferecendo 25 vagas para professores na área de Administração.</description>
+    </item>
+    <item>
+      <title>Unimontes - MG abre concurso com 22 vagas para professores de Direito Público Adjetivo</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-de-direito-publico.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-de-direito-publico.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unimontes - MG | Estado: MG | Vagas: 22 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes) em Minas Gerais lançou concurso público com 22 vagas para professores na área de Direito Público Adjetivo.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Itaitinga - CE abre concursos públicos com centenas de vagas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Itaitinga | Estado: CE | Vagas: Centenas de vagas | Salário: Não informado. A Prefeitura de Itaitinga, no Ceará, lançou editais de concursos públicos oferecendo centenas de oportunidades para diversos cargos.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Cavalcante - GO abre concurso para cargos de nível superior com salários de até R$ 5.058,08</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Cavalcante | Estado: GO | Vagas: Não informado | Salário: Até R$ 5.058,08. A Prefeitura de Cavalcante - GO lançou novo concurso público oferecendo vagas para cargos de nível superior, com remunerações que chegam a R$ 5.058,08.</description>
+    </item>
+    <item>
+      <title>Unimontes - MG abre concurso com 22 vagas para professores no Departamento de Artes</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-no-departamento-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-no-departamento-de.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Unimontes | Estado: MG | Vagas: 22 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes - MG) lançou edital com 22 vagas para professores no Departamento de Artes.</description>
+    </item>
     <item>
       <title>UFMG - MG abre duas vagas para professor substituto de Ensino de Geografia</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-d.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Osório | Estado: RS | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Osório, no Rio Grande do Sul, lançou processo seletivo para formação de cadastro reserva de estagiários de níveis técnico e superior.</description>
-    </item>
-    <item>
-      <title>FURB - SC abre seleções para professores universitários com salários de até R$ 58,65 por hora/aula</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-abre-selecoes-para-professores-universitarios-com-salarios-de-ate-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-abre-selecoes-para-professores-universitarios-com-salarios-de-ate-r.html</guid>
-      <category>Educação</category>
-      <description>Órgão: FURB | Estado: SC | Vagas: Não informado | Salário: Até R$ 58,65 por hora/aula. A FURB, em Santa Catarina, lançou novos processos seletivos para a contratação de professores universitários com remuneração de até R$ 58,65 por hora/aula.</description>
-    </item>
-    <item>
-      <title>FURB - SC abre seleções para professores na Escola Técnica do Vale do Itajaí</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-abre-selecoes-para-professores-na-escola-tecnica-do-vale-do-itajai.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-abre-selecoes-para-professores-na-escola-tecnica-do-vale-do-itajai.html</guid>
-      <category>Educação</category>
-      <description>Órgão: FURB - SC | Estado: SC | Vagas: Não informado | Salário: Não informado. A FURB em Santa Catarina abriu processos seletivos para contratação de professores na Escola Técnica do Vale do Itajaí.</description>
-    </item>
-    <item>
-      <title>Secretaria Municipal de Educação de Santa Luzia - PB abre vagas para gestor escolar</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-e.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-e.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Secretaria Municipal de Educação de Santa Luzia | Estado: PB | Vagas: Não informado | Salário: Não informado. A Secretaria Municipal de Educação de Santa Luzia - PB publicou edital com vagas para o cargo de gestor escolar.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Marcos - RS abre processos seletivos para Agente Social e Professor de Séries Iniciais</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-marcos-rs-abre-processos-seletivos-para-agente-social-e-p.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-marcos-rs-abre-processos-seletivos-para-agente-social-e-p.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Marcos | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Marcos - RS lançou novos processos seletivos direcionados à contratação de Agente Social e Professor de Séries Iniciais.</description>
-    </item>
-    <item>
-      <title>Unitins - TO abre processo seletivo para professores regentes com bolsas de R$ 1.850,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unitins-to-abre-processo-seletivo-para-professores-regentes-com-bolsas-de-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unitins-to-abre-processo-seletivo-para-professores-regentes-com-bolsas-de-r.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unitins - TO | Estado: TO | Vagas: Não informado | Salário: R$ 1.850,00. A Fundação Universidade do Tocantins (Unitins) lançou processo seletivo para contratação de professores regentes, oferecendo bolsas no valor de R$ 1.850,00.</description>
     </item>
   </channel>
 </rss>
