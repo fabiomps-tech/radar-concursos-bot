@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:46:05 +0000</lastBuildDate>
+    <item>
+      <title>UFMA - MA abre vaga para professor visitante em Saúde Coletiva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFMA | Estado: MA | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal do Maranhão (UFMA) lançou edital para contratação de professor visitante na área de Saúde Coletiva.</description>
+    </item>
+    <item>
+      <title>ISGH - CE prorroga inscrições de dois dos cinco processos seletivos prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos-prorrogad.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos-prorrogad.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: ISGH - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará (ISGH - CE) prorrogou as inscrições de dois dos cinco processos seletivos em andamento.</description>
+    </item>
+    <item>
+      <title>ISGH - CE abre vagas para médicos com salários de R$ 10.117,26 no Hospital Regional do Vale do Jaguaribe</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vagas-para-medicos-com-salarios-de-r-10-117-26-no-hospital-reg.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vagas-para-medicos-com-salarios-de-r-10-117-26-no-hospital-reg.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Instituto de Saúde e Gestão Hospitalar - ISGH | Estado: CE | Vagas: Não informado | Salário: R$ 10.117,26. O ISGH no Ceará lançou oportunidades para médicos no Hospital Regional do Vale do Jaguaribe com remuneração de R$ 10.117,26.</description>
+    </item>
+    <item>
+      <title>ISGH - CE abre vaga e cadastro reserva para Analista de Desenvolvimento Humano II</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-human.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-human.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: ISGH | Estado: CE | Vagas: 1 vaga + CR | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará (ISGH - CE) lançou edital com vaga e cadastro reserva para o cargo de Analista de Desenvolvimento Humano II.</description>
+    </item>
+    <item>
+      <title>Secretaria Municipal de Educação de Janaúba - MG abre seleção para profissionais em 2027</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profission.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profission.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Secretaria Municipal de Educação de Janaúba | Estado: MG | Vagas: Não informado | Salário: Não informado. A Secretaria Municipal de Educação de Janaúba, em Minas Gerais, anunciou a abertura de um novo processo seletivo para profissionais da área.</description>
+    </item>
     <item>
       <title>Unimontes - MG abre concurso com 25 vagas para professores de Administração</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-25-vagas-para-professores-de-administracao.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos.html</guid>
       <category>Saúde</category>
       <description>Órgão: SMSA e Hospital Odilon Behrens | Estado: MG | Vagas: 45 vagas | Salário: Não informado. A SMSA e o Hospital Odilon Behrens em Minas Gerais lançaram concurso público oferecendo 45 vagas para profissionais da área médica.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Theobroma - RO abre processo seletivo com 68 vagas e salários de até R$ 5.130,63</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-d.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Theobroma | Estado: RO | Vagas: 68 vagas | Salário: Até R$ 5.130,63. A Prefeitura de Theobroma (RO) lançou edital de processo seletivo com 68 vagas e remunerações de até R$ 5.130,63.</description>
-    </item>
-    <item>
-      <title>UERJ - RJ abre processos seletivos para professores substitutos no Instituto de Aplicação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-processos-seletivos-para-professores-substitutos-no-instituto.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-processos-seletivos-para-professores-substitutos-no-instituto.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ abriu processos seletivos para a contratação de professores substitutos no Instituto de Aplicação.</description>
-    </item>
-    <item>
-      <title>UEPB - PB abre seleções para 20 vagas com salários de até R$ 4.757,47</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-r-4-757-47.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-r-4-757-47.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UEPB | Estado: PB | Vagas: 20 vagas | Salário: Até R$ 4.757,47. A Universidade Estadual da Paraíba (UEPB) lançou nova seleção pública oferecendo um total de 20 vagas com remuneração de até R$ 4.757,47.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Virgem da Lapa - MG retifica processo seletivo com 85 vagas na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-virgem-da-lapa-mg-retifica-processo-seletivo-com-85-vagas-na.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-virgem-da-lapa-mg-retifica-processo-seletivo-com-85-vagas-na.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Virgem da Lapa | Estado: MG | Vagas: 85 vagas | Salário: Não informado. A Prefeitura de Virgem da Lapa - MG divulgou retificação em seu processo seletivo que oferece 85 vagas para a área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Osório - RS abre seleção para cadastro reserva de estagiários de níveis técnico e superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-d.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-d.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Osório | Estado: RS | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Osório, no Rio Grande do Sul, lançou processo seletivo para formação de cadastro reserva de estagiários de níveis técnico e superior.</description>
     </item>
   </channel>
 </rss>
