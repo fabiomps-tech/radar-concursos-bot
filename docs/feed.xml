@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:52:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:40:30 +0000</lastBuildDate>
+    <item>
+      <title>UNIFAP - AP retifica concurso público para professor do magistério superior com 11 vagas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifap-ap-retifica-concurso-publico-para-professor-do-magisterio-superior-c.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifap-ap-retifica-concurso-publico-para-professor-do-magisterio-superior-c.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UNIFAP | Estado: AP | Vagas: 11 vagas | Salário: Não informado. A Universidade Federal do Amapá (UNIFAP) publicou retificação para o concurso público voltado a professores do magistério superior com 11 vagas.</description>
+    </item>
+    <item>
+      <title>UERJ reabre concurso para Professor Adjunto na área de Engenharia Econômica reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-na-area-de-engenharia-economica.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-na-area-de-engenharia-economica.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ reabriu as inscrições para o concurso público voltado ao cargo de Professor Adjunto na área de Engenharia Econômica.</description>
+    </item>
+    <item>
+      <title>UERJ reabre concurso para Professor Adjunto de Metodologia e Técnicas de Computação reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-de-metodologia-e-tecnicas-de-co.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-de-metodologia-e-tecnicas-de-co.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ reabriu as inscrições para concurso público destinado ao cargo de Professor Adjunto na área de Metodologia e Técnicas de Computação.</description>
+    </item>
+    <item>
+      <title>UENF - RJ abre concurso para professor associado com salário superior a R$ 10 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uenf-rj-abre-concurso-para-professor-associado-com-salario-superior-a-r-10.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uenf-rj-abre-concurso-para-professor-associado-com-salario-superior-a-r-10.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UENF | Estado: RJ | Vagas: Não informado | Salário: Superior a R$ 10.000,00. A Universidade Estadual do Norte Fluminense (UENF) no Rio de Janeiro lançou concurso público para o cargo de professor associado, oferecendo remuneração superior a R$ 10 mil.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Camanducaia - MG abre processo seletivo para a área da saúde bucal</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bu.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bu.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Prefeitura de Camanducaia | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Camanducaia, em Minas Gerais, lançou um novo processo seletivo voltado para a área da saúde bucal.</description>
+    </item>
     <item>
       <title>HUTec - PR abre processo seletivo para cadastro de reserva em Londrina</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da.html</guid>
       <category>Educação</category>
       <description>Órgão: CEETEPS - ETEC Parque Belém | Estado: SP | Vagas: 1 vaga | Salário: Não informado. O Centro Paula Souza (CEETEPS) lançou edital para a contratação de auxiliar de docente na área da saúde na ETEC Parque Belém, no estado de São Paulo.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Sebastião da Grama - SP abre processo seletivo na área da educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-e.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-e.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São Sebastião da Grama | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Sebastião da Grama, em São Paulo, lançou um novo processo seletivo voltado para a contratação de profissionais na área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Almenara - MG abre processo seletivo para cadastro reserva na rede de ensino</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-almenara-mg-abre-processo-seletivo-para-cadastro-reserva-na-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-almenara-mg-abre-processo-seletivo-para-cadastro-reserva-na-r.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Almenara | Estado: MG | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Almenara, em Minas Gerais, lançou novo processo seletivo voltado para a formação de cadastro reserva em sua rede de ensino municipal.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Solonópole - CE abre concurso para Guarda Municipal</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Solonópole - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Prefeitura de Solonópole, no Ceará, lançou edital de concurso público com oportunidades para o cargo de Guarda Municipal.</description>
-    </item>
-    <item>
-      <title>SEAP - MA abre 12 processos seletivos para cadastro reserva em unidades prisionais</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisi.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisi.html</guid>
-      <category>Policial</category>
-      <description>Órgão: SEAP - MA | Estado: MA | Vagas: Cadastro Reserva | Salário: Não informado. A Secretaria de Estado de Administração Penitenciária do Maranhão (SEAP - MA) abriu 12 novos processos seletivos destinados à formação de cadastro reserva para atuação em unidades prisionais do estado.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Manfrinópolis - PR abre processo seletivo para professores com salários de R$ 2.565,32</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-manfrinopolis-pr-abre-processo-seletivo-para-professores-com.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-manfrinopolis-pr-abre-processo-seletivo-para-professores-com.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Manfrinópolis | Estado: PR | Vagas: Não informado | Salário: R$ 2.565,32. A Prefeitura de Manfrinópolis - PR lançou processo seletivo voltado para a contratação de professores, oferecendo remuneração de R$ 2.565,32.</description>
     </item>
   </channel>
 </rss>
