@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:59:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:52:45 +0000</lastBuildDate>
+    <item>
+      <title>Câmara de Carapicuíba - SP suspende Concurso Público com duas vagas suspenso</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-carapicuiba-sp-suspende-concurso-publico-com-duas-vagas-suspenso.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-carapicuiba-sp-suspende-concurso-publico-com-duas-vagas-suspenso.html</guid>
+      <category>Administrativo</category>
+      <description>Órgão: Câmara de Carapicuíba | Estado: SP | Vagas: 2 vagas | Salário: Não informado. A Câmara Municipal de Carapicuíba, no estado de São Paulo, anunciou a suspensão temporária do seu concurso público que previa o preenchimento de duas vagas.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Mercês - MG abre seleção com 25 vagas e cadastro reserva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Mercês | Estado: MG | Vagas: 25 vagas + CR | Salário: Não informado. A Prefeitura de Mercês, em Minas Gerais, lançou novo processo seletivo oferecendo 25 vagas imediatas mais cadastro reserva.</description>
+    </item>
+    <item>
+      <title>UFCA - CE reabre concurso público para professores com três vagas reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concurso-publico-para-professores-com-tres-vagas-reaberto.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concurso-publico-para-professores-com-tres-vagas-reaberto.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFCA | Estado: CE | Vagas: 3 vagas | Salário: Não informado. A Universidade Federal do Cariri (UFCA - CE) reabriu concurso público para o cargo de professor, ofertando três vagas.</description>
+    </item>
+    <item>
+      <title>UFCA - CE reabre concursos públicos com duas vagas para professores reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concursos-publicos-com-duas-vagas-para-professores-reaberto.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concursos-publicos-com-duas-vagas-para-professores-reaberto.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFCA | Estado: CE | Vagas: 2 vagas | Salário: Não informado. A Universidade Federal do Cariri (UFCA) reabriu inscrições para concursos públicos com duas vagas destinadas ao cargo de professor.</description>
+    </item>
+    <item>
+      <title>Ufes - ES reabre concurso público com uma vaga de professor de Nefrologia reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia-rea.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia-rea.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Ufes | Estado: ES | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal do Espírito Santo (Ufes) reabriu concurso público para o cargo de professor de Nefrologia, oferecendo uma vaga.</description>
+    </item>
     <item>
       <title>Câmara de Santa Helena de Goiás - GO suspende concurso público com 25 vagas suspenso</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-santa-helena-de-goias-go-suspende-concurso-publico-com-25-vagas-s.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-miguel-dos-milagres-al-retifica-concurso-publico-para-div.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de São Miguel dos Milagres | Estado: AL | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Miguel dos Milagres, em Alagoas, publicou a retificação do seu concurso público que visa o preenchimento de vagas em diversos cargos para o quadro de pessoal.</description>
-    </item>
-    <item>
-      <title>USP - SP abre concurso público para professor titular em língua e literatura grega</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-em-lingua-e-literatura.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-em-lingua-e-literatura.html</guid>
-      <category>Educação</category>
-      <description>Órgão: USP | Estado: SP | Vagas: Não informado | Salário: Não informado. A Universidade de São Paulo (USP) lançou concurso público para preenchimento de vaga de professor titular na área de língua e literatura grega.</description>
-    </item>
-    <item>
-      <title>USP - SP abre concurso público para professor titular no Departamento de Letras Modernas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-no-departamento-de-letr.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-no-departamento-de-letr.html</guid>
-      <category>Educação</category>
-      <description>Órgão: USP | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Universidade de São Paulo (USP) abriu concurso público para o cargo de professor titular no Departamento de Letras Modernas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Capão Bonito do Sul - RS abre concurso público e processo seletivo público</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-publico-e-processo-selet.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-publico-e-processo-selet.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Capão Bonito do Sul | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Capão Bonito do Sul, no Rio Grande do Sul, lançou edital de concurso público e processo seletivo para preenchimento de vagas em seu quadro de pessoal.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Paranaíba - MS abre vagas para níveis elementares na área de meio ambiente</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-me.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-me.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Paranaíba | Estado: MS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Paranaíba (MS) anunciou a abertura de vagas direcionadas a níveis elementares na área de meio ambiente.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Peabiru - PR reabre inscrições do processo seletivo para professor reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-profes.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-profes.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Peabiru | Estado: PR | Vagas: Não informado | Salário: Não informado. A Prefeitura de Peabiru, no Paraná, reabriu as inscrições para o processo seletivo voltado à contratação de professores.</description>
     </item>
   </channel>
 </rss>
