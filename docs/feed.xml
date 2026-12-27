@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:40:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:44:55 +0000</lastBuildDate>
+    <item>
+      <title>USP - SP reúne sete concursos públicos para professor titular na EACH</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each.html</guid>
+      <category>Educação</category>
+      <description>Órgão: USP | Estado: SP | Vagas: 7 vagas | Salário: Não informado. A Universidade de São Paulo (USP) lançou sete concursos públicos destinados à contratação de professores titulares para a EACH.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Divinolândia - SP retifica processo seletivo para cadastro reserva prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-rese.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-rese.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Divinolândia | Estado: SP | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Divinolândia - SP retificou e prorrogou o processo seletivo destinado à formação de cadastro reserva.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de até R$ 7.497,97</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Santana de Parnaíba | Estado: SP | Vagas: Não informado | Salário: Até R$ 7.497,97. Prefeitura de Santana de Parnaíba - SP abre concurso público com remunerações de até R$ 7.497,97.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Cajamar - SP abre seleção para cadastro reserva de estagiários de nível superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Cajamar | Estado: SP | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Cajamar, em São Paulo, lançou edital de processo seletivo para formação de cadastro reserva voltado a estagiários de nível superior.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Tejupá - SP abre processo seletivo para professores de várias áreas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-a.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-a.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Tejupá | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de Tejupá - SP publicou edital de processo seletivo para contratação de professores em diversas áreas da educação.</description>
+    </item>
     <item>
       <title>UNIFAP - AP retifica concurso público para professor do magistério superior com 11 vagas</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifap-ap-retifica-concurso-publico-para-professor-do-magisterio-superior-c.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-socia.html</guid>
       <category>Educação</category>
       <description>Órgão: Unesp Araçatuba | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Unesp Araçatuba (SP) lançou edital de concurso público para professor na área de Ciências Humanas e Sociais na Faculdade de Odontologia.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Pompéia - SP abre processo seletivo para profissionais da educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educa.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educa.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Pompéia | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de Pompéia, em São Paulo, lançou um novo processo seletivo voltado para a contratação de profissionais da área da educação.</description>
-    </item>
-    <item>
-      <title>UFT - TO abre processo seletivo para contratação de 13 professores substitutos</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substituto.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substituto.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFT | Estado: TO | Vagas: 13 vagas | Salário: Não informado. A Universidade Federal do Tocantins (UFT) abriu processo seletivo para a contratação de 13 professores substitutos.</description>
-    </item>
-    <item>
-      <title>IFSul - RS abre processo seletivo para professor substituto em Sapiranga</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifsul-rs-abre-processo-seletivo-para-professor-substituto-em-sapiranga.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifsul-rs-abre-processo-seletivo-para-professor-substituto-em-sapiranga.html</guid>
-      <category>Educação</category>
-      <description>Órgão: IFSul - RS | Estado: RS | Vagas: Não informado | Salário: Não informado. O IFSul do Rio Grande do Sul abriu processo seletivo para contratação de professor substituto no campus de Sapiranga.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Alegre - ES abre processo seletivo para cadastro reserva em diversos cargos</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-div.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-div.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Alegre | Estado: ES | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Alegre, no Espírito Santo, lançou um novo processo seletivo voltado para a formação de cadastro reserva em oportunidades de múltiplos níveis de escolaridade.</description>
-    </item>
-    <item>
-      <title>CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da.html</guid>
-      <category>Educação</category>
-      <description>Órgão: CEETEPS - ETEC Parque Belém | Estado: SP | Vagas: 1 vaga | Salário: Não informado. O Centro Paula Souza (CEETEPS) lançou edital para a contratação de auxiliar de docente na área da saúde na ETEC Parque Belém, no estado de São Paulo.</description>
     </item>
   </channel>
 </rss>
