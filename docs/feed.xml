@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:54:27 +0000</lastBuildDate>
+    <item>
+      <title>FURG - RS abre processo seletivo para professor visitante na área de estudos literários</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos.html</guid>
+      <category>Educação</category>
+      <description>Órgão: FURG | Estado: RS | Vagas: Não informado | Salário: Não informado. A Universidade Federal do Rio Grande (FURG) lançou processo seletivo para a contratação de professor visitante na área de estudos literários.</description>
+    </item>
+    <item>
+      <title>UFJF - MG abre vaga para professor visitante com salário de até R$ 24,8 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufjf-mg-abre-vaga-para-professor-visitante-com-salario-de-ate-r-24-8-mil.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufjf-mg-abre-vaga-para-professor-visitante-com-salario-de-ate-r-24-8-mil.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFJF | Estado: MG | Vagas: 1 vaga | Salário: Até R$ 24.800,00. A Universidade Federal de Juiz de Fora (UFJF) em Minas Gerais lançou edital para contratação de professor visitante com remuneração de até R$ 24,8 mil.</description>
+    </item>
+    <item>
+      <title>USP - SP abre concurso público para professor titular na EEFERP Ribeirão Preto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-na-eeferp-ribeirao-pret.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-abre-concurso-publico-para-professor-titular-na-eeferp-ribeirao-pret.html</guid>
+      <category>Educação</category>
+      <description>Órgão: USP - SP | Estado: SP | Vagas: Não informado | Salário: Não informado. A Universidade de São Paulo (USP) lançou edital de concurso público para provimento de cargo de professor titular na Escola de Educação Física e Esporte de Ribeirão Preto (EEFERP).</description>
+    </item>
+    <item>
+      <title>UFPI - PI: seleção aberta para professor de engenharia elétrica com salários de até R$ 8.340,33</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufpi-pi-selecao-aberta-para-professor-de-engenharia-eletrica-com-salarios-d.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufpi-pi-selecao-aberta-para-professor-de-engenharia-eletrica-com-salarios-d.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFPI | Estado: PI | Vagas: Não informado | Salário: Até R$ 8.340,33. A Universidade Federal do Piauí (UFPI) abriu seleção para professor de Engenharia Elétrica, com salários de até R$ 8.340,33.</description>
+    </item>
+    <item>
+      <title>IFMG - MG retifica seleção para professor substituto de Metalurgia</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifmg-mg-retifica-selecao-para-professor-substituto-de-metalurgia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifmg-mg-retifica-selecao-para-professor-substituto-de-metalurgia.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFMG | Estado: MG | Vagas: Não informado | Salário: Não informado. O Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) publicou retificação no edital de seleção para professor substituto na área de Metalurgia.</description>
+    </item>
     <item>
       <title>UERJ - RJ abre concurso para professor assistente na Faculdade de Ciências Médicas</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-para-professor-assistente-na-faculdade-de-ciencias-me.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos-prorrogad.html</guid>
       <category>Saúde</category>
       <description>Órgão: ISGH - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará (ISGH - CE) prorrogou as inscrições de dois dos cinco processos seletivos em andamento.</description>
-    </item>
-    <item>
-      <title>ISGH - CE abre vagas para médicos com salários de R$ 10.117,26 no Hospital Regional do Vale do Jaguaribe</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vagas-para-medicos-com-salarios-de-r-10-117-26-no-hospital-reg.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vagas-para-medicos-com-salarios-de-r-10-117-26-no-hospital-reg.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Instituto de Saúde e Gestão Hospitalar - ISGH | Estado: CE | Vagas: Não informado | Salário: R$ 10.117,26. O ISGH no Ceará lançou oportunidades para médicos no Hospital Regional do Vale do Jaguaribe com remuneração de R$ 10.117,26.</description>
-    </item>
-    <item>
-      <title>ISGH - CE abre vaga e cadastro reserva para Analista de Desenvolvimento Humano II</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-human.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-human.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: ISGH | Estado: CE | Vagas: 1 vaga + CR | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará (ISGH - CE) lançou edital com vaga e cadastro reserva para o cargo de Analista de Desenvolvimento Humano II.</description>
-    </item>
-    <item>
-      <title>Secretaria Municipal de Educação de Janaúba - MG abre seleção para profissionais em 2027</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profission.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profission.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Secretaria Municipal de Educação de Janaúba | Estado: MG | Vagas: Não informado | Salário: Não informado. A Secretaria Municipal de Educação de Janaúba, em Minas Gerais, anunciou a abertura de um novo processo seletivo para profissionais da área.</description>
-    </item>
-    <item>
-      <title>Unimontes - MG abre concurso com 25 vagas para professores de Administração</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-25-vagas-para-professores-de-administracao.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-25-vagas-para-professores-de-administracao.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unimontes - MG | Estado: MG | Vagas: 25 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes), em Minas Gerais, lançou edital de concurso público oferecendo 25 vagas para professores na área de Administração.</description>
-    </item>
-    <item>
-      <title>Unimontes - MG abre concurso com 22 vagas para professores de Direito Público Adjetivo</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-de-direito-publico.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-de-direito-publico.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unimontes - MG | Estado: MG | Vagas: 22 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes) em Minas Gerais lançou concurso público com 22 vagas para professores na área de Direito Público Adjetivo.</description>
     </item>
   </channel>
 </rss>
