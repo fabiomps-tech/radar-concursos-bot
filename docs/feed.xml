@@ -6,7 +6,28 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:44:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:16:12 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Itacarambi - MG abre seleção para fonoaudiólogo, motorista e fiscal sanitário</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fis.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fis.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Itacarambi | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Itacarambi, em Minas Gerais, abriu processo seletivo com oportunidades para fonoaudiólogo, motorista e fiscal sanitário.</description>
+    </item>
+    <item>
+      <title>Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-perma.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-perma.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Jacinto Machado | Estado: SC | Vagas: 39 vagas | Salário: Não informado. A Prefeitura de Jacinto Machado, em Santa Catarina, suspendeu parcialmente seus processos seletivos, mantendo 39 vagas disponíveis para os candidatos interessados.</description>
+    </item>
+    <item>
+      <title>Mais Médicos prorroga inscrições de seleção com 791 vagas no 46º ciclo prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46o-ciclo-pror.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46o-ciclo-pror.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Programa Mais Médicos | Estado: Nacional | Vagas: 791 vagas | Salário: Não informado. O programa Mais Médicos prorrogou as inscrições para o seu 46º ciclo de seleção, ofertando 791 vagas para profissionais da área de saúde.</description>
+    </item>
     <item>
       <title>USP - SP reúne sete concursos públicos para professor titular na EACH</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each.html</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professore.html</guid>
       <category>Educação</category>
       <description>Órgão: UFMT | Estado: MT | Vagas: 112 vagas | Salário: Não informado. A Universidade Federal de Mato Grosso (UFMT) reabriu as inscrições de seu concurso público oferecendo 112 vagas para professores em cinco campi.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Afonso Cláudio - ES abre seleção para cargo de motorista na educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-edu.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-edu.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Afonso Cláudio | Estado: ES | Vagas: Não informado | Salário: Não informado. A Prefeitura de Afonso Cláudio, no Espírito Santo, abriu processo seletivo simplificado para o cargo de motorista na área da educação.</description>
-    </item>
-    <item>
-      <title>Unifesp - SP abre vaga para professor substituto na área de Direito e Metodologia Científica</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodol.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodol.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unifesp | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal de São Paulo (Unifesp) publicou edital para contratação de professor substituto na área de Direito e Metodologia Científica.</description>
-    </item>
-    <item>
-      <title>Unesp Araçatuba - SP abre concurso para professor de Ciências Humanas e Sociais na Faculdade de Odontologia</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-socia.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-socia.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unesp Araçatuba | Estado: SP | Vagas: 1 vaga | Salário: Não informado. A Unesp Araçatuba (SP) lançou edital de concurso público para professor na área de Ciências Humanas e Sociais na Faculdade de Odontologia.</description>
     </item>
   </channel>
 </rss>
