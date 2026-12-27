@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:53:03 +0000</lastBuildDate>
+    <item>
+      <title>UERJ - RJ abre concurso para professor assistente na Faculdade de Ciências Médicas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-para-professor-assistente-na-faculdade-de-ciencias-me.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-para-professor-assistente-na-faculdade-de-ciencias-me.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Universidade do Estado do Rio de Janeiro (UERJ) lançou edital de concurso público para o cargo de professor assistente na Faculdade de Ciências Médicas.</description>
+    </item>
+    <item>
+      <title>UERJ - RJ abre concurso para professor adjunto de medicina em Cabo Frio</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-para-professor-adjunto-de-medicina-em-cabo-frio.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-para-professor-adjunto-de-medicina-em-cabo-frio.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ abriu concurso público para o cargo de professor adjunto na área de medicina no campus de Cabo Frio.</description>
+    </item>
+    <item>
+      <title>UERJ - RJ abre concurso público para médicos com remuneração que pode ultrapassar R$ 12 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-publico-para-medicos-com-remuneracao-que-pode-ultrapa.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-publico-para-medicos-com-remuneracao-que-pode-ultrapa.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Até R$ 12.000,00. A Universidade do Estado do Rio de Janeiro (UERJ) lançou concurso público voltado para profissionais da área médica, oferecendo remuneração que pode ultrapassar R$ 12 mil.</description>
+    </item>
+    <item>
+      <title>UERJ - RJ abre concurso público para professor adjunto de cirurgia torácica</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-publico-para-professor-adjunto-de-cirurgia-toracica.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-rj-abre-concurso-publico-para-professor-adjunto-de-cirurgia-toracica.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A Universidade do Estado do Rio de Janeiro (UERJ) lançou edital de concurso público para o cargo de professor adjunto na área de cirurgia torácica.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Sorriso - MT abre processo seletivo com 64 vagas na educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sorriso-mt-abre-processo-seletivo-com-64-vagas-na-educacao.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sorriso-mt-abre-processo-seletivo-com-64-vagas-na-educacao.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Sorriso | Estado: MT | Vagas: 64 vagas | Salário: Não informado. A Prefeitura de Sorriso, no Mato Grosso, lançou processo seletivo com 64 vagas destinadas à área da educação.</description>
+    </item>
     <item>
       <title>Prefeitura de Itacarambi - MG abre seleção para fonoaudiólogo, motorista e fiscal sanitário</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fis.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-de-direito-publico.html</guid>
       <category>Educação</category>
       <description>Órgão: Unimontes - MG | Estado: MG | Vagas: 22 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes) em Minas Gerais lançou concurso público com 22 vagas para professores na área de Direito Público Adjetivo.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Itaitinga - CE abre concursos públicos com centenas de vagas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Itaitinga | Estado: CE | Vagas: Centenas de vagas | Salário: Não informado. A Prefeitura de Itaitinga, no Ceará, lançou editais de concursos públicos oferecendo centenas de oportunidades para diversos cargos.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cavalcante - GO abre concurso para cargos de nível superior com salários de até R$ 5.058,08</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Cavalcante | Estado: GO | Vagas: Não informado | Salário: Até R$ 5.058,08. A Prefeitura de Cavalcante - GO lançou novo concurso público oferecendo vagas para cargos de nível superior, com remunerações que chegam a R$ 5.058,08.</description>
-    </item>
-    <item>
-      <title>Unimontes - MG abre concurso com 22 vagas para professores no Departamento de Artes</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-no-departamento-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unimontes-mg-abre-concurso-com-22-vagas-para-professores-no-departamento-de.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Unimontes | Estado: MG | Vagas: 22 vagas | Salário: Não informado. A Universidade Estadual de Montes Claros (Unimontes - MG) lançou edital com 22 vagas para professores no Departamento de Artes.</description>
-    </item>
-    <item>
-      <title>UFMG - MG abre duas vagas para professor substituto de Ensino de Geografia</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFMG | Estado: MG | Vagas: 2 vagas | Salário: Não informado. A Universidade Federal de Minas Gerais (UFMG) lançou edital com duas vagas para professor substituto na área de Ensino de Geografia.</description>
-    </item>
-    <item>
-      <title>UFMT - MT reabre inscrições de concurso público com 112 vagas para professores em 5 campi reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professore.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professore.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFMT | Estado: MT | Vagas: 112 vagas | Salário: Não informado. A Universidade Federal de Mato Grosso (UFMT) reabriu as inscrições de seu concurso público oferecendo 112 vagas para professores em cinco campi.</description>
     </item>
   </channel>
 </rss>
