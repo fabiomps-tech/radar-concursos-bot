@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <item>
+      <title>Fundação de Saúde Dilson de Quadros Godinho - MG abre seleção para residência médica em diversas especialidades</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Fundação de Saúde Dilson de Quadros Godinho | Estado: MG | Vagas: Não informado | Salário: Não informado. A Fundação de Saúde Dilson de Quadros Godinho, em Minas Gerais, lançou edital de seleção para programas de residência médica em várias especialidades.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Palmeira - PR retifica seleção da Assistência Social</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-palmeira-pr-retifica-selecao-da-assistencia-social.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-palmeira-pr-retifica-selecao-da-assistencia-social.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Palmeira | Estado: PR | Vagas: Não informado | Salário: Não informado. A Prefeitura de Palmeira, no estado do Paraná, divulgou uma retificação importante em seu processo seletivo voltado para a área da Assistência Social.</description>
+    </item>
+    <item>
+      <title>Secretaria Municipal de Saúde de Maricá - RJ abre 16 vagas para residência médica</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-me.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-me.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Secretaria Municipal de Saúde de Maricá | Estado: RJ | Vagas: 16 vagas | Salário: Não informado. A Secretaria Municipal de Saúde de Maricá, no Rio de Janeiro, lançou edital com 16 vagas para programas de residência médica.</description>
+    </item>
+    <item>
+      <title>Secretaria Municipal de Saúde de Piancó - PB abre 15 vagas para residência médica</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-me.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-me.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Secretaria Municipal de Saúde de Piancó | Estado: PB | Vagas: 15 vagas | Salário: Não informado. A Secretaria Municipal de Saúde de Piancó, na Paraíba, lançou edital com 15 vagas destinadas a programas de residência médica.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Itu - SP abre concurso com 94 vagas e salários de até R$ 18.847,36</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-r-18-847.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-r-18-847.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Itu | Estado: SP | Vagas: 94 vagas | Salário: Até R$ 18.847,36. A Prefeitura de Itu, no estado de São Paulo, lançou edital de concurso público oferecendo 94 vagas com remunerações que chegam a R$ 18.847,36.</description>
+    </item>
     <item>
       <title>FURG - RS abre processo seletivo para professor visitante na área de estudos literários</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo-prorrogado.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Maquiné - RS | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Maquiné, no Rio Grande do Sul, prorrogou as inscrições para o processo seletivo voltado ao cargo de Psicopedagogo.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Tucunduva - RS prorroga seleção para Médico de Saúde da Família prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Tucunduva | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Tucunduva, no Rio Grande do Sul, prorrogou o prazo para inscrições no processo seletivo voltado ao cargo de Médico de Saúde da Família.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 450 vagas totalizadas prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municip.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municip.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Prefeitura de Angra dos Reis | Estado: RJ | Vagas: 450 vagas | Salário: Não informado. A Prefeitura de Angra dos Reis, no Rio de Janeiro, prorrogou o concurso público para a Guarda Civil Municipal, que oferece 450 vagas.</description>
-    </item>
-    <item>
-      <title>ISGH - CE prorroga inscrições de processo seletivo para fonoaudiólogo na Casa de Cuidado do Ceará prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: ISGH - CE (Instituto de Saúde e Gestão Hospitalar) | Estado: CE | Vagas: Não informado | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará prorrogou as inscrições do processo seletivo para o cargo de fonoaudiólogo na Casa de Cuidado do Ceará.</description>
-    </item>
-    <item>
-      <title>UFMA - MA abre vaga para professor visitante em Saúde Coletiva</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFMA | Estado: MA | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal do Maranhão (UFMA) lançou edital para contratação de professor visitante na área de Saúde Coletiva.</description>
-    </item>
-    <item>
-      <title>ISGH - CE prorroga inscrições de dois dos cinco processos seletivos prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos-prorrogad.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos-prorrogad.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: ISGH - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. O Instituto de Saúde e Gestão Hospitalar do Ceará (ISGH - CE) prorrogou as inscrições de dois dos cinco processos seletivos em andamento.</description>
     </item>
   </channel>
 </rss>
