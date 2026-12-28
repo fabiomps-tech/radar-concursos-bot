@@ -6,7 +6,35 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:00:55 +0000</lastBuildDate>
+    <item>
+      <title>SEMED de Russas - CE abre seleção para professores temporários e substitutos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/semed-de-russas-ce-abre-selecao-para-professores-temporarios-e-substitutos.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/semed-de-russas-ce-abre-selecao-para-professores-temporarios-e-substitutos.html</guid>
+      <category>Educação</category>
+      <description>Órgão: SEMED de Russas - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Secretaria Municipal de Educação (SEMED) de Russas, no Ceará, lançou edital de processo seletivo para contratação de professores temporários e substitutos.</description>
+    </item>
+    <item>
+      <title>Prefeitura de São Paulo de Olivença - AM abre processo seletivo com 346 vagas para SEMED</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-346-vagas.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-346-vagas.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de São Paulo de Olivença | Estado: AM | Vagas: 346 vagas | Salário: Não informado. A Prefeitura de São Paulo de Olivença, no Amazonas, lançou processo seletivo com 346 vagas para a Secretaria Municipal de Educação (SEMED).</description>
+    </item>
+    <item>
+      <title>Funcamp - SP abre processo seletivo para o cargo de auxiliar de serviços gerais em Campinas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funcamp-sp-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-servicos-gera.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funcamp-sp-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-servicos-gera.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Funcamp | Estado: SP | Vagas: Não informado | Salário: Não informado. A Funcamp, em São Paulo, lançou processo seletivo para o cargo de auxiliar de serviços gerais na cidade de Campinas.</description>
+    </item>
+    <item>
+      <title>Funcamp - SP abre vaga para cozinheiro com cadastro reserva na Casa do Professor Visitante</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funcamp-sp-abre-vaga-para-cozinheiro-com-cadastro-reserva-na-casa-do-profes.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funcamp-sp-abre-vaga-para-cozinheiro-com-cadastro-reserva-na-casa-do-profes.html</guid>
+      <category>Outros</category>
+      <description>Órgão: Funcamp | Estado: SP | Vagas: 1 vaga + CR | Salário: Não informado. A Fundação de Desenvolvimento da Unicamp (Funcamp) em São Paulo abriu vaga imediata e cadastro reserva para o cargo de cozinheiro na Casa do Professor Visitante.</description>
+    </item>
     <item>
       <title>Fundação de Saúde Dilson de Quadros Godinho - MG abre seleção para residência médica em diversas especialidades</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia.html</link>
@@ -328,34 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares.html</guid>
       <category>Educação</category>
       <description>Órgão: Prefeitura de Cariús - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Prefeitura de Cariús, no Ceará, lançou edital de seleção para a formação de Banco de Gestores Escolares.</description>
-    </item>
-    <item>
-      <title>CBMRR - RR abre processo seletivo com 59 vagas para instrutores e professores</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores.html</guid>
-      <category>Outros</category>
-      <description>Órgão: CBMRR | Estado: RR | Vagas: 59 vagas | Salário: Não informado. O Corpo de Bombeiros Militar de Roraima (CBMRR) lançou processo seletivo oferecendo 59 vagas para cargos de instrutores e professores.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Campo do Meio - MG abre seleção para agentes comunitários de saúde com 7 vagas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-sa.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-sa.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Campo do Meio | Estado: MG | Vagas: 7 vagas | Salário: Não informado. A Prefeitura de Campo do Meio, em Minas Gerais, lançou edital de seleção pública para preencher 7 vagas na função de agente comunitário de saúde.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Francisco de Goiás - GO abre concurso público com salários de até R$ 10.500,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de São Francisco de Goiás | Estado: GO | Vagas: Não informado | Salário: Até R$ 10.500,00. A Prefeitura de São Francisco de Goiás (GO) lançou novo concurso público oferecendo remunerações que chegam a R$ 10.500,00.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Maquiné - RS prorroga seleção para Psicopedagogo prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo-prorrogado.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo-prorrogado.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Maquiné - RS | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Maquiné, no Rio Grande do Sul, prorrogou as inscrições para o processo seletivo voltado ao cargo de Psicopedagogo.</description>
     </item>
   </channel>
 </rss>
