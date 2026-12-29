@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:57:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:34:53 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Três Corações - MG abre processos seletivos para a rede municipal de ensino</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municip.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municip.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Três Corações | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Três Corações - MG lançou novos processos seletivos voltados para a rede municipal de ensino.</description>
+    </item>
+    <item>
+      <title>Prefeitura de São Paulo de Olivença - AM divulga processo seletivo com 355 vagas para SEMED</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-va.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-va.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de São Paulo de Olivença (SEMED)  | Estado: AM | Vagas: 355 vagas | Salário: Não informado. A Prefeitura de São Paulo de Olivença (AM) divulgou processo seletivo com 355 vagas para a SEMED. Informações sobre cargos, salários e escolaridade não foram detalhadas na chamada inicial.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Irauçuba - CE abre seleção para cadastro reserva em diversas áreas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-iraucuba-ce-abre-selecao-para-cadastro-reserva-em-diversas-ar.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-iraucuba-ce-abre-selecao-para-cadastro-reserva-em-diversas-ar.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Irauçuba | Estado: CE | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Irauçuba, no Ceará, abriu processo seletivo para formação de cadastro reserva em diversas áreas de atuação.</description>
+    </item>
+    <item>
+      <title>IFRO - RO abre processo seletivo para professores substitutos em Ji-Paraná</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifro-ro-abre-processo-seletivo-para-professores-substitutos-em-ji-parana.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifro-ro-abre-processo-seletivo-para-professores-substitutos-em-ji-parana.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFRO | Estado: RO | Vagas: Não informado | Salário: Não informado. O Instituto Federal de Rondônia (IFRO) lançou processo seletivo para a contratação de professores substitutos no campus de Ji-Paraná.</description>
+    </item>
+    <item>
+      <title>CRO-PR prorroga inscrições de concurso público com 12 vagas e salários de até R$ 14.318,45 prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-a.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-a.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: CRO-PR | Estado: PR | Vagas: 12 vagas | Salário: Até R$ 14.318,45. O Conselho Regional de Odontologia do Paraná (CRO-PR) prorrogou as inscrições de seu concurso público, que oferece 12 vagas e salários de até R$ 14.318,45.</description>
+    </item>
     <item>
       <title>Prefeitura de Itapajé - CE abre seleção com salários de até R$ 2.565,32</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-r-2-565-32.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-iqsc-sao-carlos-sp-abre-concurso-publico-para-professor-titular-com-sal.html</guid>
       <category>Educação</category>
       <description>Órgão: USP - IQSC São Carlos | Estado: SP | Vagas: Não informado | Salário: R$ 25.261,98. A Universidade de São Paulo (USP) abriu concurso público para o Instituto de Química de São Carlos (IQSC) visando o cargo de professor titular, oferecendo remuneração de R$ 25.261,98.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São José dos Quatro Marcos - MT retifica seleção com 89 vagas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas.html</guid>
-      <category>Concursos</category>
-      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. Prefeitura de São José dos Quatro Marcos - MT retifica seleção com 89 vagas</description>
-    </item>
-    <item>
-      <title>Prefeitura de Paraíso - SP retifica concurso com 53 vagas e salários de até R$ 13,9 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-r.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Paraíso | Estado: SP | Vagas: 53 vagas | Salário: Até R$ 13.900,00. A Prefeitura de Paraíso, no estado de São Paulo, publicou retificação em seu concurso público que oferece 53 vagas com remunerações de até R$ 13,9 mil.</description>
-    </item>
-    <item>
-      <title>Câmara de Carapicuíba - SP suspende Concurso Público com duas vagas suspenso</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-carapicuiba-sp-suspende-concurso-publico-com-duas-vagas-suspenso.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-carapicuiba-sp-suspende-concurso-publico-com-duas-vagas-suspenso.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: Câmara de Carapicuíba | Estado: SP | Vagas: 2 vagas | Salário: Não informado. A Câmara Municipal de Carapicuíba, no estado de São Paulo, anunciou a suspensão temporária do seu concurso público que previa o preenchimento de duas vagas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Mercês - MG abre seleção com 25 vagas e cadastro reserva</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Mercês | Estado: MG | Vagas: 25 vagas + CR | Salário: Não informado. A Prefeitura de Mercês, em Minas Gerais, lançou novo processo seletivo oferecendo 25 vagas imediatas mais cadastro reserva.</description>
-    </item>
-    <item>
-      <title>UFCA - CE reabre concurso público para professores com três vagas reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concurso-publico-para-professores-com-tres-vagas-reaberto.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concurso-publico-para-professores-com-tres-vagas-reaberto.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFCA | Estado: CE | Vagas: 3 vagas | Salário: Não informado. A Universidade Federal do Cariri (UFCA - CE) reabriu concurso público para o cargo de professor, ofertando três vagas.</description>
     </item>
   </channel>
 </rss>
