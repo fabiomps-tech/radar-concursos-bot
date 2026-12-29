@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:00:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:57:58 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Itapajé - CE abre seleção com salários de até R$ 2.565,32</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-r-2-565-32.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-r-2-565-32.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Itapajé | Estado: CE | Vagas: Não informado | Salário: Até R$ 2.565,32. A Prefeitura de Itapajé, no Ceará, lançou novo processo seletivo com remunerações de até R$ 2.565,32.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Harmonia - RS abre seleção para Monitor Escolar e Professores</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-harmonia-rs-abre-selecao-para-monitor-escolar-e-professores.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-harmonia-rs-abre-selecao-para-monitor-escolar-e-professores.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Harmonia | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Harmonia, no Rio Grande do Sul, lançou edital de processo seletivo para contratação de Monitor Escolar e Professores.</description>
+    </item>
+    <item>
+      <title>ANPD abre concurso com 50 vagas de especialista e salário de R$ 17.726,42</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-r-17-726-42.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-r-17-726-42.html</guid>
+      <category>Administrativo</category>
+      <description>Órgão: ANPD | Estado: Nacional | Vagas: 50 vagas | Salário: R$ 17.726,42. A Autoridade Nacional de Proteção de Dados (ANPD) lançou edital de concurso público oferecendo 50 vagas para o cargo de especialista, com remuneração inicial de R$ 17.726,42.</description>
+    </item>
+    <item>
+      <title>Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-s.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-s.html</guid>
+      <category>Bancário</category>
+      <description>Órgão: Banco Central do Brasil | Estado: Nacional | Vagas: 100 vagas | Salário: Não informado. O Banco Central do Brasil lançou concurso público com 100 vagas para o cargo de Auditor, com lotação no Distrito Federal, Rio de Janeiro e São Paulo.</description>
+    </item>
+    <item>
+      <title>Banco Central do Brasil abre concurso com 50 vagas para Técnico</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico.html</guid>
+      <category>Bancário</category>
+      <description>Órgão: Banco Central do Brasil | Estado: Nacional | Vagas: 50 vagas | Salário: Não informado. O Banco Central do Brasil lançou edital de concurso público oferecendo 50 vagas para o cargo de Técnico.</description>
+    </item>
     <item>
       <title>SEMED de Russas - CE abre seleção para professores temporários e substitutos</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/semed-de-russas-ce-abre-selecao-para-professores-temporarios-e-substitutos.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concurso-publico-para-professores-com-tres-vagas-reaberto.html</guid>
       <category>Educação</category>
       <description>Órgão: UFCA | Estado: CE | Vagas: 3 vagas | Salário: Não informado. A Universidade Federal do Cariri (UFCA - CE) reabriu concurso público para o cargo de professor, ofertando três vagas.</description>
-    </item>
-    <item>
-      <title>UFCA - CE reabre concursos públicos com duas vagas para professores reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concursos-publicos-com-duas-vagas-para-professores-reaberto.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufca-ce-reabre-concursos-publicos-com-duas-vagas-para-professores-reaberto.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UFCA | Estado: CE | Vagas: 2 vagas | Salário: Não informado. A Universidade Federal do Cariri (UFCA) reabriu inscrições para concursos públicos com duas vagas destinadas ao cargo de professor.</description>
-    </item>
-    <item>
-      <title>Ufes - ES reabre concurso público com uma vaga de professor de Nefrologia reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia-rea.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia-rea.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Ufes | Estado: ES | Vagas: 1 vaga | Salário: Não informado. A Universidade Federal do Espírito Santo (Ufes) reabriu concurso público para o cargo de professor de Nefrologia, oferecendo uma vaga.</description>
-    </item>
-    <item>
-      <title>Câmara de Santa Helena de Goiás - GO suspende concurso público com 25 vagas suspenso</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-santa-helena-de-goias-go-suspende-concurso-publico-com-25-vagas-s.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-santa-helena-de-goias-go-suspende-concurso-publico-com-25-vagas-s.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Câmara de Santa Helena de Goiás | Estado: GO | Vagas: 25 vagas | Salário: Não informado. A Câmara Municipal de Santa Helena de Goiás - GO anunciou a suspensão temporária de seu concurso público que previa o preenchimento de 25 vagas.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Silvânia - GO abre concurso público com 261 vagas imediatas e 783 em cadastro de reserva</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-7.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-7.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Silvânia | Estado: GO | Vagas: 261 vagas + 783 CR | Salário: Não informado. A Prefeitura de Silvânia - GO lançou edital de concurso público oferecendo 261 vagas imediatas e 783 em cadastro de reserva para diversos cargos.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cariús - CE abre seleção para Banco de Gestores Escolares</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Cariús - CE | Estado: CE | Vagas: Não informado | Salário: Não informado. A Prefeitura de Cariús, no Ceará, lançou edital de seleção para a formação de Banco de Gestores Escolares.</description>
     </item>
   </channel>
 </rss>
