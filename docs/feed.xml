@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:42:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:54:02 +0000</lastBuildDate>
+    <item>
+      <title>IFTO - TO anuncia processo seletivo para professores substitutos com remuneração de até R$ 8.992,93</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remunera.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remunera.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFTO | Estado: TO | Vagas: Não informado | Salário: Até R$ 8.992,93. O Instituto Federal do Tocantins (IFTO) anunciou novo processo seletivo para contratação de professores substitutos, com salários que chegam a R$ 8.992,93.</description>
+    </item>
+    <item>
+      <title>Prefeitura de São Luiz do Anauá - RR abre 126 vagas na área da educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de São Luiz do Anauá | Estado: RR | Vagas: 126 vagas | Salário: Não informado. A Prefeitura de São Luiz do Anauá - RR lançou edital com 126 vagas disponíveis para a área da educação.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Icaraíma - PR abre processo seletivo com salários de até R$ 4.937,13</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-icaraima-pr-abre-processo-seletivo-com-salarios-de-ate-r-4-93.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-icaraima-pr-abre-processo-seletivo-com-salarios-de-ate-r-4-93.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Icaraíma | Estado: PR | Vagas: Não informado | Salário: Até R$ 4.937,13. A Prefeitura de Icaraíma, no Paraná, lançou um novo processo seletivo oferecendo remunerações de até R$ 4.937,13.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Taiobeiras - MG reabre seleção para Auxiliar de Secretaria Escolar reaberto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-taiobeiras-mg-reabre-selecao-para-auxiliar-de-secretaria-esco.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-taiobeiras-mg-reabre-selecao-para-auxiliar-de-secretaria-esco.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Taiobeiras | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Taiobeiras, em Minas Gerais, anunciou a reabertura do processo seletivo para o cargo de Auxiliar de Secretaria Escolar.</description>
+    </item>
+    <item>
+      <title>Câmara de Ferros - MG abre concurso público com salários de até R$ 4,3 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-r-4-3-mil.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-r-4-3-mil.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Câmara de Ferros | Estado: MG | Vagas: Não informado | Salário: Até R$ 4.300,00. A Câmara de Ferros - MG lançou edital de concurso público oferecendo remunerações de até R$ 4,3 mil para os aprovados.</description>
+    </item>
     <item>
       <title>Prefeitura de Terenos - MS abre seleção para cadastro reserva em diversos cargos</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-car.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Santana de Parnaíba | Estado: SP | Vagas: Não informado | Salário: Até R$ 7.497,97. Prefeitura de Santana de Parnaíba - SP abre concurso público com remunerações de até R$ 7.497,97.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cajamar - SP abre seleção para cadastro reserva de estagiários de nível superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Cajamar | Estado: SP | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Cajamar, em São Paulo, lançou edital de processo seletivo para formação de cadastro reserva voltado a estagiários de nível superior.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Tejupá - SP abre processo seletivo para professores de várias áreas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-a.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-a.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Tejupá | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de Tejupá - SP publicou edital de processo seletivo para contratação de professores em diversas áreas da educação.</description>
-    </item>
-    <item>
-      <title>UNIFAP - AP retifica concurso público para professor do magistério superior com 11 vagas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifap-ap-retifica-concurso-publico-para-professor-do-magisterio-superior-c.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/unifap-ap-retifica-concurso-publico-para-professor-do-magisterio-superior-c.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UNIFAP | Estado: AP | Vagas: 11 vagas | Salário: Não informado. A Universidade Federal do Amapá (UNIFAP) publicou retificação para o concurso público voltado a professores do magistério superior com 11 vagas.</description>
-    </item>
-    <item>
-      <title>UERJ reabre concurso para Professor Adjunto na área de Engenharia Econômica reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-na-area-de-engenharia-economica.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-na-area-de-engenharia-economica.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ reabriu as inscrições para o concurso público voltado ao cargo de Professor Adjunto na área de Engenharia Econômica.</description>
-    </item>
-    <item>
-      <title>UERJ reabre concurso para Professor Adjunto de Metodologia e Técnicas de Computação reaberto</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-de-metodologia-e-tecnicas-de-co.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-de-metodologia-e-tecnicas-de-co.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ reabriu as inscrições para concurso público destinado ao cargo de Professor Adjunto na área de Metodologia e Técnicas de Computação.</description>
     </item>
   </channel>
 </rss>
