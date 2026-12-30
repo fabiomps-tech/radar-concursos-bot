@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:54:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:32:56 +0000</lastBuildDate>
+    <item>
+      <title>UFT - TO abre processo seletivo com 10 vagas para professor visitante e salários acima de R$ 26 mil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-com-10-vagas-para-professor-visitante-e-salar.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uft-to-abre-processo-seletivo-com-10-vagas-para-professor-visitante-e-salar.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFT - TO | Estado: TO | Vagas: 10 vagas | Salário: Acima de R$ 26.000,00. A Universidade Federal do Tocantins (UFT) abriu processo seletivo com 10 vagas para professor visitante e remuneração superior a R$ 26 mil.</description>
+    </item>
+    <item>
+      <title>IFC - SC abre vaga para professor substituto em Concórdia</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifc-sc-abre-vaga-para-professor-substituto-em-concordia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifc-sc-abre-vaga-para-professor-substituto-em-concordia.html</guid>
+      <category>Concursos</category>
+      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. IFC - SC abre vaga para professor substituto em Concórdia</description>
+    </item>
+    <item>
+      <title>Prefeitura de Dois Irmãos - RS abre seleção para cadastro reserva de professores com nível superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-dois-irmaos-rs-abre-selecao-para-cadastro-reserva-de-professo.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-dois-irmaos-rs-abre-selecao-para-cadastro-reserva-de-professo.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Dois Irmãos | Estado: RS | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Dois Irmãos, no Rio Grande do Sul, lançou processo seletivo para formação de cadastro reserva para o cargo de professor.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Ajuricaba - RS abre seleção para agentes comunitários de saúde</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ajuricaba-rs-abre-selecao-para-agentes-comunitarios-de-saude.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ajuricaba-rs-abre-selecao-para-agentes-comunitarios-de-saude.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Ajuricaba | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Ajuricaba, no Rio Grande do Sul, lançou novo processo seletivo para o cargo de agente comunitário de saúde.</description>
+    </item>
+    <item>
+      <title>UFMT - MT abre seleção para professor substituto de Libras com salários de até R$ 8.058,29</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-at.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-at.html</guid>
+      <category>Concursos</category>
+      <description>Órgão: Não informado | Estado: Não informado | Vagas: Não informado | Salário: Não informado. UFMT - MT abre seleção para professor substituto de Libras com salários de até R$ 8.058,29</description>
+    </item>
     <item>
       <title>IFTO - TO anuncia processo seletivo para professores substitutos com remuneração de até R$ 8.992,93</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remunera.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fis.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Itacarambi | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Itacarambi, em Minas Gerais, abriu processo seletivo com oportunidades para fonoaudiólogo, motorista e fiscal sanitário.</description>
-    </item>
-    <item>
-      <title>Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-perma.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-perma.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Jacinto Machado | Estado: SC | Vagas: 39 vagas | Salário: Não informado. A Prefeitura de Jacinto Machado, em Santa Catarina, suspendeu parcialmente seus processos seletivos, mantendo 39 vagas disponíveis para os candidatos interessados.</description>
-    </item>
-    <item>
-      <title>Mais Médicos prorroga inscrições de seleção com 791 vagas no 46º ciclo prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46o-ciclo-pror.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46o-ciclo-pror.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Programa Mais Médicos | Estado: Nacional | Vagas: 791 vagas | Salário: Não informado. O programa Mais Médicos prorrogou as inscrições para o seu 46º ciclo de seleção, ofertando 791 vagas para profissionais da área de saúde.</description>
-    </item>
-    <item>
-      <title>USP - SP reúne sete concursos públicos para professor titular na EACH</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each.html</guid>
-      <category>Educação</category>
-      <description>Órgão: USP | Estado: SP | Vagas: 7 vagas | Salário: Não informado. A Universidade de São Paulo (USP) lançou sete concursos públicos destinados à contratação de professores titulares para a EACH.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Divinolândia - SP retifica processo seletivo para cadastro reserva prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-rese.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-rese.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Divinolândia | Estado: SP | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Divinolândia - SP retificou e prorrogou o processo seletivo destinado à formação de cadastro reserva.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de até R$ 7.497,97</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Santana de Parnaíba | Estado: SP | Vagas: Não informado | Salário: Até R$ 7.497,97. Prefeitura de Santana de Parnaíba - SP abre concurso público com remunerações de até R$ 7.497,97.</description>
     </item>
   </channel>
 </rss>
