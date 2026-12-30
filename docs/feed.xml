@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:13:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:42:19 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Terenos - MS abre seleção para cadastro reserva em diversos cargos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-car.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-car.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Terenos | Estado: MS | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Terenos - MS lançou edital de processo seletivo para formação de cadastro reserva em vários cargos de diferentes níveis de escolaridade.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Ilhabela - SP abre seleção para formadores desportivos com salários de R$ 2.850,00</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-sala.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-sala.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Ilhabela | Estado: SP | Vagas: Não informado | Salário: R$ 2.850,00. A Prefeitura de Ilhabela, em São Paulo, lançou seleção pública para o cargo de formador desportivo, oferecendo remuneração de R$ 2.850,00.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Extremoz - RN abre concurso público com 474 vagas de nível superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-supe.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-supe.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Extremoz | Estado: RN | Vagas: 474 vagas | Salário: Não informado. A Prefeitura de Extremoz, no Rio Grande do Norte, lançou edital de concurso público com 474 vagas para profissionais de nível superior.</description>
+    </item>
+    <item>
+      <title>CONFEF - DF abre concurso com 32 vagas e cadastro reserva para níveis médio e superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e.html</guid>
+      <category>Administrativo</category>
+      <description>Órgão: CONFEF - DF | Estado: DF | Vagas: 32 vagas + CR | Salário: Não informado. O Conselho Federal de Educação Física (CONFEF) no Distrito Federal abriu concurso público com 32 vagas e oportunidades de cadastro reserva para candidatos de níveis médio e superior.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Balneário Camboriú - SC abre concurso com 90 vagas para Guarda Municipal</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda.html</guid>
+      <category>Policial</category>
+      <description>Órgão: Prefeitura de Balneário Camboriú | Estado: SC | Vagas: 90 vagas | Salário: Não informado. A Prefeitura de Balneário Camboriú, em Santa Catarina, lançou concurso público com 90 vagas para o cargo de Guarda Municipal.</description>
+    </item>
     <item>
       <title>Prefeitura de São Mateus - ES abre processo seletivo para a área da educação</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-mateus-es-abre-processo-seletivo-para-a-area-da-educacao.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uerj-reabre-concurso-para-professor-adjunto-de-metodologia-e-tecnicas-de-co.html</guid>
       <category>Educação</category>
       <description>Órgão: UERJ | Estado: RJ | Vagas: Não informado | Salário: Não informado. A UERJ reabriu as inscrições para concurso público destinado ao cargo de Professor Adjunto na área de Metodologia e Técnicas de Computação.</description>
-    </item>
-    <item>
-      <title>UENF - RJ abre concurso para professor associado com salário superior a R$ 10 mil</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uenf-rj-abre-concurso-para-professor-associado-com-salario-superior-a-r-10.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/uenf-rj-abre-concurso-para-professor-associado-com-salario-superior-a-r-10.html</guid>
-      <category>Educação</category>
-      <description>Órgão: UENF | Estado: RJ | Vagas: Não informado | Salário: Superior a R$ 10.000,00. A Universidade Estadual do Norte Fluminense (UENF) no Rio de Janeiro lançou concurso público para o cargo de professor associado, oferecendo remuneração superior a R$ 10 mil.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Camanducaia - MG abre processo seletivo para a área da saúde bucal</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bu.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bu.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Prefeitura de Camanducaia | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Camanducaia, em Minas Gerais, lançou um novo processo seletivo voltado para a área da saúde bucal.</description>
-    </item>
-    <item>
-      <title>HUTec - PR abre processo seletivo para cadastro de reserva em Londrina</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: HUTec | Estado: PR | Vagas: Cadastro de Reserva | Salário: Não informado. O HUTec no Paraná lançou processo seletivo para formação de cadastro de reserva no município de Londrina.</description>
-    </item>
-    <item>
-      <title>FURB - SC retifica processo seletivo para o cargo de Contador</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-retifica-processo-seletivo-para-o-cargo-de-contador.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furb-sc-retifica-processo-seletivo-para-o-cargo-de-contador.html</guid>
-      <category>Educação</category>
-      <description>Órgão: FURB | Estado: SC | Vagas: Não informado | Salário: Não informado. A FURB em Santa Catarina divulgou retificação para o seu processo seletivo voltado ao cargo de Contador.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Luiz do Paraitinga - SP abre processo seletivo para professores de nível superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-luiz-do-paraitinga-sp-abre-processo-seletivo-para-profess.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-luiz-do-paraitinga-sp-abre-processo-seletivo-para-profess.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São Luiz do Paraitinga | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Luiz do Paraitinga, em São Paulo, lançou novo processo seletivo voltado para a contratação de professores de nível superior.</description>
     </item>
   </channel>
 </rss>
