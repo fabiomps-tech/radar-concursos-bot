@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:55:16 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Jiquiriçá - BA abre seleção para 27 vagas e cadastro reserva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Jiquiriçá | Estado: BA | Vagas: 27 vagas + CR | Salário: Não informado. A Prefeitura de Jiquiriçá, na Bahia, lançou edital de seleção oferecendo 27 vagas mais cadastro reserva para diversas funções.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Jiquiriçá - BA abre seleção para o SAMU com 10 vagas imediatas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jiquirica-ba-abre-selecao-para-o-samu-com-10-vagas-imediatas.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jiquirica-ba-abre-selecao-para-o-samu-com-10-vagas-imediatas.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Prefeitura de Jiquiriçá | Estado: BA | Vagas: 10 vagas imediatas | Salário: Não informado. A Prefeitura de Jiquiriçá, na Bahia, lançou edital de seleção para o SAMU oferecendo 10 vagas imediatas.</description>
+    </item>
+    <item>
+      <title>Câmara de Guapé - MG abre concurso público com salários de até R$ 6.000,00</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-r-6-000-00.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-r-6-000-00.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Câmara de Guapé | Estado: MG | Vagas: Não informado | Salário: Até R$ 6.000,00. A Câmara Municipal de Guapé, em Minas Gerais, lançou edital de concurso público oferecendo remunerações de até R$ 6.000,00.</description>
+    </item>
+    <item>
+      <title>Fundação Helena Antipoff - MG abre processo seletivo para nível superior com salários de R$ 3.078,51</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-helena-antipoff-mg-abre-processo-seletivo-para-nivel-superior-com.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-helena-antipoff-mg-abre-processo-seletivo-para-nivel-superior-com.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Fundação Helena Antipoff | Estado: MG | Vagas: Não informado | Salário: R$ 3.078,51. A Fundação Helena Antipoff, em Minas Gerais, lançou processo seletivo voltado para profissionais de nível superior com remuneração de R$ 3.078,51.</description>
+    </item>
+    <item>
+      <title>Hospital Metropolitano Odilon Behrens - MG abre processos seletivos para diferentes áreas</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-dife.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-dife.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: Hospital Metropolitano Odilon Behrens | Estado: MG | Vagas: Não informado | Salário: Não informado. O Hospital Metropolitano Odilon Behrens, em Minas Gerais, abriu novos processos seletivos para profissionais de diversas áreas de atuação.</description>
+    </item>
     <item>
       <title>Prefeitura de Terra Nova do Norte - MT retifica processo seletivo com 38 vagas e cadastro reserva</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terra-nova-do-norte-mt-retifica-processo-seletivo-com-38-vaga.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia.html</guid>
       <category>Saúde</category>
       <description>Órgão: Fundação de Saúde Dilson de Quadros Godinho | Estado: MG | Vagas: Não informado | Salário: Não informado. A Fundação de Saúde Dilson de Quadros Godinho, em Minas Gerais, lançou edital de seleção para programas de residência médica em várias especialidades.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Palmeira - PR retifica seleção da Assistência Social</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-palmeira-pr-retifica-selecao-da-assistencia-social.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-palmeira-pr-retifica-selecao-da-assistencia-social.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Palmeira | Estado: PR | Vagas: Não informado | Salário: Não informado. A Prefeitura de Palmeira, no estado do Paraná, divulgou uma retificação importante em seu processo seletivo voltado para a área da Assistência Social.</description>
-    </item>
-    <item>
-      <title>Secretaria Municipal de Saúde de Maricá - RJ abre 16 vagas para residência médica</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-me.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-me.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Secretaria Municipal de Saúde de Maricá | Estado: RJ | Vagas: 16 vagas | Salário: Não informado. A Secretaria Municipal de Saúde de Maricá, no Rio de Janeiro, lançou edital com 16 vagas para programas de residência médica.</description>
-    </item>
-    <item>
-      <title>Secretaria Municipal de Saúde de Piancó - PB abre 15 vagas para residência médica</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-me.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-me.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: Secretaria Municipal de Saúde de Piancó | Estado: PB | Vagas: 15 vagas | Salário: Não informado. A Secretaria Municipal de Saúde de Piancó, na Paraíba, lançou edital com 15 vagas destinadas a programas de residência médica.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Itu - SP abre concurso com 94 vagas e salários de até R$ 18.847,36</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-r-18-847.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-r-18-847.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Itu | Estado: SP | Vagas: 94 vagas | Salário: Até R$ 18.847,36. A Prefeitura de Itu, no estado de São Paulo, lançou edital de concurso público oferecendo 94 vagas com remunerações que chegam a R$ 18.847,36.</description>
-    </item>
-    <item>
-      <title>FURG - RS abre processo seletivo para professor visitante na área de estudos literários</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos.html</guid>
-      <category>Educação</category>
-      <description>Órgão: FURG | Estado: RS | Vagas: Não informado | Salário: Não informado. A Universidade Federal do Rio Grande (FURG) lançou processo seletivo para a contratação de professor visitante na área de estudos literários.</description>
     </item>
   </channel>
 </rss>
