@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:36:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:54:09 +0000</lastBuildDate>
+    <item>
+      <title>Secretaria de Educação do Recife - PE abre seleção com 300 vagas para auxiliar de desenvolvimento infantil</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxilia.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxilia.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Secretaria de Educação do Recife | Estado: PE | Vagas: 300 vagas | Salário: Não informado. A Secretaria de Educação do Recife - PE lançou seleção pública com 300 vagas para o cargo de auxiliar de desenvolvimento infantil.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Regente Feijó - SP abre concurso para formação de cadastro reserva em diversos níveis</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-rese.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-rese.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Regente Feijó | Estado: SP | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Regente Feijó, em São Paulo, lançou edital de concurso público para formação de cadastro reserva em cargos de diversos níveis de escolaridade.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Rondonópolis - MT abre 66 vagas para a área de assistência social</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rondonopolis-mt-abre-66-vagas-para-a-area-de-assistencia-soci.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-rondonopolis-mt-abre-66-vagas-para-a-area-de-assistencia-soci.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Rondonópolis | Estado: MT | Vagas: 66 vagas | Salário: Não informado. A Prefeitura de Rondonópolis - MT lançou edital com 66 vagas para profissionais da área de assistência social.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Vieirópolis - PB abre seleção com 20 vagas para cuidador especial</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-vieiropolis-pb-abre-selecao-com-20-vagas-para-cuidador-especi.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-vieiropolis-pb-abre-selecao-com-20-vagas-para-cuidador-especi.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Vieirópolis | Estado: PB | Vagas: 20 vagas | Salário: Não informado. A Prefeitura de Vieirópolis - PB lançou edital de seleção pública com 20 vagas para o cargo de cuidador especial.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Amargosa - BA abre concurso público com 60 vagas para professores de nível superior</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-amargosa-ba-abre-concurso-publico-com-60-vagas-para-professor.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-amargosa-ba-abre-concurso-publico-com-60-vagas-para-professor.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Amargosa | Estado: BA | Vagas: 60 vagas | Salário: Não informado. A Prefeitura de Amargosa, na Bahia, lançou concurso público oferecendo 60 vagas para o cargo de professor de nível superior.</description>
+    </item>
     <item>
       <title>CMDCA de Monte Santo de Minas - MG abre processo de escolha para conselheiro tutelar</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cmdca-de-monte-santo-de-minas-mg-abre-processo-de-escolha-para-conselheiro.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-a.html</guid>
       <category>Saúde</category>
       <description>Órgão: CRO-PR | Estado: PR | Vagas: 12 vagas | Salário: Até R$ 14.318,45. O Conselho Regional de Odontologia do Paraná (CRO-PR) prorrogou as inscrições de seu concurso público, que oferece 12 vagas e salários de até R$ 14.318,45.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Itapajé - CE abre seleção com salários de até R$ 2.565,32</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-r-2-565-32.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-r-2-565-32.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Itapajé | Estado: CE | Vagas: Não informado | Salário: Até R$ 2.565,32. A Prefeitura de Itapajé, no Ceará, lançou novo processo seletivo com remunerações de até R$ 2.565,32.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Harmonia - RS abre seleção para Monitor Escolar e Professores</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-harmonia-rs-abre-selecao-para-monitor-escolar-e-professores.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-harmonia-rs-abre-selecao-para-monitor-escolar-e-professores.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Harmonia | Estado: RS | Vagas: Não informado | Salário: Não informado. A Prefeitura de Harmonia, no Rio Grande do Sul, lançou edital de processo seletivo para contratação de Monitor Escolar e Professores.</description>
-    </item>
-    <item>
-      <title>ANPD abre concurso com 50 vagas de especialista e salário de R$ 17.726,42</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-r-17-726-42.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-r-17-726-42.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: ANPD | Estado: Nacional | Vagas: 50 vagas | Salário: R$ 17.726,42. A Autoridade Nacional de Proteção de Dados (ANPD) lançou edital de concurso público oferecendo 50 vagas para o cargo de especialista, com remuneração inicial de R$ 17.726,42.</description>
-    </item>
-    <item>
-      <title>Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-s.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-s.html</guid>
-      <category>Bancário</category>
-      <description>Órgão: Banco Central do Brasil | Estado: Nacional | Vagas: 100 vagas | Salário: Não informado. O Banco Central do Brasil lançou concurso público com 100 vagas para o cargo de Auditor, com lotação no Distrito Federal, Rio de Janeiro e São Paulo.</description>
-    </item>
-    <item>
-      <title>Banco Central do Brasil abre concurso com 50 vagas para Técnico</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico.html</guid>
-      <category>Bancário</category>
-      <description>Órgão: Banco Central do Brasil | Estado: Nacional | Vagas: 50 vagas | Salário: Não informado. O Banco Central do Brasil lançou edital de concurso público oferecendo 50 vagas para o cargo de Técnico.</description>
     </item>
   </channel>
 </rss>
