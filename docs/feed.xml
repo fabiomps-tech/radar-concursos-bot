@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:42:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:37:30 +0000</lastBuildDate>
+    <item>
+      <title>Prefeitura de Piau - MG abre seleção para área da educação com salários de até R$ 3.963,71</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-piau-mg-abre-selecao-para-area-da-educacao-com-salarios-de-at.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-piau-mg-abre-selecao-para-area-da-educacao-com-salarios-de-at.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Piau | Estado: MG | Vagas: Não informado | Salário: Até R$ 3.963,71. Prefeitura de Piau - MG abre seleção para a área da educação com remuneração de até R$ 3.963,71.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Piau - MG abre vagas de nível superior para a área da educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-piau-mg-abre-vagas-de-nivel-superior-para-a-area-da-educacao.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-piau-mg-abre-vagas-de-nivel-superior-para-a-area-da-educacao.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Piau | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Piau, em Minas Gerais, lançou novas oportunidades na área da educação para profissionais com nível superior.</description>
+    </item>
+    <item>
+      <title>Senac - MA prorroga inscrições de processo seletivo com salários de até R$ 7.289,03 prorrogado</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-r-7-2.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-r-7-2.html</guid>
+      <category>Outros</category>
+      <description>Órgão: Senac MA | Estado: MA | Vagas: Não informado | Salário: Até R$ 7.289,03. O Serviço Nacional de Aprendizagem Comercial do Maranhão (Senac MA) prorrogou as inscrições para seu processo seletivo, oferecendo remunerações de até R$ 7.289,03.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Jequié - BA abre seleção com 19 vagas e cadastro reserva para nível médio</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-n.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-n.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Jequié | Estado: BA | Vagas: 19 vagas + CR | Salário: Não informado. A Prefeitura de Jequié, na Bahia, lançou edital de seleção oferecendo 19 vagas mais cadastro reserva para profissionais de nível médio.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Campina do Monte Alegre - SP retifica seleção para todos os níveis de escolaridade</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campina-do-monte-alegre-sp-retifica-selecao-para-todos-os-niv.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-campina-do-monte-alegre-sp-retifica-selecao-para-todos-os-niv.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Campina do Monte Alegre | Estado: SP | Vagas: Não informado | Salário: Não informado. A Prefeitura de Campina do Monte Alegre - SP anunciou a retificação de sua seleção pública voltada para candidatos de todos os níveis de escolaridade.</description>
+    </item>
     <item>
       <title>UFAM retifica seleção para 77 vagas de professor substituto</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufam-retifica-selecao-para-77-vagas-de-professor-substituto.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda.html</guid>
       <category>Policial</category>
       <description>Órgão: Prefeitura de Balneário Camboriú | Estado: SC | Vagas: 90 vagas | Salário: Não informado. A Prefeitura de Balneário Camboriú, em Santa Catarina, lançou concurso público com 90 vagas para o cargo de Guarda Municipal.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Mateus - ES abre processo seletivo para a área da educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-mateus-es-abre-processo-seletivo-para-a-area-da-educacao.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-mateus-es-abre-processo-seletivo-para-a-area-da-educacao.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São Mateus | Estado: ES | Vagas: Não informado | Salário: Não informado. A Prefeitura de São Mateus, no Espírito Santo, lançou um novo processo seletivo voltado para a contratação de profissionais na área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Cacique Doble - RS abre processos seletivos para 17 vagas na área da educação</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cacique-doble-rs-abre-processos-seletivos-para-17-vagas-na-ar.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-cacique-doble-rs-abre-processos-seletivos-para-17-vagas-na-ar.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Cacique Doble | Estado: RS | Vagas: 17 vagas | Salário: Não informado. A Prefeitura de Cacique Doble, no Rio Grande do Sul, lançou novos processos seletivos com um total de 17 vagas para profissionais da área da educação.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Santo Cristo - RS abre seleção para formação de cadastro reserva de monitores</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santo-cristo-rs-abre-selecao-para-formacao-de-cadastro-reserv.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-santo-cristo-rs-abre-selecao-para-formacao-de-cadastro-reserv.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Santo Cristo | Estado: RS | Vagas: Cadastro Reserva | Salário: Não informado. A Prefeitura de Santo Cristo, no Rio Grande do Sul, publicou edital de processo seletivo para formação de cadastro reserva no cargo de monitor.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Bonfinópolis - GO abre seleção com 31 vagas e salários de até R$ 5.130,62</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bonfinopolis-go-abre-selecao-com-31-vagas-e-salarios-de-ate-r.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-bonfinopolis-go-abre-selecao-com-31-vagas-e-salarios-de-ate-r.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Bonfinópolis | Estado: GO | Vagas: 31 vagas | Salário: Até R$ 5.130,62. A Prefeitura de Bonfinópolis - GO lançou edital de seleção com 31 vagas e remuneração de até R$ 5.130,62.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Luiziânia - SP abre concurso e processo seletivo com 12 vagas e salários de até R$ 14.798,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Luiziânia | Estado: SP | Vagas: 12 vagas | Salário: Até R$ 14.798,00. A Prefeitura de Luiziânia - SP lançou concurso público e processo seletivo oferecendo 12 vagas com remunerações de até R$ 14.798,00.</description>
     </item>
   </channel>
 </rss>
