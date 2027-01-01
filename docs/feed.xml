@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:54:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:42:17 +0000</lastBuildDate>
+    <item>
+      <title>UFAM retifica seleção para 77 vagas de professor substituto</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufam-retifica-selecao-para-77-vagas-de-professor-substituto.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ufam-retifica-selecao-para-77-vagas-de-professor-substituto.html</guid>
+      <category>Educação</category>
+      <description>Órgão: UFAM | Estado: AM | Vagas: 77 vagas | Salário: Não informado. A Universidade Federal do Amazonas (UFAM) publicou retificação no edital de seleção para 77 vagas de professor substituto.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Novo Horizonte do Norte - MT anula provas objetivas de nove cargos em processo seletivo</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-novo-horizonte-do-norte-mt-anula-provas-objetivas-de-nove-car.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-novo-horizonte-do-norte-mt-anula-provas-objetivas-de-nove-car.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura de Novo Horizonte do Norte | Estado: MT | Vagas: Não informado | Salário: Não informado. A Prefeitura de Novo Horizonte do Norte (MT) anunciou a anulação das provas objetivas referentes a nove cargos do seu processo seletivo.</description>
+    </item>
+    <item>
+      <title>IFMT - MT retifica processo seletivo e amplia oferta para 25 vagas de professores substitutos</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifmt-mt-retifica-processo-seletivo-e-amplia-oferta-para-25-vagas-de-profess.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifmt-mt-retifica-processo-seletivo-e-amplia-oferta-para-25-vagas-de-profess.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFMT | Estado: MT | Vagas: 25 vagas | Salário: Não informado. O Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT) retificou seu processo seletivo e agora oferece 25 vagas para professores substitutos.</description>
+    </item>
+    <item>
+      <title>Prefeitura e Câmara de Vera Cruz - RS retificam concurso com 30 vagas e salários de até R$ 8.487,00</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salar.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salar.html</guid>
+      <category>Prefeituras</category>
+      <description>Órgão: Prefeitura e Câmara de Vera Cruz - RS | Estado: RS | Vagas: 30 vagas | Salário: Até R$ 8.487,00. Prefeitura e Câmara de Vera Cruz - RS publicaram retificação em concurso público que oferece 30 vagas com remunerações de até R$ 8.487,00.</description>
+    </item>
+    <item>
+      <title>IFPB - PB abre processo seletivo com 13 vagas para professores substitutos em diversos campi</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifpb-pb-abre-processo-seletivo-com-13-vagas-para-professores-substitutos-em.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifpb-pb-abre-processo-seletivo-com-13-vagas-para-professores-substitutos-em.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFPB | Estado: PB | Vagas: 13 vagas | Salário: Não informado. O Instituto Federal da Paraíba (IFPB) lançou processo seletivo com 13 vagas para professores substitutos em vários campi.</description>
+    </item>
     <item>
       <title>Secretaria de Educação do Recife - PE abre seleção com 300 vagas para auxiliar de desenvolvimento infantil</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxilia.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Prefeitura de Luiziânia | Estado: SP | Vagas: 12 vagas | Salário: Até R$ 14.798,00. A Prefeitura de Luiziânia - SP lançou concurso público e processo seletivo oferecendo 12 vagas com remunerações de até R$ 14.798,00.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Três Corações - MG abre processos seletivos para a rede municipal de ensino</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municip.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municip.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de Três Corações | Estado: MG | Vagas: Não informado | Salário: Não informado. A Prefeitura de Três Corações - MG lançou novos processos seletivos voltados para a rede municipal de ensino.</description>
-    </item>
-    <item>
-      <title>Prefeitura de São Paulo de Olivença - AM divulga processo seletivo com 355 vagas para SEMED</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-va.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-va.html</guid>
-      <category>Educação</category>
-      <description>Órgão: Prefeitura de São Paulo de Olivença (SEMED)  | Estado: AM | Vagas: 355 vagas | Salário: Não informado. A Prefeitura de São Paulo de Olivença (AM) divulgou processo seletivo com 355 vagas para a SEMED. Informações sobre cargos, salários e escolaridade não foram detalhadas na chamada inicial.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Irauçuba - CE abre seleção para cadastro reserva em diversas áreas</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-iraucuba-ce-abre-selecao-para-cadastro-reserva-em-diversas-ar.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-iraucuba-ce-abre-selecao-para-cadastro-reserva-em-diversas-ar.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Irauçuba | Estado: CE | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Irauçuba, no Ceará, abriu processo seletivo para formação de cadastro reserva em diversas áreas de atuação.</description>
-    </item>
-    <item>
-      <title>IFRO - RO abre processo seletivo para professores substitutos em Ji-Paraná</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifro-ro-abre-processo-seletivo-para-professores-substitutos-em-ji-parana.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/ifro-ro-abre-processo-seletivo-para-professores-substitutos-em-ji-parana.html</guid>
-      <category>Educação</category>
-      <description>Órgão: IFRO | Estado: RO | Vagas: Não informado | Salário: Não informado. O Instituto Federal de Rondônia (IFRO) lançou processo seletivo para a contratação de professores substitutos no campus de Ji-Paraná.</description>
-    </item>
-    <item>
-      <title>CRO-PR prorroga inscrições de concurso público com 12 vagas e salários de até R$ 14.318,45 prorrogado</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-a.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-a.html</guid>
-      <category>Saúde</category>
-      <description>Órgão: CRO-PR | Estado: PR | Vagas: 12 vagas | Salário: Até R$ 14.318,45. O Conselho Regional de Odontologia do Paraná (CRO-PR) prorrogou as inscrições de seu concurso público, que oferece 12 vagas e salários de até R$ 14.318,45.</description>
     </item>
   </channel>
 </rss>
