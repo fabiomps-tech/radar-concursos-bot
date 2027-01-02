@@ -6,7 +6,42 @@
     <atom:link href="https://fabiomps-tech.github.io/radar-concursos-bot/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Novos editais de concursos públicos no Brasil atualizados automaticamente a cada 2 horas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:37:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:13:07 +0000</lastBuildDate>
+    <item>
+      <title>ESP - CE abre processo seletivo para professores visitantes com 2 vagas e banco de reserva</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/esp-ce-abre-processo-seletivo-para-professores-visitantes-com-2-vagas-e-ban.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/esp-ce-abre-processo-seletivo-para-professores-visitantes-com-2-vagas-e-ban.html</guid>
+      <category>Saúde</category>
+      <description>Órgão: ESP - CE | Estado: CE | Vagas: 2 vagas + CR | Salário: Não informado. A Escola de Saúde Pública do Ceará (ESP-CE) lançou processo seletivo para professores visitantes, oferecendo 2 vagas mais cadastro de reserva.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Passa Vinte - MG abre seleção com 12 vagas para professores</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-passa-vinte-mg-abre-selecao-com-12-vagas-para-professores.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-passa-vinte-mg-abre-selecao-com-12-vagas-para-professores.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Passa Vinte - MG | Estado: MG | Vagas: 12 vagas | Salário: Não informado. A Prefeitura de Passa Vinte em Minas Gerais lançou edital de seleção com 12 vagas destinadas a professores.</description>
+    </item>
+    <item>
+      <title>Prefeitura de Veredinha - MG abre processo seletivo para cadastro de reserva na educação</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-veredinha-mg-abre-processo-seletivo-para-cadastro-de-reserva.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-veredinha-mg-abre-processo-seletivo-para-cadastro-de-reserva.html</guid>
+      <category>Educação</category>
+      <description>Órgão: Prefeitura de Veredinha | Estado: MG | Vagas: Cadastro de Reserva | Salário: Não informado. A Prefeitura de Veredinha, em Minas Gerais, lançou novo processo seletivo voltado para a formação de cadastro de reserva na área da educação.</description>
+    </item>
+    <item>
+      <title>FUNESC - PB abre seleção para monitores bolsistas com remuneração de até R$ 2.000</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-r-2.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-r-2.html</guid>
+      <category>Outros</category>
+      <description>Órgão: FUNESC - PB | Estado: PB | Vagas: Não informado | Salário: Até R$ 2.000,00. A Fundação Espaço Cultural da Paraíba (FUNESC - PB) abriu seleção para monitores bolsistas com remuneração de até R$ 2.000,00.</description>
+    </item>
+    <item>
+      <title>IFFluminense - RJ retifica concurso com 40 vagas para professores</title>
+      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores.html</link>
+      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores.html</guid>
+      <category>Educação</category>
+      <description>Órgão: IFFluminense | Estado: RJ | Vagas: 40 vagas | Salário: Não informado. O Instituto Federal de Educação, Ciência e Tecnologia Fluminense (IFFluminense) retificou o concurso público que oferece 40 vagas para professores.</description>
+    </item>
     <item>
       <title>Prefeitura de Piau - MG abre seleção para área da educação com salários de até R$ 3.963,71</title>
       <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-piau-mg-abre-selecao-para-area-da-educacao-com-salarios-de-at.html</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-r-4-3-mil.html</guid>
       <category>Prefeituras</category>
       <description>Órgão: Câmara de Ferros | Estado: MG | Vagas: Não informado | Salário: Até R$ 4.300,00. A Câmara de Ferros - MG lançou edital de concurso público oferecendo remunerações de até R$ 4,3 mil para os aprovados.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Terenos - MS abre seleção para cadastro reserva em diversos cargos</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-car.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-car.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Terenos | Estado: MS | Vagas: Cadastro reserva | Salário: Não informado. A Prefeitura de Terenos - MS lançou edital de processo seletivo para formação de cadastro reserva em vários cargos de diferentes níveis de escolaridade.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Ilhabela - SP abre seleção para formadores desportivos com salários de R$ 2.850,00</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-sala.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-sala.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Ilhabela | Estado: SP | Vagas: Não informado | Salário: R$ 2.850,00. A Prefeitura de Ilhabela, em São Paulo, lançou seleção pública para o cargo de formador desportivo, oferecendo remuneração de R$ 2.850,00.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Extremoz - RN abre concurso público com 474 vagas de nível superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-supe.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-supe.html</guid>
-      <category>Prefeituras</category>
-      <description>Órgão: Prefeitura de Extremoz | Estado: RN | Vagas: 474 vagas | Salário: Não informado. A Prefeitura de Extremoz, no Rio Grande do Norte, lançou edital de concurso público com 474 vagas para profissionais de nível superior.</description>
-    </item>
-    <item>
-      <title>CONFEF - DF abre concurso com 32 vagas e cadastro reserva para níveis médio e superior</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e.html</guid>
-      <category>Administrativo</category>
-      <description>Órgão: CONFEF - DF | Estado: DF | Vagas: 32 vagas + CR | Salário: Não informado. O Conselho Federal de Educação Física (CONFEF) no Distrito Federal abriu concurso público com 32 vagas e oportunidades de cadastro reserva para candidatos de níveis médio e superior.</description>
-    </item>
-    <item>
-      <title>Prefeitura de Balneário Camboriú - SC abre concurso com 90 vagas para Guarda Municipal</title>
-      <link>https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda.html</link>
-      <guid isPermaLink="true">https://fabiomps-tech.github.io/radar-concursos-bot/concursos/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda.html</guid>
-      <category>Policial</category>
-      <description>Órgão: Prefeitura de Balneário Camboriú | Estado: SC | Vagas: 90 vagas | Salário: Não informado. A Prefeitura de Balneário Camboriú, em Santa Catarina, lançou concurso público com 90 vagas para o cargo de Guarda Municipal.</description>
     </item>
   </channel>
 </rss>
